@@ -1,0 +1,155 @@
+@import "../../styles/variables.scss";
+
+.coffee-menu {
+  position: relative;
+  padding: $space-2xl 0;
+  background: $obsidian;
+
+  &__container {
+    max-width: $max-width;
+    margin: 0 auto;
+    padding: 0 $gutter;
+  }
+
+  &__header {
+    text-align: center;
+    margin-bottom: $space-xl;
+  }
+
+  &__label {
+    font-family: $font-mono;
+    font-size: $text-xs;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: $brass;
+    display: block;
+    margin-bottom: $space-md;
+  }
+
+  &__title {
+    font-family: $font-display;
+    font-size: $text-3xl;
+    font-weight: 300;
+    color: $ivory;
+    line-height: 1.1;
+    margin: 0 0 $space-md;
+  }
+
+  &__divider {
+    width: 60px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, $brass, transparent);
+    margin: 0 auto;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: $space-xl;
+    margin-bottom: $space-xl;
+
+    @media (max-width: $bp-tablet) {
+      grid-template-columns: 1fr;
+      gap: $space-lg;
+    }
+  }
+
+  &__category {
+    padding: $space-lg;
+    background: $midnight;
+    border: 1px solid rgba($brass, 0.06);
+  }
+
+  &__category-header {
+    display: flex;
+    align-items: center;
+    gap: $space-md;
+    margin-bottom: $space-lg;
+  }
+
+  &__category-number {
+    font-family: $font-mono;
+    font-size: $text-xs;
+    color: rgba($brass, 0.4);
+  }
+
+  &__category-title {
+    font-family: $font-display;
+    font-size: $text-xl;
+    font-weight: 400;
+    color: $brass;
+    margin: 0;
+  }
+
+  &__category-line {
+    flex: 1;
+    height: 1px;
+    background: rgba($brass, 0.1);
+  }
+
+  &__items {
+    display: flex;
+    flex-direction: column;
+    gap: $space-sm;
+  }
+
+  &__item {
+    padding: $space-sm 0;
+  }
+
+  &__item-main {
+    display: flex;
+    align-items: baseline;
+    gap: $space-sm;
+  }
+
+  &__item-name {
+    font-family: $font-body;
+    font-size: $text-sm;
+    color: $ivory;
+    white-space: nowrap;
+  }
+
+  &__item-dots {
+    flex: 1;
+    border-bottom: 1px dotted rgba($smoke, 0.2);
+    min-width: 20px;
+    margin-bottom: 4px;
+  }
+
+  &__item-price {
+    font-family: $font-mono;
+    font-size: $text-sm;
+    color: $brass;
+    white-space: nowrap;
+  }
+
+  &__footer {
+    text-align: center;
+    padding-top: $space-lg;
+    border-top: 1px solid rgba($brass, 0.1);
+  }
+
+  &__note {
+    font-family: $font-mono;
+    font-size: $text-xs;
+    color: $smoke;
+    opacity: 0.5;
+    margin: 0 0 $space-md;
+  }
+
+  &__footer-line {
+    width: 40px;
+    height: 1px;
+    background: rgba($brass, 0.3);
+    margin: 0 auto $space-md;
+  }
+
+  &__members {
+    font-family: $font-display;
+    font-size: $text-sm;
+    color: $brass;
+    font-style: italic;
+    margin: 0;
+  }
+}

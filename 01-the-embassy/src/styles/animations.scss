@@ -1,0 +1,217 @@
+// ─── ANIMATION CLASSES ───
+// Reusable animation utilities for THE EMBASSY
+
+// ─── Reveal Animations ───
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity $duration-slower $ease-out-expo,
+              transform $duration-slower $ease-out-expo;
+
+  &.is-revealed {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-60px);
+  transition: opacity $duration-slower $ease-out-expo,
+              transform $duration-slower $ease-out-expo;
+
+  &.is-revealed {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.reveal-right {
+  opacity: 0;
+  transform: translateX(60px);
+  transition: opacity $duration-slower $ease-out-expo,
+              transform $duration-slower $ease-out-expo;
+
+  &.is-revealed {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.reveal-scale {
+  opacity: 0;
+  transform: scale(0.92);
+  transition: opacity $duration-slower $ease-out-expo,
+              transform $duration-slower $ease-out-expo;
+
+  &.is-revealed {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.reveal-fade {
+  opacity: 0;
+  transition: opacity $duration-slower $ease-out-expo;
+
+  &.is-revealed {
+    opacity: 1;
+  }
+}
+
+// ─── Stagger children ───
+.stagger-children > * {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity $duration-slow $ease-out-expo,
+              transform $duration-slow $ease-out-expo;
+}
+
+.stagger-children.is-revealed > * {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@for $i from 1 through 12 {
+  .stagger-children.is-revealed > *:nth-child(#{$i}) {
+    transition-delay: #{$i * $stagger-delay};
+  }
+}
+
+// ─── Clip path reveal ───
+.clip-reveal {
+  clip-path: inset(100% 0 0 0);
+  transition: clip-path $duration-slower $ease-out-expo;
+
+  &.is-revealed {
+    clip-path: inset(0% 0 0 0);
+  }
+}
+
+.clip-reveal-bottom {
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path $duration-slower $ease-out-expo;
+
+  &.is-revealed {
+    clip-path: inset(0 0 0% 0);
+  }
+}
+
+// ─── Line draw ───
+.line-draw {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+  transition: stroke-dashoffset $duration-loader $ease-in-out-expo;
+
+  &.is-drawn {
+    stroke-dashoffset: 0;
+  }
+}
+
+// ─── Text Split Animations ───
+.split-char {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(100%);
+
+  &.is-animated {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity $duration-normal $ease-out-expo,
+                transform $duration-normal $ease-out-expo;
+  }
+}
+
+.split-word {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+
+  > .word-inner {
+    display: inline-block;
+    transform: translateY(100%);
+    transition: transform $duration-slow $ease-out-expo;
+  }
+
+  &.is-animated > .word-inner {
+    transform: translateY(0);
+  }
+}
+
+.split-line {
+  overflow: hidden;
+
+  > .line-inner {
+    display: block;
+    transform: translateY(100%);
+    transition: transform $duration-slow $ease-out-expo;
+  }
+
+  &.is-animated > .line-inner {
+    transform: translateY(0);
+  }
+}
+
+// ─── Image hover effects ───
+.image-hover {
+  overflow: hidden;
+
+  img {
+    transition: transform $duration-slow $ease-out-expo;
+    will-change: transform;
+  }
+
+  &:hover img {
+    transform: scale(1.05);
+  }
+}
+
+// ─── Magnetic button ───
+.magnetic {
+  transition: transform $duration-normal $ease-out-expo;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+}
+
+// ─── Parallax ───
+.parallax {
+  will-change: transform;
+}
+
+// ─── Marquee ───
+.marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 30s linear infinite;
+
+  &--reverse {
+    animation-direction: reverse;
+  }
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+// ─── Pulse ───
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.pulse {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+// ─── Float ───
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.float {
+  animation: float 3s ease-in-out infinite;
+}

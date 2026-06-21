@@ -1,0 +1,189 @@
+@import "../../styles/variables.scss";
+
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: $z-loader;
+  background: $obsidian;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  &__atmosphere {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  &__smoke {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0;
+
+    &--1 {
+      width: 400px;
+      height: 400px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: radial-gradient(circle, rgba($brass, 0.06) 0%, transparent 70%);
+    }
+    &--2 {
+      width: 300px;
+      height: 300px;
+      top: 40%;
+      left: 30%;
+      background: radial-gradient(circle, rgba($smoke, 0.04) 0%, transparent 70%);
+    }
+    &--3 {
+      width: 350px;
+      height: 350px;
+      top: 60%;
+      right: 20%;
+      background: radial-gradient(circle, rgba($wine, 0.05) 0%, transparent 70%);
+    }
+  }
+
+  &__spotlight {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba($brass, 0.05) 0%, transparent 60%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    pointer-events: none;
+  }
+
+  &__content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $space-lg;
+  }
+
+  &__mark {
+    width: 60px;
+    height: 60px;
+    color: $brass;
+    opacity: 0;
+    transform: scale(0.5) rotate(-90deg);
+
+    svg {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    opacity: 0;
+    line-height: 1;
+  }
+
+  &__text-the {
+    font-family: $font-body;
+    font-size: $text-xs;
+    letter-spacing: 0.6em;
+    color: $smoke;
+    text-transform: uppercase;
+  }
+
+  &__text-noir {
+    font-family: $font-display;
+    font-size: $text-3xl;
+    color: $brass;
+    font-weight: 300;
+    letter-spacing: 0.15em;
+  }
+
+  &__line-container {
+    width: 120px;
+    height: 1px;
+    background: rgba($brass, 0.1);
+    overflow: hidden;
+    opacity: 0;
+  }
+
+  &__line {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, $brass, transparent);
+    transform: translateX(-100%);
+  }
+
+  &__status {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    opacity: 0;
+  }
+
+  &__status-text {
+    font-family: $font-mono;
+    font-size: 0.6rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: rgba($smoke, 0.3);
+  }
+
+  &__status-dots {
+    font-family: $font-mono;
+    font-size: 0.6rem;
+    color: rgba($brass, 0.4);
+    animation: dotsPulse 1.5s ease-in-out infinite;
+  }
+
+  &__corners {
+    position: absolute;
+    inset: $space-lg;
+    pointer-events: none;
+  }
+
+  &__corner {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    opacity: 0;
+
+    &::before,
+    &::after {
+      content: '';
+      position: absolute;
+      background: rgba($brass, 0.3);
+    }
+
+    &--tl {
+      top: 0; left: 0;
+      &::before { top: 0; left: 0; width: 100%; height: 1px; }
+      &::after { top: 0; left: 0; width: 1px; height: 100%; }
+    }
+    &--tr {
+      top: 0; right: 0;
+      &::before { top: 0; right: 0; width: 100%; height: 1px; }
+      &::after { top: 0; right: 0; width: 1px; height: 100%; }
+    }
+    &--bl {
+      bottom: 0; left: 0;
+      &::before { bottom: 0; left: 0; width: 100%; height: 1px; }
+      &::after { bottom: 0; left: 0; width: 1px; height: 100%; }
+    }
+    &--br {
+      bottom: 0; right: 0;
+      &::before { bottom: 0; right: 0; width: 100%; height: 1px; }
+      &::after { bottom: 0; right: 0; width: 1px; height: 100%; }
+    }
+  }
+}
+
+@keyframes dotsPulse {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.8; }
+}

@@ -1,0 +1,221 @@
+@import "../../styles/variables.scss";
+
+.reservations {
+  position: relative;
+  padding: $space-2xl 0;
+  background: $obsidian;
+
+  &__container {
+    max-width: $max-width;
+    margin: 0 auto;
+    padding: 0 $gutter;
+  }
+
+  &__header {
+    text-align: center;
+    margin-bottom: $space-xl;
+  }
+
+  &__label {
+    font-family: $font-mono;
+    font-size: $text-xs;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: $brass;
+    display: block;
+    margin-bottom: $space-md;
+  }
+
+  &__title {
+    font-family: $font-display;
+    font-size: $text-3xl;
+    font-weight: 300;
+    color: $ivory;
+    line-height: 1.1;
+    margin: 0 0 $space-md;
+  }
+
+  &__divider {
+    width: 60px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, $brass, transparent);
+    margin: 0 auto;
+  }
+
+  &__layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: $space-xl;
+
+    @media (max-width: $bp-desktop) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  // Info
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: $space-lg;
+  }
+
+  &__detail {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding-bottom: $space-lg;
+    border-bottom: 1px solid rgba($brass, 0.08);
+
+    &:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+  }
+
+  &__detail-label {
+    font-family: $font-mono;
+    font-size: $text-xs;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: $brass;
+    margin-bottom: 4px;
+  }
+
+  &__detail-value {
+    font-family: $font-body;
+    font-size: $text-sm;
+    color: $smoke;
+  }
+
+  // Form
+  &__form-container {
+    background: $midnight;
+    border: 1px solid rgba($brass, 0.08);
+    padding: $space-xl;
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: $space-md;
+  }
+
+  &__row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: $space-md;
+
+    @media (max-width: $bp-tablet) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: $space-xs;
+  }
+
+  &__field-label {
+    font-family: $font-mono;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: $smoke;
+    opacity: 0.6;
+  }
+
+  &__input {
+    font-family: $font-body;
+    font-size: $text-sm;
+    color: $ivory;
+    background: $obsidian;
+    border: 1px solid rgba($brass, 0.1);
+    padding: $space-sm $space-md;
+    outline: none;
+    transition: border-color 0.3s ease;
+
+    &:focus {
+      border-color: rgba($brass, 0.4);
+    }
+
+    &::placeholder {
+      color: rgba($smoke, 0.3);
+    }
+  }
+
+  &__textarea {
+    resize: vertical;
+    min-height: 80px;
+  }
+
+  &__submit {
+    position: relative;
+    font-family: $font-body;
+    font-size: $text-sm;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: $brass;
+    padding: $space-md $space-lg;
+    border: 1px solid rgba($brass, 0.3);
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.4s $ease-out-expo;
+    overflow: hidden;
+    margin-top: $space-sm;
+
+    &:hover {
+      background: rgba($brass, 0.05);
+      border-color: $brass;
+
+      .reservations__submit-line {
+        width: 100%;
+      }
+    }
+  }
+
+  &__submit-line {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: $brass;
+    transition: width 0.6s $ease-out-expo;
+  }
+
+  // Success
+  &__success {
+    text-align: center;
+    padding: $space-xl;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $space-md;
+  }
+
+  &__success-icon {
+    width: 60px;
+    height: 60px;
+
+    svg {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  &__success h3 {
+    font-family: $font-display;
+    font-size: $text-xl;
+    font-weight: 400;
+    color: $brass;
+    margin: 0;
+  }
+
+  &__success p {
+    font-family: $font-body;
+    font-size: $text-sm;
+    color: $smoke;
+    margin: 0;
+  }
+}

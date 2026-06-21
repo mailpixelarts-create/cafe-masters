@@ -1,0 +1,436 @@
+@import "../../styles/variables.scss";
+
+.coffee-lab {
+  position: relative;
+  padding: $space-2xl 0;
+  background: $midnight;
+
+  &__container {
+    max-width: $max-width;
+    margin: 0 auto;
+    padding: 0 $gutter;
+  }
+
+  &__header {
+    text-align: center;
+    margin-bottom: $space-xl;
+  }
+
+  &__label {
+    font-family: $font-mono;
+    font-size: $text-xs;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: $brass;
+    display: block;
+    margin-bottom: $space-md;
+  }
+
+  &__title {
+    font-family: $font-display;
+    font-size: $text-3xl;
+    font-weight: 300;
+    color: $ivory;
+    line-height: 1.1;
+    margin: 0 0 $space-md;
+  }
+
+  &__divider {
+    width: 60px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, $brass, transparent);
+    margin: 0 auto;
+  }
+
+  &__layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: $space-xl;
+    align-items: start;
+
+    @media (max-width: $bp-desktop) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  // Methods
+  &__methods {
+    display: flex;
+    flex-direction: column;
+    gap: $space-md;
+  }
+
+  &__method {
+    text-align: left;
+    padding: $space-lg;
+    background: rgba($obsidian, 0.5);
+    border: 1px solid rgba($brass, 0.06);
+    cursor: pointer;
+    transition: all 0.4s $ease-out-expo;
+
+    &:hover,
+    &--active {
+      border-color: rgba($brass, 0.2);
+    }
+
+    &--active {
+      .coffee-lab__method-line {
+        width: 100%;
+      }
+    }
+  }
+
+  &__method-header {
+    display: flex;
+    align-items: center;
+    gap: $space-md;
+    margin-bottom: $space-sm;
+  }
+
+  &__method-number {
+    font-family: $font-mono;
+    font-size: $text-xs;
+    color: rgba($brass, 0.4);
+  }
+
+  &__method-name {
+    font-family: $font-display;
+    font-size: $text-xl;
+    font-weight: 400;
+    color: $brass;
+    margin: 0;
+  }
+
+  &__method-description {
+    font-family: $font-body;
+    font-size: $text-sm;
+    color: $smoke;
+    line-height: 1.6;
+    margin: 0 0 $space-md;
+  }
+
+  &__method-stats {
+    display: flex;
+    gap: $space-lg;
+    margin-bottom: $space-md;
+  }
+
+  &__stat {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  &__stat-label {
+    font-family: $font-mono;
+    font-size: 0.6rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: $smoke;
+    opacity: 0.5;
+  }
+
+  &__stat-value {
+    font-family: $font-body;
+    font-size: $text-sm;
+    color: $ivory;
+  }
+
+  &__method-line {
+    width: 0;
+    height: 1px;
+    background: $brass;
+    transition: width 0.6s $ease-out-expo;
+  }
+
+  // Visual
+  &__visual {
+    position: sticky;
+    top: 120px;
+  }
+
+  &__extraction {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1;
+    background: $obsidian;
+    border: 1px solid rgba($brass, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: $space-lg;
+    overflow: hidden;
+  }
+
+  &__equipment {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  // Chemex
+  &__chemex {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &__chemex-top {
+    width: 80px;
+    height: 60px;
+    background: transparent;
+    border-left: 2px solid rgba($brass, 0.4);
+    border-right: 2px solid rgba($brass, 0.4);
+    border-bottom: none;
+  }
+
+  &__chemex-collar {
+    width: 40px;
+    height: 20px;
+    background: rgba($brass, 0.2);
+    border: 1px solid rgba($brass, 0.3);
+  }
+
+  &__chemex-bottom {
+    width: 100px;
+    height: 80px;
+    background: transparent;
+    border-left: 2px solid rgba($brass, 0.4);
+    border-right: 2px solid rgba($brass, 0.4);
+    border-bottom: 2px solid rgba($brass, 0.4);
+    border-radius: 0 0 50% 50%;
+  }
+
+  &__chemex-coffee {
+    position: absolute;
+    bottom: 2px;
+    width: 96px;
+    height: 40px;
+    background: rgba($wine, 0.3);
+    border-radius: 0 0 48% 48%;
+  }
+
+  &__chemex-steam {
+    position: absolute;
+    top: -20px;
+    width: 2px;
+    height: 20px;
+    background: linear-gradient(to top, rgba($smoke, 0.3), transparent);
+    animation: steam 2s ease-in-out infinite;
+
+    &--1 { left: 35%; animation-delay: 0s; }
+    &--2 { left: 50%; animation-delay: 0.4s; height: 16px; }
+    &--3 { left: 65%; animation-delay: 0.8s; height: 12px; }
+  }
+
+  // V60
+  &__v60 {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &__v60-dripper {
+    width: 80px;
+    height: 0;
+    border-left: 40px solid transparent;
+    border-right: 40px solid transparent;
+    border-top: 60px solid rgba($brass, 0.15);
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      top: -58px;
+      left: -38px;
+      width: 76px;
+      height: 56px;
+      border: 1px solid rgba($brass, 0.3);
+      border-top: none;
+      clip-path: polygon(0 0, 100% 0, 80% 100%, 20% 100%);
+    }
+  }
+
+  &__v60-server {
+    width: 60px;
+    height: 70px;
+    border: 2px solid rgba($brass, 0.3);
+    border-top: none;
+    border-radius: 0 0 30px 30px;
+    margin-top: -2px;
+  }
+
+  &__v60-drip {
+    position: absolute;
+    width: 2px;
+    height: 15px;
+    background: rgba($brass, 0.3);
+    animation: steam 1.5s ease-in-out infinite;
+
+    &--1 { bottom: 80px; left: 50%; animation-delay: 0s; }
+    &--2 { bottom: 75px; left: 48%; animation-delay: 0.5s; height: 10px; }
+    &--3 { bottom: 78px; left: 52%; animation-delay: 1s; height: 8px; }
+  }
+
+  // Espresso
+  &__espresso {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &__espresso-portafilter {
+    width: 100px;
+    height: 12px;
+    background: rgba($brass, 0.3);
+    border-radius: 4px;
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: -30px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 8px;
+      height: 30px;
+      background: rgba($brass, 0.2);
+      border-radius: 0 0 4px 4px;
+    }
+  }
+
+  &__espresso-stream {
+    position: absolute;
+    width: 2px;
+    background: rgba($wine, 0.4);
+    animation: steam 2s ease-in-out infinite;
+
+    &--1 { bottom: 60px; left: 45%; height: 25px; animation-delay: 0s; }
+    &--2 { bottom: 58px; left: 55%; height: 20px; animation-delay: 0.3s; }
+  }
+
+  &__espresso-cup {
+    position: absolute;
+    bottom: 20px;
+    width: 40px;
+    height: 30px;
+    border: 2px solid rgba($brass, 0.3);
+    border-top: none;
+    border-radius: 0 0 6px 6px;
+  }
+
+  // Aeropress
+  &__aeropress {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &__aeropress-chamber {
+    width: 50px;
+    height: 80px;
+    border: 2px solid rgba($brass, 0.3);
+    border-radius: 4px;
+  }
+
+  &__aeropress-plunger {
+    width: 46px;
+    height: 40px;
+    background: rgba($brass, 0.1);
+    border: 1px solid rgba($brass, 0.2);
+    border-radius: 2px;
+    margin-top: -2px;
+  }
+
+  &__aeropress-filter {
+    width: 40px;
+    height: 4px;
+    background: rgba($brass, 0.4);
+    margin-top: -2px;
+  }
+
+  &__aeropress-drip {
+    width: 2px;
+    height: 20px;
+    background: rgba($wine, 0.3);
+    animation: steam 1.5s ease-in-out infinite;
+  }
+
+  // Timer
+  &__timer {
+    position: absolute;
+    bottom: $space-md;
+    right: $space-md;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $space-xs;
+  }
+
+  &__timer-ring {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid rgba($brass, 0.2);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__timer-progress {
+    position: absolute;
+    inset: 3px;
+    border-radius: 50%;
+    border: 1px solid $brass;
+    border-top-color: transparent;
+    animation: rotate 3s linear infinite;
+  }
+
+  &__timer-text {
+    font-family: $font-mono;
+    font-size: 0.6rem;
+    color: $smoke;
+    opacity: 0.6;
+  }
+
+  // Data
+  &__data {
+    display: flex;
+    flex-direction: column;
+    gap: $space-sm;
+    padding: $space-md;
+    background: rgba($obsidian, 0.5);
+    border: 1px solid rgba($brass, 0.06);
+  }
+
+  &__data-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: $space-xs 0;
+    border-bottom: 1px solid rgba($brass, 0.05);
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+
+  &__data-label {
+    font-family: $font-mono;
+    font-size: $text-xs;
+    color: $smoke;
+    opacity: 0.6;
+  }
+
+  &__data-value {
+    font-family: $font-body;
+    font-size: $text-sm;
+    color: $ivory;
+  }
+}

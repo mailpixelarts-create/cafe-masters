@@ -1,0 +1,422 @@
+@import "../../styles/variables.scss";
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 700px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: $obsidian;
+  overflow: hidden;
+
+  // ─── Atmosphere Layer ─────────────────────────────
+  &__atmosphere {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  &__smoke-layer {
+    position: absolute;
+    inset: 0;
+  }
+
+  &__smoke {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba($smoke, 0.06) 0%, transparent 70%);
+    filter: blur(60px);
+    opacity: 0;
+    will-change: transform, opacity;
+
+    &--1 { width: 400px; height: 400px; bottom: 5%; left: 10%; }
+    &--2 { width: 300px; height: 300px; bottom: 15%; right: 20%; }
+    &--3 { width: 350px; height: 350px; bottom: -5%; left: 45%; }
+    &--4 { width: 250px; height: 250px; bottom: 20%; left: 25%; }
+    &--5 { width: 280px; height: 280px; bottom: 10%; right: 35%; }
+    &--6 { width: 200px; height: 200px; bottom: 25%; left: 60%; }
+  }
+
+  &__ember-field {
+    position: absolute;
+    inset: 0;
+  }
+
+  &__ember-particle {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: $brass;
+    border-radius: 50%;
+    opacity: 0;
+    box-shadow: 0 0 4px $brass, 0 0 8px rgba($brass, 0.4);
+    will-change: transform, opacity;
+
+    @for $i from 1 through 12 {
+      &--#{$i} {
+        left: #{10 + ($i * 7)}%;
+        bottom: #{5 + ($i * 3)}%;
+        animation-delay: #{$i * 0.4}s;
+      }
+    }
+  }
+
+  &__light-leak {
+    position: absolute;
+    opacity: 0;
+    mix-blend-mode: screen;
+    will-change: transform, opacity;
+
+    &--1 {
+      width: 600px;
+      height: 600px;
+      top: -20%;
+      right: -10%;
+      background: radial-gradient(circle, rgba($brass, 0.04) 0%, transparent 60%);
+      filter: blur(80px);
+    }
+
+    &--2 {
+      width: 400px;
+      height: 400px;
+      bottom: -10%;
+      left: -5%;
+      background: radial-gradient(circle, rgba($wine, 0.06) 0%, transparent 60%);
+      filter: blur(60px);
+    }
+  }
+
+  // ─── Overlays ─────────────────────────────────────
+  &__vignette {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at center, transparent 20%, rgba($obsidian, 0.4) 60%, $obsidian 100%);
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  &__noise {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    opacity: 0.035;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size: 256px 256px;
+  }
+
+  &__grain {
+    position: absolute;
+    inset: -50%;
+    z-index: 2;
+    pointer-events: none;
+    opacity: 0.03;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='turbulence' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+    animation: grainShift 8s steps(10) infinite;
+  }
+
+  // ─── Frame ────────────────────────────────────────
+  &__frame {
+    position: absolute;
+    inset: $space-lg;
+    z-index: 3;
+    pointer-events: none;
+
+    @media (max-width: $bp-tablet) {
+      inset: $space-md;
+    }
+  }
+
+  &__frame-line {
+    position: absolute;
+    background: rgba($brass, 0.15);
+    opacity: 0;
+
+    &--top {
+      top: 0; left: 0; right: 0; height: 1px;
+      transform: scaleX(0);
+      transform-origin: left;
+    }
+    &--right {
+      top: 0; right: 0; bottom: 0; width: 1px;
+      transform: scaleY(0);
+      transform-origin: top;
+    }
+    &--bottom {
+      bottom: 0; left: 0; right: 0; height: 1px;
+      transform: scaleX(0);
+      transform-origin: right;
+    }
+    &--left {
+      top: 0; left: 0; bottom: 0; width: 1px;
+      transform: scaleY(0);
+      transform-origin: bottom;
+    }
+  }
+
+  // ─── Content ──────────────────────────────────────
+  &__content {
+    position: relative;
+    z-index: 5;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $space-md;
+    padding: 0 $gutter;
+  }
+
+  &__overline {
+    display: flex;
+    align-items: center;
+    gap: $space-md;
+    opacity: 0;
+  }
+
+  &__overline-dash {
+    width: 40px;
+    height: 1px;
+    background: rgba($brass, 0.4);
+  }
+
+  &__overline span {
+    font-family: $font-mono;
+    font-size: $text-xs;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: $smoke;
+  }
+
+  // ─── Title ────────────────────────────────────────
+  &__title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    margin: 0;
+    line-height: 1;
+  }
+
+  &__title-line {
+    display: block;
+    overflow: hidden;
+  }
+
+  &__title-word {
+    display: inline-block;
+    font-family: $font-body;
+    font-size: clamp(1rem, 0.8rem + 1vw, 1.5rem);
+    font-weight: 300;
+    letter-spacing: 0.6em;
+    color: $smoke;
+    text-transform: uppercase;
+    opacity: 0;
+    transform: translateY(100%);
+
+    &--main {
+      font-family: $font-display;
+      font-size: $text-hero;
+      font-weight: 300;
+      letter-spacing: 0.12em;
+      color: $brass;
+      text-shadow: 0 0 80px rgba($brass, 0.15);
+    }
+  }
+
+  // ─── Divider ──────────────────────────────────────
+  &__divider {
+    display: flex;
+    align-items: center;
+    gap: $space-sm;
+    opacity: 0;
+  }
+
+  &__divider-line {
+    width: 50px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba($brass, 0.5), transparent);
+    transform: scaleX(0);
+  }
+
+  &__divider-diamond {
+    width: 6px;
+    height: 6px;
+    border: 1px solid rgba($brass, 0.5);
+    transform: rotate(45deg) scale(0);
+  }
+
+  // ─── Subtitle & Tagline ───────────────────────────
+  &__subtitle {
+    font-family: $font-body;
+    font-size: $text-sm;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: $smoke;
+    opacity: 0;
+    margin: 0;
+  }
+
+  &__tagline {
+    font-family: $font-display;
+    font-size: $text-lg;
+    color: rgba($ivory, 0.45);
+    font-style: italic;
+    font-weight: 300;
+    max-width: 420px;
+    line-height: 1.6;
+    opacity: 0;
+    margin: 0;
+  }
+
+  // ─── CTA ──────────────────────────────────────────
+  &__cta {
+    margin-top: $space-md;
+    opacity: 0;
+  }
+
+  &__cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: $space-sm;
+    padding: $space-sm $space-lg;
+    border: 1px solid rgba($brass, 0.3);
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.5s $ease-out-expo;
+
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: $brass;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.5s $ease-out-expo;
+    }
+
+    &:hover {
+      border-color: $brass;
+
+      &::before {
+        transform: scaleX(1);
+      }
+
+      .hero__cta-text {
+        color: $obsidian;
+      }
+
+      .hero__cta-arrow {
+        color: $obsidian;
+        transform: translateX(4px);
+      }
+    }
+  }
+
+  &__cta-text {
+    position: relative;
+    z-index: 1;
+    font-family: $font-mono;
+    font-size: $text-xs;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: $brass;
+    transition: color 0.5s $ease-out-expo;
+  }
+
+  &__cta-arrow {
+    position: relative;
+    z-index: 1;
+    color: $brass;
+    transition: all 0.5s $ease-out-expo;
+    display: flex;
+    align-items: center;
+  }
+
+  // ─── Scroll Indicator ─────────────────────────────
+  &__scroll-indicator {
+    position: absolute;
+    bottom: $space-lg;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $space-sm;
+    z-index: 5;
+    opacity: 0;
+  }
+
+  &__scroll-text {
+    font-family: $font-mono;
+    font-size: 0.6rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: rgba($smoke, 0.4);
+  }
+
+  &__scroll-track {
+    width: 1px;
+    height: 40px;
+    background: rgba($brass, 0.15);
+    position: relative;
+    overflow: hidden;
+  }
+
+  &__scroll-thumb {
+    width: 100%;
+    height: 12px;
+    background: $brass;
+    position: absolute;
+    top: -12px;
+    animation: scrollThumb 2s ease-in-out infinite;
+  }
+
+  // ─── Coordinates ──────────────────────────────────
+  &__coordinates {
+    position: absolute;
+    bottom: $space-lg;
+    right: $space-lg;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+    z-index: 5;
+    opacity: 0;
+
+    span {
+      font-family: $font-mono;
+      font-size: 0.6rem;
+      letter-spacing: 0.15em;
+      color: rgba($smoke, 0.25);
+    }
+
+    @media (max-width: $bp-tablet) {
+      display: none;
+    }
+  }
+}
+
+// ─── Keyframes ────────────────────────────────────
+@keyframes grainShift {
+  0%, 100% { transform: translate(0, 0); }
+  10% { transform: translate(-5%, -10%); }
+  20% { transform: translate(-15%, 5%); }
+  30% { transform: translate(7%, -25%); }
+  40% { transform: translate(-5%, 25%); }
+  50% { transform: translate(-15%, 10%); }
+  60% { transform: translate(15%, 0%); }
+  70% { transform: translate(0%, 15%); }
+  80% { transform: translate(3%, 35%); }
+  90% { transform: translate(-10%, 10%); }
+}
+
+@keyframes scrollThumb {
+  0% { top: -12px; opacity: 0; }
+  20% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { top: 40px; opacity: 0; }
+}

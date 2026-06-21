@@ -1,0 +1,68 @@
+@import "../../styles/variables.scss";
+
+.cursor {
+  position: fixed;
+  pointer-events: none;
+  z-index: $z-cursor;
+
+  @media (max-width: $bp-tablet) {
+    display: none;
+  }
+
+  &__dot {
+    position: fixed;
+    width: 4px;
+    height: 4px;
+    background: $brass;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    will-change: transform;
+    box-shadow: 0 0 8px rgba($brass, 0.4);
+  }
+
+  &__ring {
+    position: fixed;
+    width: 36px;
+    height: 36px;
+    border: 1px solid rgba($brass, 0.3);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    will-change: transform;
+    transition: border-color 0.3s ease, border-radius 0.3s ease;
+  }
+
+  &__glow {
+    position: fixed;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba($brass, 0.06) 0%, transparent 70%);
+    transform: translate(-50%, -50%);
+    will-change: transform;
+    opacity: 0.2;
+  }
+
+  &__trail {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  &__trail-particle {
+    position: fixed;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba($brass, 0.2) 0%, transparent 70%);
+    transform: translate(-50%, -50%);
+    will-change: transform, opacity;
+    opacity: 0;
+
+    @for $i from 1 through 5 {
+      &--#{$i} {
+        width: #{10 - $i * 1.5}px;
+        height: #{10 - $i * 1.5}px;
+      }
+    }
+  }
+}

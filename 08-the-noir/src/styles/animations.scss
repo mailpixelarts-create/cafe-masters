@@ -1,0 +1,319 @@
+// ─── Keyframe Animations ────────────────────────────────
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-60px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(60px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes drawLine {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@keyframes drawLineVertical {
+  from { transform: scaleY(0); }
+  to { transform: scaleY(1); }
+}
+
+@keyframes glowPulse {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.8; }
+}
+
+@keyframes smokeRise {
+  0% { opacity: 0; transform: translateY(0) scale(0.5); }
+  30% { opacity: 0.3; }
+  70% { opacity: 0.15; }
+  100% { opacity: 0; transform: translateY(-120px) scale(1.5); }
+}
+
+@keyframes emberFloat {
+  0% { opacity: 0; transform: translateY(0) scale(0); }
+  20% { opacity: 1; transform: translateY(-10px) scale(1); }
+  80% { opacity: 0.6; }
+  100% { opacity: 0; transform: translateY(-60px) scale(0.3); }
+}
+
+@keyframes goldShimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes rotateReverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes vinylSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes waveExpand {
+  0% { transform: scale(0); opacity: 0.6; }
+  100% { transform: scale(3); opacity: 0; }
+}
+
+@keyframes typewriter {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes shimmer {
+  0% { opacity: 0.3; }
+  50% { opacity: 0.6; }
+  100% { opacity: 0.3; }
+}
+
+@keyframes steam {
+  0% {
+    opacity: 0;
+    transform: translateY(0) translateX(0) scale(1);
+  }
+  15% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.2;
+    transform: translateY(-40px) translateX(10px) scale(1.4);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-80px) translateX(-5px) scale(1.8);
+  }
+}
+
+@keyframes waveAnimation {
+  0% { height: 4px; }
+  50% { height: 20px; }
+  100% { height: 4px; }
+}
+
+@keyframes magneticPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+@keyframes clipRevealDown {
+  from { clip-path: inset(0 0 100% 0); }
+  to { clip-path: inset(0 0 0% 0); }
+}
+
+@keyframes clipRevealUp {
+  from { clip-path: inset(100% 0 0 0); }
+  to { clip-path: inset(0% 0 0 0); }
+}
+
+@keyframes clipRevealLeft {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0 0% 0 0); }
+}
+
+@keyframes clipRevealRight {
+  from { clip-path: inset(0 0 0 100%); }
+  to { clip-path: inset(0 0 0 0%); }
+}
+
+@keyframes maskReveal {
+  from { mask-image: linear-gradient(to bottom, black 0%, transparent 100%); }
+  to { mask-image: linear-gradient(to bottom, black 100%, transparent 100%); }
+}
+
+@keyframes grainShift {
+  0%, 100% { transform: translate(0, 0); }
+  10% { transform: translate(-5%, -10%); }
+  20% { transform: translate(-15%, 5%); }
+  30% { transform: translate(7%, -25%); }
+  40% { transform: translate(-5%, 25%); }
+  50% { transform: translate(-15%, 10%); }
+  60% { transform: translate(15%, 0%); }
+  70% { transform: translate(0%, 15%); }
+  80% { transform: translate(3%, 35%); }
+  90% { transform: translate(-10%, 10%); }
+}
+
+// ─── Utility Animation Classes ───────────────────────────
+
+.animate-fade-in {
+  animation: fadeIn 0.8s $ease-out-expo forwards;
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s $ease-out-expo forwards;
+}
+
+.animate-slide-left {
+  animation: slideInLeft 0.8s $ease-out-expo forwards;
+}
+
+.animate-slide-right {
+  animation: slideInRight 0.8s $ease-out-expo forwards;
+}
+
+.animate-scale-in {
+  animation: scaleIn 1s $ease-out-expo forwards;
+}
+
+.animate-draw-line {
+  animation: drawLine 1s $ease-out-expo forwards;
+  transform-origin: left center;
+}
+
+.animate-glow {
+  animation: glowPulse 3s ease-in-out infinite;
+}
+
+.animate-smoke {
+  animation: smokeRise 4s ease-out infinite;
+}
+
+.animate-ember {
+  animation: emberFloat 3s ease-out infinite;
+}
+
+.animate-float {
+  animation: floatUp 4s ease-in-out infinite;
+}
+
+.animate-shimmer {
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+.animate-clip-down {
+  animation: clipRevealDown 1.2s $ease-out-expo forwards;
+}
+
+.animate-clip-up {
+  animation: clipRevealUp 1.2s $ease-out-expo forwards;
+}
+
+.animate-clip-left {
+  animation: clipRevealLeft 1.2s $ease-out-expo forwards;
+}
+
+.animate-clip-right {
+  animation: clipRevealRight 1.2s $ease-out-expo forwards;
+}
+
+// ─── Glass Effects ──────────────────────────────────────
+
+.glass {
+  background: rgba($obsidian, 0.4);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba($brass, 0.08);
+}
+
+.glass-light {
+  background: rgba($ivory, 0.05);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba($brass, 0.06);
+}
+
+// ─── Magnetic Button ────────────────────────────────────
+
+.magnetic {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: -8px;
+    border-radius: 50%;
+    background: rgba($brass, 0.05);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  &:hover::before {
+    opacity: 1;
+  }
+}
+
+// ─── Reveal Utilities ───────────────────────────────────
+
+[data-reveal] {
+  will-change: transform, opacity;
+}
+
+[data-reveal="clip"] {
+  will-change: clip-path;
+}
+
+[data-reveal="scale"] {
+  will-change: transform, opacity, filter;
+}
+
+// ─── Stagger Delays ─────────────────────────────────────
+
+@for $i from 1 through 12 {
+  .stagger-#{$i} {
+    animation-delay: #{$i * 0.1}s;
+    transition-delay: #{$i * 0.1}s;
+  }
+}
+
+// ─── Reduced Motion ─────────────────────────────────────
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  [data-reveal],
+  [data-split-text],
+  [data-draw-line] {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+    filter: none !important;
+  }
+}

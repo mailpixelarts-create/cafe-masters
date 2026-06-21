@@ -1,0 +1,101 @@
+// THE NOIR — Design Tokens
+// ================================================
+
+// ─── Colors ─────────────────────────────────────────────
+
+$obsidian: #0B0B0B;
+$midnight: #141414;
+$brass: #B48A4A;
+$brass-light: #D4A85C;
+$brass-dark: #8A6A3A;
+$ivory: #F3EFE7;
+$wine: #4D1F28;
+$smoke: #BBBBBB;
+$velvet: #22181C;
+$charcoal: #1E1E1E;
+$shadow: #0D0D0D;
+
+// Glow variants
+$gold-glow: rgba(180, 138, 74, 0.15);
+$wine-glow: rgba(77, 31, 40, 0.2);
+$brass-glow: rgba(180, 138, 74, 0.08);
+
+// Surface colors
+$surface-1: rgba($midnight, 0.6);
+$surface-2: rgba($charcoal, 0.4);
+$surface-3: rgba($obsidian, 0.8);
+
+// ─── Typography ──────────────────────────────────────────
+
+$font-display: 'Canela', 'Cormorant Garamond', Georgia, serif;
+$font-body: 'Suisse International', 'Helvetica Neue', Arial, sans-serif;
+$font-mono: 'Neue Montreal Mono', 'SF Mono', 'Fira Code', monospace;
+
+// Font sizes (fluid)
+$text-xs: clamp(0.7rem, 0.66rem + 0.2vw, 0.8rem);
+$text-sm: clamp(0.8rem, 0.74rem + 0.3vw, 0.95rem);
+$text-base: clamp(0.9rem, 0.82rem + 0.4vw, 1.1rem);
+$text-lg: clamp(1.1rem, 1rem + 0.5vw, 1.35rem);
+$text-xl: clamp(1.3rem, 1.1rem + 1vw, 1.8rem);
+$text-2xl: clamp(1.8rem, 1.4rem + 2vw, 3rem);
+$text-3xl: clamp(2.5rem, 1.8rem + 3.5vw, 5rem);
+$text-4xl: clamp(3.5rem, 2.5rem + 5vw, 8rem);
+$text-hero: clamp(4rem, 2rem + 8vw, 12rem);
+
+// ─── Spacing ─────────────────────────────────────────────
+
+$space-xs: clamp(0.25rem, 0.2rem + 0.25vw, 0.5rem);
+$space-sm: clamp(0.5rem, 0.4rem + 0.5vw, 1rem);
+$space-md: clamp(1rem, 0.8rem + 1vw, 2rem);
+$space-lg: clamp(2rem, 1.5rem + 2.5vw, 4rem);
+$space-xl: clamp(3rem, 2rem + 5vw, 8rem);
+$space-2xl: clamp(5rem, 3rem + 8vw, 14rem);
+
+// ─── Layout ──────────────────────────────────────────────
+
+$max-width: 1400px;
+$gutter: clamp(1.5rem, 1rem + 2vw, 4rem);
+
+// ─── Transitions ─────────────────────────────────────────
+
+$ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+$ease-in-expo: cubic-bezier(0.7, 0, 0.84, 0);
+$ease-smooth: cubic-bezier(0.25, 0.1, 0.25, 1);
+$ease-dramatic: cubic-bezier(0.65, 0, 0.35, 1);
+$ease-elastic: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+// Duration tokens
+$duration-fast: 0.2s;
+$duration-normal: 0.4s;
+$duration-slow: 0.8s;
+$duration-dramatic: 1.2s;
+
+// ─── Z-index Layers ──────────────────────────────────────
+
+$z-cursor: 9999;
+$z-loader: 9000;
+$z-nav: 1000;
+$z-modal: 800;
+$z-overlay: 600;
+$z-content: 10;
+
+// ─── Breakpoints ─────────────────────────────────────────
+
+$bp-mobile: 480px;
+$bp-tablet: 768px;
+$bp-desktop: 1024px;
+$bp-wide: 1440px;
+
+// ─── Shadows ─────────────────────────────────────────────
+
+$shadow-sm: 0 2px 8px rgba($obsidian, 0.15);
+$shadow-md: 0 4px 20px rgba($obsidian, 0.2);
+$shadow-lg: 0 8px 40px rgba($obsidian, 0.3);
+$shadow-glow: 0 0 30px rgba($brass, 0.1);
+
+// ─── Border Radius ───────────────────────────────────────
+
+$radius-sm: 2px;
+$radius-md: 4px;
+$radius-lg: 8px;
+$radius-full: 50%;

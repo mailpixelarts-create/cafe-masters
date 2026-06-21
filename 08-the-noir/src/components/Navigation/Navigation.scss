@@ -1,0 +1,262 @@
+@import "../../styles/variables.scss";
+
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: $z-nav;
+  padding: $space-md 0;
+  transition: all 0.6s $ease-out-expo;
+
+  &--scrolled {
+    background: rgba($obsidian, 0.85);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    padding: $space-sm 0;
+    border-bottom: 1px solid rgba($brass, 0.08);
+  }
+
+  &__container {
+    max-width: $max-width;
+    margin: 0 auto;
+    padding: 0 $gutter;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  // ─── Logo ─────────────────────────────────────────
+  &__logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    text-decoration: none;
+    line-height: 1;
+    transition: all 0.4s $ease-out-expo;
+
+    &:hover {
+      transform: scale(1.02);
+    }
+  }
+
+  &__logo-the {
+    font-family: $font-body;
+    font-size: 0.5rem;
+    letter-spacing: 0.5em;
+    color: $smoke;
+    text-transform: uppercase;
+    opacity: 0.6;
+  }
+
+  &__logo-noir {
+    font-family: $font-display;
+    font-size: 1.4rem;
+    color: $brass;
+    font-weight: 300;
+    letter-spacing: 0.15em;
+  }
+
+  // ─── Desktop Links ────────────────────────────────
+  &__links {
+    display: flex;
+    gap: $space-lg;
+
+    @media (max-width: $bp-desktop) {
+      display: none;
+    }
+  }
+
+  &__link {
+    font-family: $font-body;
+    font-size: $text-xs;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: $smoke;
+    text-decoration: none;
+    position: relative;
+    padding: $space-xs 0;
+    overflow: hidden;
+    transition: color 0.3s ease;
+
+    &-text {
+      display: block;
+      transition: transform 0.4s $ease-out-expo;
+    }
+
+    &-hover {
+      position: absolute;
+      top: 50%;
+      left: 0;
+      transform: translateY(100%);
+      color: $brass;
+      transition: transform 0.4s $ease-out-expo;
+    }
+
+    &:hover {
+      .nav__link-text {
+        transform: translateY(-100%);
+      }
+      .nav__link-hover {
+        transform: translateY(-50%);
+      }
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 1px;
+      background: rgba($brass, 0.2);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.5s $ease-out-expo;
+    }
+
+    &:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+  }
+
+  // ─── Hamburger ────────────────────────────────────
+  &__hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px;
+    cursor: pointer;
+    z-index: 1001;
+    background: none;
+    border: none;
+
+    @media (max-width: $bp-desktop) {
+      display: flex;
+    }
+  }
+
+  &__hamburger-line {
+    display: block;
+    width: 24px;
+    height: 1px;
+    background: $brass;
+    transition: all 0.5s $ease-out-expo;
+    transform-origin: center;
+  }
+
+  &__hamburger--open {
+    .nav__hamburger-line--1 {
+      transform: translateY(4.5px) rotate(45deg);
+    }
+    .nav__hamburger-line--2 {
+      transform: translateY(-4.5px) rotate(-45deg);
+    }
+  }
+
+  // ─── Mobile Menu ──────────────────────────────────
+  &__mobile {
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+    clip-path: inset(0 0 100% 0);
+  }
+
+  &__mobile-bg {
+    position: absolute;
+    inset: 0;
+    background: $obsidian;
+    
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 30% 50%, rgba($brass, 0.03) 0%, transparent 50%);
+    }
+  }
+
+  &__mobile-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: $space-sm;
+    text-align: center;
+    perspective: 800px;
+  }
+
+  &__mobile-link {
+    display: flex;
+    align-items: center;
+    gap: $space-md;
+    text-decoration: none;
+    padding: $space-xs 0;
+    opacity: 0;
+    transform: translateY(40px) rotateX(-15deg);
+
+    &:hover {
+      .nav__mobile-link-label {
+        color: $brass;
+        transform: translateX(8px);
+      }
+      .nav__mobile-link-line {
+        transform: scaleX(1);
+        opacity: 0.3;
+      }
+    }
+  }
+
+  &__mobile-link-number {
+    font-family: $font-mono;
+    font-size: $text-xs;
+    color: rgba($brass, 0.3);
+    min-width: 24px;
+  }
+
+  &__mobile-link-label {
+    font-family: $font-display;
+    font-size: $text-3xl;
+    color: $ivory;
+    font-weight: 300;
+    transition: all 0.5s $ease-out-expo;
+  }
+
+  &__mobile-link-line {
+    flex: 1;
+    height: 1px;
+    background: rgba($brass, 0.2);
+    transform: scaleX(0);
+    transform-origin: left;
+    opacity: 0;
+    transition: all 0.6s $ease-out-expo;
+  }
+
+  &__mobile-footer {
+    position: absolute;
+    bottom: $space-lg;
+    display: flex;
+    align-items: center;
+    gap: $space-md;
+    opacity: 0;
+
+    span {
+      font-family: $font-mono;
+      font-size: 0.6rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba($smoke, 0.3);
+    }
+  }
+
+  &__mobile-divider {
+    width: 30px;
+    height: 1px;
+    background: rgba($brass, 0.2);
+  }
+}

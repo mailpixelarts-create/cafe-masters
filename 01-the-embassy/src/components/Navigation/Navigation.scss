@@ -1,0 +1,233 @@
+@import '../../styles/variables';
+
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: $z-nav;
+  padding: 1.5rem 0;
+  transition: all 0.5s $ease-out-expo;
+
+  &--scrolled {
+    background-color: rgba($color-primary, 0.95);
+    backdrop-filter: blur(20px);
+    padding: 1rem 0;
+    border-bottom: $border-thin;
+  }
+
+  &__container {
+    width: $container-width;
+    max-width: $max-width;
+    margin: 0 auto;
+    padding: 0 $section-padding-horizontal;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+    z-index: 101;
+  }
+
+  &__logo-mark {
+    color: $color-bronze;
+    font-size: 1rem;
+  }
+
+  &__logo-text {
+    font-family: $font-body;
+    font-size: 0.75rem;
+    font-weight: $fw-medium;
+    letter-spacing: $ls-widest;
+    text-transform: uppercase;
+    color: $color-text;
+  }
+
+  &__links {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+
+    @media (max-width: $bp-desktop) {
+      display: none;
+    }
+  }
+
+  &__link {
+    position: relative;
+    text-decoration: none;
+    padding: 0.25rem 0;
+
+    &-text {
+      font-family: $font-body;
+      font-size: $fs-caption;
+      text-transform: uppercase;
+      letter-spacing: $ls-wider;
+      color: $color-text;
+      transition: color $duration-fast ease;
+    }
+
+    &-line {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 1px;
+      background-color: $color-bronze;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 0.4s $ease-out-expo;
+    }
+
+    &:hover &-line {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+  }
+
+  &__actions {
+    @media (max-width: $bp-desktop) {
+      display: none;
+    }
+  }
+
+  &__cta {
+    font-family: $font-body;
+    font-size: $fs-caption;
+    text-transform: uppercase;
+    letter-spacing: $ls-wider;
+    color: $color-white;
+    background-color: $color-dark;
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    transition: all $duration-normal $ease-out-expo;
+
+    &:hover {
+      background-color: $color-bronze;
+    }
+  }
+
+  // ─── Burger ───
+  &__burger {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    padding: 8px;
+    z-index: 101;
+
+    @media (max-width: $bp-desktop) {
+      display: flex;
+    }
+
+    &-line {
+      display: block;
+      width: 24px;
+      height: 1px;
+      background-color: $color-text;
+      transition: all 0.4s $ease-out-expo;
+      transform-origin: center;
+    }
+
+    &--open &-line {
+      &:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+      }
+      &:nth-child(2) {
+        opacity: 0;
+      }
+      &:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+      }
+    }
+  }
+
+  // ─── Mobile Menu ───
+  &__mobile {
+    position: fixed;
+    inset: 0;
+    background-color: $color-primary;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 6rem $section-padding-horizontal;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.6s $ease-out-expo;
+    z-index: 100;
+
+    &--open {
+      opacity: 1;
+      visibility: visible;
+    }
+  }
+
+  &__mobile-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  &__mobile-link {
+    display: flex;
+    align-items: baseline;
+    gap: 1.5rem;
+    padding: 1rem 0;
+    text-decoration: none;
+    border-bottom: $border-thin;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.5s $ease-out-expo;
+
+    .nav__mobile--open & {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    &-index {
+      font-family: $font-mono;
+      font-size: $fs-caption;
+      color: $color-bronze;
+      letter-spacing: $ls-wider;
+    }
+
+    &-text {
+      font-family: $font-display;
+      font-size: clamp(2rem, 6vw, 3.5rem);
+      font-weight: $fw-light;
+      color: $color-text;
+      transition: color $duration-fast ease;
+    }
+
+    &:hover &-text {
+      color: $color-bronze;
+    }
+  }
+
+  &__mobile-footer {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding-top: 2rem;
+    border-top: $border-thin;
+  }
+
+  &__mobile-tagline {
+    font-size: $fs-caption;
+    text-transform: uppercase;
+    letter-spacing: $ls-wider;
+    color: $color-text-secondary;
+  }
+
+  &__mobile-cta {
+    font-size: $fs-body;
+    color: $color-bronze;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+}

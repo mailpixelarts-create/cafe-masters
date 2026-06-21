@@ -1,0 +1,104 @@
+@import "../../styles/variables.scss";
+
+.contact {
+  position: relative;
+  padding: $space-2xl 0;
+  background: $midnight;
+
+  &__container {
+    max-width: $max-width;
+    margin: 0 auto;
+    padding: 0 $gutter;
+  }
+
+  &__header {
+    text-align: center;
+    margin-bottom: $space-xl;
+  }
+
+  &__label {
+    font-family: $font-mono;
+    font-size: $text-xs;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: $brass;
+    display: block;
+    margin-bottom: $space-md;
+  }
+
+  &__title {
+    font-family: $font-display;
+    font-size: $text-3xl;
+    font-weight: 300;
+    color: $ivory;
+    line-height: 1.1;
+    margin: 0 0 $space-md;
+  }
+
+  &__divider {
+    width: 60px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, $brass, transparent);
+    margin: 0 auto;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: $space-lg;
+
+    @media (max-width: $bp-desktop) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (max-width: $bp-tablet) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__element {
+    padding: $space-lg 0;
+    border-bottom: 1px solid rgba($brass, 0.08);
+  }
+
+  &__element-label {
+    font-family: $font-mono;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: $smoke;
+    opacity: 0.5;
+    display: block;
+    margin-bottom: $space-sm;
+  }
+
+  &__element-value {
+    font-family: $font-body;
+    font-size: $text-base;
+    color: $ivory;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    display: inline-block;
+
+    &:hover {
+      color: $brass;
+    }
+  }
+
+  &__socials {
+    display: flex;
+    gap: $space-md;
+  }
+
+  &__social {
+    font-family: $font-body;
+    font-size: $text-sm;
+    color: $ivory;
+    text-decoration: none;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: $brass;
+    }
+  }
+}

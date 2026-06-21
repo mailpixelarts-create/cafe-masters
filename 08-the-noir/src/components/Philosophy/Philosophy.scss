@@ -1,0 +1,171 @@
+@import "../../styles/variables.scss";
+
+.philosophy {
+  position: relative;
+  padding: $space-2xl 0;
+  background: $obsidian;
+  overflow: hidden;
+
+  &__container {
+    max-width: $max-width;
+    margin: 0 auto;
+    padding: 0 $gutter;
+    position: relative;
+    z-index: 2;
+  }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    gap: $space-md;
+    margin-bottom: $space-xl;
+  }
+
+  &__label {
+    font-family: $font-mono;
+    font-size: $text-xs;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: $brass;
+    white-space: nowrap;
+  }
+
+  &__divider {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, rgba($brass, 0.4), transparent);
+  }
+
+  &__split {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: $space-xl;
+    margin-bottom: $space-2xl;
+
+    @media (max-width: $bp-desktop) {
+      grid-template-columns: 1fr;
+      gap: $space-lg;
+    }
+  }
+
+  &__split-text {
+    font-family: $font-display;
+    font-size: $text-2xl;
+    font-weight: 300;
+    color: $ivory;
+    line-height: 1.4;
+    letter-spacing: 0.01em;
+
+    .word {
+      display: inline-block;
+      opacity: 0.15;
+      transition: opacity 0.3s ease;
+    }
+  }
+
+  &__split-right {
+    display: flex;
+    flex-direction: column;
+    gap: $space-lg;
+  }
+
+  &__detail {
+    display: flex;
+    gap: $space-md;
+    padding-bottom: $space-lg;
+    border-bottom: 1px solid rgba($brass, 0.1);
+
+    &:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+  }
+
+  &__detail-number {
+    font-family: $font-mono;
+    font-size: $text-xs;
+    color: rgba($brass, 0.4);
+    line-height: 1;
+    padding-top: 4px;
+  }
+
+  &__detail-content {
+    h3 {
+      font-family: $font-display;
+      font-size: $text-xl;
+      font-weight: 400;
+      color: $brass;
+      margin-bottom: $space-xs;
+    }
+
+    p {
+      font-family: $font-body;
+      font-size: $text-sm;
+      color: $smoke;
+      line-height: 1.6;
+    }
+  }
+
+  &__quote-container {
+    text-align: center;
+    padding: $space-xl 0;
+    position: relative;
+  }
+
+  &__quote-mark {
+    font-family: $font-display;
+    font-size: 6rem;
+    color: rgba($brass, 0.15);
+    line-height: 1;
+    margin-bottom: calc(0px - #{$space-md});
+  }
+
+  &__quote {
+    font-family: $font-display;
+    font-size: $text-xl;
+    font-style: italic;
+    color: $ivory;
+    font-weight: 300;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto $space-lg;
+    border: none;
+    padding: 0;
+  }
+
+  &__quote-attribution {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: $space-sm;
+
+    span {
+      font-family: $font-mono;
+      font-size: $text-xs;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: $smoke;
+      opacity: 0.5;
+    }
+  }
+
+  &__quote-line {
+    width: 30px;
+    height: 1px;
+    background: rgba($brass, 0.3);
+  }
+
+  &__bg-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: $font-display;
+    font-size: clamp(8rem, 15vw, 25rem);
+    font-weight: 300;
+    color: rgba($brass, 0.02);
+    white-space: nowrap;
+    pointer-events: none;
+    user-select: none;
+  }
+}

@@ -1,0 +1,236 @@
+// ─── GLOBAL STYLES ───
+// THE EMBASSY — Reset & Base
+
+@import './variables';
+@import './animations';
+
+// ─── Reset ───
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: auto;
+  overflow-x: hidden;
+
+  &.is-loading {
+    overflow: hidden;
+  }
+
+  &.lenis {
+    height: auto;
+  }
+}
+
+body {
+  font-family: $font-body;
+  font-size: $fs-body;
+  font-weight: $fw-regular;
+  line-height: $lh-body;
+  color: $color-text;
+  background-color: $color-primary;
+  overflow-x: hidden;
+  min-height: 100vh;
+
+  &.is-loading {
+    overflow: hidden;
+  }
+}
+
+img,
+video,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: $transition-color;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+  outline: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  outline: none;
+}
+
+::selection {
+  background-color: $color-bronze;
+  color: $color-white;
+}
+
+// ─── Typography ───
+.display {
+  font-family: $font-display;
+  font-size: $fs-display;
+  font-weight: $fw-light;
+  line-height: $lh-tight;
+  letter-spacing: $ls-tight;
+  font-style: italic;
+}
+
+h1, .h1 {
+  font-family: $font-display;
+  font-size: $fs-h1;
+  font-weight: $fw-light;
+  line-height: $lh-heading;
+  letter-spacing: $ls-tight;
+}
+
+h2, .h2 {
+  font-family: $font-display;
+  font-size: $fs-h2;
+  font-weight: $fw-light;
+  line-height: $lh-heading;
+  letter-spacing: $ls-tight;
+}
+
+h3, .h3 {
+  font-family: $font-display;
+  font-size: $fs-h3;
+  font-weight: $fw-light;
+  line-height: $lh-heading;
+}
+
+h4, .h4 {
+  font-family: $font-display;
+  font-size: $fs-h4;
+  font-weight: $fw-light;
+  line-height: $lh-heading;
+}
+
+.body-lg {
+  font-size: $fs-body-lg;
+  line-height: $lh-body;
+}
+
+.body-small {
+  font-size: $fs-small;
+}
+
+.caption {
+  font-size: $fs-caption;
+  text-transform: uppercase;
+  letter-spacing: $ls-wider;
+  font-weight: $fw-medium;
+}
+
+.mono {
+  font-family: $font-mono;
+}
+
+.label {
+  font-family: $font-body;
+  font-size: $fs-caption;
+  text-transform: uppercase;
+  letter-spacing: $ls-widest;
+  font-weight: $fw-medium;
+}
+
+// ─── Layout ───
+.container {
+  width: $container-width;
+  max-width: $max-width;
+  margin: 0 auto;
+  padding: 0 $section-padding-horizontal;
+}
+
+.section {
+  padding: $section-padding 0;
+  position: relative;
+}
+
+.section--full {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.grid {
+  display: grid;
+  gap: $grid-gap;
+}
+
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
+
+@media (max-width: $bp-tablet) {
+  .grid-2, .grid-3, .grid-4 {
+    grid-template-columns: 1fr;
+  }
+}
+
+// ─── Utility ───
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.overflow-hidden {
+  overflow: hidden;
+}
+
+.relative {
+  position: relative;
+}
+
+// ─── Custom Cursor ───
+@media (pointer: fine) {
+  body {
+    cursor: none;
+  }
+
+  a, button, [role="button"] {
+    cursor: none;
+  }
+}
+
+// ─── Smooth Scroll ───
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}

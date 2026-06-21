@@ -1,0 +1,74 @@
+@import "../../styles/variables.scss";
+
+.smoke-particles {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.smoke-particle {
+  position: absolute;
+  bottom: -20%;
+  border-radius: 50%;
+  filter: blur(40px);
+  opacity: 0;
+  animation: smokeRise linear infinite;
+  will-change: transform, opacity;
+
+  &--brass {
+    background: radial-gradient(circle, rgba($brass, 0.06) 0%, transparent 70%);
+  }
+
+  &--smoke {
+    background: radial-gradient(circle, rgba($smoke, 0.04) 0%, transparent 70%);
+  }
+
+  &--wine {
+    background: radial-gradient(circle, rgba($wine, 0.05) 0%, transparent 70%);
+  }
+
+  // Varied sizes
+  @for $i from 1 through 10 {
+    &:nth-child(#{$i}) {
+      width: #{80 + ($i * 20)}px;
+      height: #{80 + ($i * 20)}px;
+    }
+  }
+
+  @for $i from 11 through 20 {
+    &:nth-child(#{$i}) {
+      width: #{120 + (($i - 10) * 15)}px;
+      height: #{120 + (($i - 10) * 15)}px;
+    }
+  }
+
+  @for $i from 21 through 30 {
+    &:nth-child(#{$i}) {
+      width: #{100 + (($i - 20) * 25)}px;
+      height: #{100 + (($i - 20) * 25)}px;
+    }
+  }
+}
+
+@keyframes smokeRise {
+  0% {
+    opacity: 0;
+    transform: translateY(0) translateX(0) scale(0.5);
+  }
+  10% {
+    opacity: 0.15;
+  }
+  50% {
+    opacity: 0.08;
+    transform: translateY(-40vh) translateX(20px) scale(1.2);
+  }
+  90% {
+    opacity: 0.02;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-80vh) translateX(-10px) scale(1.8);
+  }
+}

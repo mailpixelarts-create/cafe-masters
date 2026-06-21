@@ -1,0 +1,142 @@
+@import '../../styles/variables';
+
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: $z-loader;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: $color-primary;
+
+  &__blueprint-grid {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    pointer-events: none;
+    opacity: 0;
+  }
+
+  &__grid-line {
+    border: 0.5px solid rgba($color-bronze, 0.04);
+  }
+
+  &__content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $space-xl;
+  }
+
+  &__architectural {
+    width: 80px;
+    height: 80px;
+    opacity: 0;
+
+    svg {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  &__circle {
+    stroke: $color-bronze;
+    fill: none;
+    stroke-dasharray: 500;
+    stroke-dashoffset: 500;
+
+    &--outer { stroke-width: 0.5; }
+    &--inner { stroke-width: 0.5; }
+  }
+
+  &__triangle {
+    stroke: $color-bronze;
+    stroke-width: 0.5;
+    fill: none;
+    stroke-dasharray: 300;
+    stroke-dashoffset: 300;
+  }
+
+  &__center-line {
+    stroke: $color-bronze;
+    stroke-width: 0.5;
+    stroke-dasharray: 80;
+    stroke-dashoffset: 80;
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    opacity: 0;
+    line-height: 1;
+  }
+
+  &__name-the {
+    font-family: $font-body;
+    font-size: $fs-caption;
+    letter-spacing: $ls-widest;
+    color: $color-text-secondary;
+    text-transform: uppercase;
+  }
+
+  &__name-embassy {
+    font-family: $font-display;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    color: $color-text;
+    font-weight: $fw-light;
+    letter-spacing: $ls-widest;
+    text-transform: uppercase;
+  }
+
+  &__line-container {
+    width: 100px;
+    height: 1px;
+    background: rgba($color-text, 0.08);
+    overflow: hidden;
+    opacity: 0;
+  }
+
+  &__line {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, $color-bronze, transparent);
+    transform: translateX(-100%);
+  }
+
+  &__status {
+    opacity: 0;
+
+    span {
+      font-family: $font-body;
+      font-size: 0.6rem;
+      letter-spacing: $ls-wider;
+      text-transform: uppercase;
+      color: $color-text-secondary;
+    }
+  }
+
+  &__year {
+    display: flex;
+    align-items: center;
+    gap: $space-sm;
+    opacity: 0;
+  }
+
+  &__year-prefix {
+    font-family: $font-mono;
+    font-size: 0.5rem;
+    color: $color-text-secondary;
+  }
+
+  &__year-value {
+    font-family: $font-mono;
+    font-size: $fs-caption;
+    color: $color-bronze;
+    letter-spacing: $ls-wide;
+  }
+}

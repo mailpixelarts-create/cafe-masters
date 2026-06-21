@@ -1,0 +1,451 @@
+@import '../../styles/variables';
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 700px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: $color-primary;
+  overflow: hidden;
+
+  // ─── Architectural Blueprint Layer ─────────────────
+  &__architecture {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  &__blueprint {
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+  }
+
+  &__grid-line {
+    stroke: rgba($color-bronze, 0.06);
+    stroke-width: 0.5;
+    stroke-dasharray: 8 8;
+  }
+
+  &__facade {
+    stroke: rgba($color-bronze, 0.12);
+    stroke-width: 1;
+    fill: none;
+    stroke-dasharray: 2000;
+    stroke-dashoffset: 2000;
+  }
+
+  &__inner {
+    stroke: rgba($color-bronze, 0.08);
+    stroke-width: 0.5;
+    fill: none;
+    stroke-dasharray: 2000;
+    stroke-dashoffset: 2000;
+  }
+
+  &__column {
+    stroke: rgba($color-bronze, 0.1);
+    stroke-width: 0.5;
+    stroke-dasharray: 400;
+    stroke-dashoffset: 400;
+  }
+
+  &__pediment {
+    stroke: rgba($color-bronze, 0.15);
+    stroke-width: 1;
+    fill: none;
+    stroke-dasharray: 1000;
+    stroke-dashoffset: 1000;
+  }
+
+  &__door {
+    stroke: rgba($color-bronze, 0.12);
+    stroke-width: 0.5;
+    fill: none;
+    stroke-dasharray: 600;
+    stroke-dashoffset: 600;
+  }
+
+  &__door-handle {
+    fill: rgba($color-bronze, 0.2);
+    opacity: 0;
+  }
+
+  // ─── Overlays ─────────────────────────────────────
+  &__vignette {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at center, transparent 40%, rgba($color-primary, 0.8) 100%);
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  &__noise {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    opacity: 0.025;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  // ─── Content ──────────────────────────────────────
+  &__content {
+    position: relative;
+    z-index: 5;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $space-lg;
+    padding: 0 $section-padding-horizontal;
+    max-width: 900px;
+  }
+
+  // ─── Passport Stamp ───────────────────────────────
+  &__passport {
+    position: absolute;
+    top: -60px;
+    right: -40px;
+    opacity: 0;
+    transform: rotate(-12deg);
+  }
+
+  &__passport-stamp {
+    width: 100px;
+    height: 100px;
+    border: 2px solid rgba($color-bronze, 0.3);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+
+    span {
+      font-family: $font-mono;
+      font-size: 0.6rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: $color-bronze;
+      opacity: 0.6;
+    }
+  }
+
+  // ─── Tag ──────────────────────────────────────────
+  &__tag {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: $space-md;
+    opacity: 0;
+
+    &-dash {
+      width: 40px;
+      height: 1px;
+      background: rgba($color-bronze, 0.4);
+    }
+
+    span {
+      font-family: $font-body;
+      font-size: $fs-caption;
+      text-transform: uppercase;
+      letter-spacing: $ls-widest;
+      color: $color-bronze;
+      white-space: nowrap;
+    }
+  }
+
+  // ─── Title ────────────────────────────────────────
+  &__title {
+    font-family: $font-display;
+    font-size: $fs-display;
+    font-weight: $fw-light;
+    font-style: italic;
+    line-height: $lh-tight;
+    color: $color-text;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  &__title-line {
+    display: block;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(100%);
+
+    &--accent {
+      color: $color-bronze;
+    }
+  }
+
+  // ─── Divider ──────────────────────────────────────
+  &__divider {
+    display: flex;
+    align-items: center;
+    gap: $space-md;
+    opacity: 0;
+  }
+
+  &__divider-line {
+    width: 60px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba($color-bronze, 0.4), transparent);
+    transform: scaleX(0);
+  }
+
+  &__divider-emblem {
+    width: 24px;
+    height: 24px;
+    color: $color-bronze;
+    opacity: 0.4;
+    transform: scale(0) rotate(-45deg);
+
+    svg {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  // ─── Subtitle ─────────────────────────────────────
+  &__subtitle {
+    font-family: $font-body;
+    font-size: $fs-body-lg;
+    font-weight: $fw-light;
+    line-height: $lh-body;
+    color: $color-text-secondary;
+    max-width: 550px;
+    margin: 0;
+    opacity: 0;
+  }
+
+  // ─── Actions ──────────────────────────────────────
+  &__actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: $space-xl;
+    opacity: 0;
+  }
+
+  &__btn {
+    display: inline-flex;
+    align-items: center;
+    gap: $space-sm;
+    font-family: $font-body;
+    font-size: $fs-caption;
+    text-transform: uppercase;
+    letter-spacing: $ls-wider;
+    text-decoration: none;
+    padding: $space-md $space-2xl;
+    transition: all $duration-normal $ease-out-expo;
+    position: relative;
+    overflow: hidden;
+
+    &--primary {
+      background-color: $color-text;
+      color: $color-primary;
+
+      &::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: $color-bronze;
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.5s $ease-out-expo;
+      }
+
+      &:hover::before {
+        transform: scaleX(1);
+      }
+
+      span, svg {
+        position: relative;
+        z-index: 1;
+      }
+
+      &:hover {
+        color: $color-white;
+      }
+    }
+
+    &--secondary {
+      color: $color-text;
+      border: 1px solid rgba($color-text, 0.2);
+
+      &:hover {
+        border-color: $color-bronze;
+        color: $color-bronze;
+      }
+    }
+  }
+
+  // ─── Meta ─────────────────────────────────────────
+  &__meta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: $space-2xl;
+    opacity: 0;
+
+    @media (max-width: $bp-tablet) {
+      flex-direction: column;
+      gap: $space-md;
+    }
+  }
+
+  &__meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: $space-xs;
+  }
+
+  &__meta-label {
+    font-family: $font-body;
+    font-size: 0.625rem;
+    text-transform: uppercase;
+    letter-spacing: $ls-widest;
+    color: $color-bronze;
+  }
+
+  &__meta-value {
+    font-family: $font-mono;
+    font-size: $fs-caption;
+    color: $color-text-secondary;
+    letter-spacing: $ls-wide;
+  }
+
+  &__meta-divider {
+    width: 1px;
+    height: 30px;
+    background-color: rgba($color-text, 0.1);
+
+    @media (max-width: $bp-tablet) {
+      display: none;
+    }
+  }
+
+  // ─── Scroll Indicator ─────────────────────────────
+  &__scroll-indicator {
+    position: absolute;
+    bottom: $space-2xl;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $space-sm;
+    z-index: 5;
+    opacity: 0;
+  }
+
+  &__scroll-text {
+    font-family: $font-mono;
+    font-size: 0.6rem;
+    letter-spacing: $ls-widest;
+    text-transform: uppercase;
+    color: $color-text-secondary;
+  }
+
+  &__scroll-track {
+    width: 1px;
+    height: 40px;
+    background: rgba($color-text, 0.1);
+    position: relative;
+    overflow: hidden;
+  }
+
+  &__scroll-thumb {
+    width: 100%;
+    height: 12px;
+    background: $color-bronze;
+    position: absolute;
+    top: -12px;
+    animation: scrollThumb 2s ease-in-out infinite;
+  }
+
+  // ─── Coordinates ──────────────────────────────────
+  &__coordinates {
+    position: absolute;
+    bottom: $space-2xl;
+    right: $space-2xl;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+    z-index: 5;
+    opacity: 0;
+
+    span {
+      font-family: $font-mono;
+      font-size: 0.6rem;
+      letter-spacing: $ls-wide;
+      color: rgba($color-text, 0.2);
+    }
+
+    @media (max-width: $bp-tablet) {
+      display: none;
+    }
+  }
+
+  // ─── Corners ──────────────────────────────────────
+  &__corner {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    z-index: 5;
+    opacity: 0;
+
+    &::before,
+    &::after {
+      content: '';
+      position: absolute;
+      background: rgba($color-bronze, 0.3);
+    }
+
+    &--tl {
+      top: $space-2xl;
+      left: $space-2xl;
+      &::before { top: 0; left: 0; width: 100%; height: 1px; }
+      &::after { top: 0; left: 0; width: 1px; height: 100%; }
+    }
+
+    &--tr {
+      top: $space-2xl;
+      right: $space-2xl;
+      &::before { top: 0; right: 0; width: 100%; height: 1px; }
+      &::after { top: 0; right: 0; width: 1px; height: 100%; }
+    }
+
+    &--bl {
+      bottom: $space-2xl;
+      left: $space-2xl;
+      &::before { bottom: 0; left: 0; width: 100%; height: 1px; }
+      &::after { bottom: 0; left: 0; width: 1px; height: 100%; }
+    }
+
+    &--br {
+      bottom: $space-2xl;
+      right: $space-2xl;
+      &::before { bottom: 0; right: 0; width: 100%; height: 1px; }
+      &::after { bottom: 0; right: 0; width: 1px; height: 100%; }
+    }
+  }
+}
+
+@keyframes scrollThumb {
+  0% { top: -12px; opacity: 0; }
+  20% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { top: 40px; opacity: 0; }
+}
