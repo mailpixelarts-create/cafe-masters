@@ -162,13 +162,17 @@ export default function Story() {
               <div className="story-image-parallax">
                 <div className="img-wrapper story-image">
                   <img
-                    src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=800&q=80"
+                    src="/the-oasis-images/23-copper-hammam.jpg"
                     alt="Coffee beans being poured in desert sunlight"
                     loading="lazy"
                   />
                 </div>
               </div>
               <div className="story-image-accent" />
+            </div>
+
+            <div className="story-travertine-detail">
+              <img src="/the-oasis-images/10-travertine-detail.jpg" alt="Travertine wall detail" loading="lazy" />
             </div>
 
             <div className="story-map">

@@ -86,7 +86,16 @@
   &__image {
     position: relative;
     width: 100%;
+    height: 100%;
+    overflow: hidden;
     transition: transform 0.8s $ease-out-expo;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
 
     .gallery__image-wrapper:hover & {
       transform: scale(1.03);
@@ -148,6 +157,14 @@
     width: 100%;
     height: 100%;
     position: relative;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
   }
 
   &__stack-overlay {

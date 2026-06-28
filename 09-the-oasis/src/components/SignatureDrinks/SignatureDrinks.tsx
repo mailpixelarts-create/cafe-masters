@@ -98,13 +98,18 @@ export default function SignatureDrinks() {
     <section ref={sectionRef} className="signature section" id="signature">
       <div className="container">
         <div className="signature-header">
-          <div className="signature-label section-label">Signature Drinks</div>
-          <h2 className="signature-title section-title">
-            Crafted in<br />the Desert
-          </h2>
-          <p className="section-subtitle">
-            Each creation tells a story of origin, craft, and the transformative power of fire and water.
-          </p>
+          <div className="signature-header-content">
+            <div className="signature-label section-label">Signature Drinks</div>
+            <h2 className="signature-title section-title">
+              Crafted in<br />the Desert
+            </h2>
+            <p className="section-subtitle">
+              Each creation tells a story of origin, craft, and the transformative power of fire and water.
+            </p>
+          </div>
+          <div className="signature-header-image">
+            <img src="/the-oasis-images/33-coffee-tasting-flight.jpg" alt="Coffee tasting flight" loading="lazy" />
+          </div>
         </div>
 
         <div className="signature-grid">

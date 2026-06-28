@@ -50,14 +50,7 @@ export default function MountainStory() {
           <div className="mountain-story__visual">
             <div className="mountain-story__image reveal-scale">
               <div className="mountain-story__image-frame">
-                <div className="mountain-story__image-placeholder">
-                  <svg viewBox="0 0 400 500" fill="none">
-                    <rect width="400" height="500" fill="#e8f4f8"/>
-                    <path d="M0,500 L100,350 L200,400 L300,250 L400,300 L400,500 Z" fill="#28435E" opacity="0.3"/>
-                    <path d="M0,500 L150,380 L300,320 L400,380 L400,500 Z" fill="#28435E" opacity="0.5"/>
-                    <circle cx="300" cy="120" r="50" fill="#ffd700" opacity="0.4"/>
-                  </svg>
-                </div>
+                <img src="/images/07_mountain_story.png" alt="Mountain story - the summit journey" className="mountain-story__image-photo" />
               </div>
             </div>
             <div className="mountain-story__accent reveal" />

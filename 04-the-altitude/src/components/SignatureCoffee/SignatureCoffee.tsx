@@ -61,16 +61,11 @@ export default function SignatureCoffee() {
               </div>
 
               <div className="signature-coffee__card-visual">
-                <div className="signature-coffee__card-cup">
-                  <svg viewBox="0 0 120 120" fill="none">
-                    <ellipse cx="60" cy="95" rx="35" ry="8" fill="rgba(40,67,94,0.1)"/>
-                    <path d="M30,50 Q30,95 60,95 Q90,95 90,50 Z" fill="rgba(40,67,94,0.08)" stroke="rgba(40,67,94,0.3)" strokeWidth="1"/>
-                    <path d="M35,50 Q35,90 60,90 Q85,90 85,50 Z" fill="rgba(255,255,255,0.5)"/>
-                  </svg>
-                  <div className="signature-coffee__steam">
-                    <span /><span /><span />
-                  </div>
-                </div>
+                <img
+                  className="signature-coffee__card-image"
+                  src={coffee.image}
+                  alt={`${coffee.name} coffee`}
+                />
               </div>
 
               <div className="signature-coffee__card-content">

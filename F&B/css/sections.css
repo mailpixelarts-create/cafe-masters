@@ -1,0 +1,224 @@
+/* ==========================================================
+   --F&B — sections.css
+   Hero, Covers, Layout
+   ========================================================== */
+
+/* =============================================
+   HERO
+   ============================================= */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.hero-inner {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* BRAND TITLE */
+.hero-volume {
+  font-family: 'DM Mono', monospace;
+  font-weight: 300;
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1;
+  letter-spacing: .4em;
+  opacity: 0;
+  animation: heroVolumeIn 1.4s cubic-bezier(0.22, 1, 0.36, 1) 0.3s forwards;
+}
+@keyframes heroVolumeIn {
+  0%   { opacity: 0; letter-spacing: .5em; }
+  100% { opacity: 1; letter-spacing: .4em; }
+}
+
+/* SUBTITLE */
+.hero-collections {
+  font-family: 'DM Mono', monospace;
+  font-size: clamp(.55rem, 1vw, .7rem);
+  letter-spacing: .5em;
+  opacity: 0;
+  margin-top: 20px;
+  animation: heroFade 0.8s ease 1.2s forwards;
+}
+@keyframes heroFade {
+  to { opacity: 0.35; }
+}
+
+/* Scroll hint */
+.scroll-hint {
+  position: absolute;
+  bottom: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  opacity: 0;
+  animation: heroFade 0.5s ease 2s forwards;
+}
+.scroll-line {
+  width: 1px;
+  height: 36px;
+  background: var(--ink);
+  opacity: .15;
+  animation: scrollPulse 2s ease-in-out 2s infinite;
+  transform-origin: top;
+}
+@keyframes scrollPulse {
+  0%, 100% { opacity: .06; transform: scaleY(0.5); }
+  50%      { opacity: .2; transform: scaleY(1); }
+}
+
+/* =============================================
+   COVERS WRAPPER — Vertical Snap Scroll
+   ============================================= */
+.covers-wrapper {
+  position: relative;
+}
+
+/* =============================================
+   COVER PANEL
+   ============================================= */
+.cover-panel {
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 6vw;
+  padding: 0 8vw;
+  position: relative;
+  overflow: hidden;
+}
+
+/* COVER TEXT */
+.cover-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  opacity: 0;
+}
+.cover-num {
+  font-family: 'DM Mono', monospace;
+  font-size: .6rem;
+  letter-spacing: .35em;
+  opacity: .2;
+  margin-bottom: 20px;
+}
+.cover-name {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-size: clamp(2.5rem, 6vw, 6rem);
+  line-height: .9;
+  letter-spacing: -.02em;
+  margin-bottom: 12px;
+}
+.cover-world {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.2rem, 2.5vw, 2.5rem);
+  opacity: .7;
+  margin-bottom: 24px;
+}
+.cover-location {
+  font-family: 'DM Mono', monospace;
+  font-size: .55rem;
+  letter-spacing: .35em;
+  opacity: .3;
+  margin-bottom: 40px;
+}
+.cover-enter {
+  font-family: 'DM Mono', monospace;
+  font-size: .7rem;
+  letter-spacing: .3em;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  padding-bottom: 4px;
+  transition: color .4s;
+}
+.cover-enter::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0;
+  width: 0; height: 1px;
+  background: var(--accent);
+  transition: width .5s var(--ease);
+}
+.cover-enter:hover {
+  color: var(--accent);
+}
+.cover-enter:hover::after {
+  width: 100%;
+}
+
+/* COVER IMAGE */
+.cover-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 75vh;
+  opacity: 0;
+}
+.cover-image img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  transition: transform .6s var(--ease-out);
+}
+.cover-image img:hover {
+  transform: scale(1.02);
+}
+
+/* =============================================
+   ALTERNATE PANEL STYLES — Visual Variety
+   ============================================= */
+
+/* Light backgrounds get subtle border */
+.cover-panel[data-bg="#FFFFFF"] .cover-image img,
+.cover-panel[data-bg="#E8E8E8"] .cover-image img,
+.cover-panel[data-bg="#C4A882"] .cover-image img {
+  border: 1px solid rgba(17,17,17,.08);
+}
+
+/* Dark backgrounds get soft glow */
+.cover-panel[data-bg="#0D0D0D"] .cover-image img,
+.cover-panel[data-bg="#0A0A0A"] .cover-image img,
+.cover-panel[data-bg="#000000"] .cover-image img {
+  box-shadow: 0 0 60px rgba(240,237,230,.03);
+}
+
+/* =============================================
+   MOBILE — SECTION OVERRIDES
+   ============================================= */
+@media (max-width: 1000px) {
+  .hero-volume { font-size: clamp(1.5rem, 8vw, 2.5rem); letter-spacing: .3em; }
+
+  .cover-panel {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+    gap: 30px;
+    padding: 80px 6vw 40px;
+    height: auto;
+    min-height: 100vh;
+  }
+  .cover-text {
+    padding-top: 20px;
+  }
+  .cover-name { font-size: clamp(2rem, 10vw, 3.5rem); }
+  .cover-world { font-size: clamp(1rem, 4vw, 1.5rem); }
+  .cover-image {
+    height: 50vh;
+    max-height: 500px;
+  }
+  .cover-image img {
+    max-width: 80vw;
+  }
+}

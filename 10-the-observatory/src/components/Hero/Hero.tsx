@@ -84,6 +84,11 @@ function Hero() {
 
   return (
     <section className="hero" ref={heroRef}>
+      <div className="hero__bg">
+        <img src="/images/16_hero_observatory_at_twilight.jpg" alt="" className="hero__bg-image" />
+        <div className="hero__bg-overlay" />
+      </div>
+
       <canvas ref={starsRef} className="hero__stars" />
 
       <div className="hero__nebula hero__nebula--left" />

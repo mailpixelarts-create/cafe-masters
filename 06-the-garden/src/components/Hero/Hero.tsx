@@ -15,6 +15,7 @@ export default function Hero() {
 
   return (
     <section className="hero" ref={heroRef}>
+      <img src="/images/15-hero-glass-roof.jpg" alt="" className="hero__bg-image" aria-hidden="true" />
       <div className="hero__botanical">
         <div className="hero__light-rays">
           <div className="hero__ray hero__ray--1" />

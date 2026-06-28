@@ -3,6 +3,12 @@ import { staggerRevealOnScroll, revealOnScroll } from '../../animations/sections
 import { JOURNAL_ENTRIES } from '../../utils/constants';
 import './Journal.scss';
 
+const JOURNAL_IMAGES = [
+  '/images/08-journal-cultural-diplomacy.jpg',
+  '/images/09-journal-literary-evening.jpg',
+  '/images/10-journal-seasonal-exhibition.jpg',
+];
+
 export default function Journal() {
   const headerRef = useRef<HTMLDivElement>(null);
   const cardsRef = useRef<HTMLDivElement>(null);
@@ -34,13 +40,15 @@ export default function Journal() {
         </div>
 
         <div className="journal__grid" ref={cardsRef}>
-          {JOURNAL_ENTRIES.map((entry) => (
+          {JOURNAL_ENTRIES.map((entry, i) => (
             <article key={entry.title} className="journal__card">
               <div className="journal__card-image">
                 <div className="journal__card-visual image-hover">
-                  <div className="journal__card-placeholder">
-                    <span className="journal__card-placeholder-icon">◆</span>
-                  </div>
+                  <img
+                    src={JOURNAL_IMAGES[i]}
+                    alt={entry.title}
+                    loading="lazy"
+                  />
                 </div>
                 <span className="journal__card-category caption">{entry.category}</span>
               </div>

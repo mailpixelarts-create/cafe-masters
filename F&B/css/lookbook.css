@@ -1,0 +1,333 @@
+/* ==========================================================
+   --F&B LOOKBOOK — Wide Frame Design
+   Full-width cinematic project frames
+   ========================================================== */
+
+/* RESET */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* CUSTOM PROPERTIES */
+:root {
+  --bg: #F5F3EE;
+  --ink: #1A1A1A;
+  --muted: #8A8A8A;
+  --border: #E0DDD8;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* BODY */
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a { text-decoration: none; color: inherit; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* =============================================
+   HEADER
+   ============================================= */
+.header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 48px;
+  z-index: 100;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  transition: background 0.3s ease, backdrop-filter 0.3s ease;
+}
+.brand {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 0.2em;
+}
+.header-nav {
+  display: flex;
+  gap: 32px;
+}
+.nav-link {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: var(--muted);
+  transition: color 0.3s ease;
+}
+.nav-link:hover {
+  color: var(--ink);
+}
+
+/* =============================================
+   HERO
+   ============================================= */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 120px 48px 80px;
+  position: relative;
+}
+.hero-tag {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  color: var(--muted);
+  margin-bottom: 40px;
+}
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-size: clamp(4rem, 12vw, 10rem);
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  margin-bottom: 40px;
+}
+.hero-sub {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.8;
+  max-width: 320px;
+}
+.hero-scroll {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.scroll-text {
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  color: var(--muted);
+}
+.scroll-line {
+  width: 1px;
+  height: 40px;
+  background: var(--border);
+  position: relative;
+  overflow: hidden;
+}
+.scroll-line::after {
+  content: '';
+  position: absolute;
+  top: -100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--ink);
+  animation: scrollLine 2s ease-in-out infinite;
+}
+@keyframes scrollLine {
+  0% { top: -100%; }
+  50% { top: 100%; }
+  100% { top: 100%; }
+}
+
+/* =============================================
+   WIDE FRAMES — Full-width project cards
+   ============================================= */
+.frames {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  background: var(--border);
+}
+
+.frame {
+  position: relative;
+  width: 100%;
+  height: 70vh;
+  min-height: 500px;
+  overflow: hidden;
+  background: #E8E5E0;
+}
+
+.frame-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  cursor: pointer;
+}
+
+.frame--soon .frame-link {
+  cursor: default;
+}
+
+/* Frame Image */
+.frame-image {
+  position: absolute;
+  inset: 0;
+}
+.frame-image img {
+  transition: transform 0.8s var(--ease);
+}
+.frame:hover .frame-image img {
+  transform: scale(1.03);
+}
+
+/* Frame Overlay — info positioned over the image */
+.frame-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 48px;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.7) 0%,
+    rgba(0,0,0,0.2) 40%,
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.5s var(--ease);
+}
+.frame:hover .frame-overlay {
+  opacity: 1;
+}
+
+/* Frame Info */
+.frame-num {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 12px;
+}
+.frame-name {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1;
+  color: #fff;
+  margin-bottom: 8px;
+}
+.frame-world {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  color: rgba(255,255,255,0.7);
+  margin-bottom: 12px;
+}
+.frame-loc {
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  color: rgba(255,255,255,0.5);
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+.frame-enter {
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border: 1px solid rgba(255,255,255,0.3);
+  transition: all 0.3s ease;
+  width: fit-content;
+}
+.frame:hover .frame-enter {
+  background: #fff;
+  color: var(--ink);
+  border-color: #fff;
+}
+
+/* Coming Soon */
+.frame-enter--soon {
+  border-color: rgba(255,255,255,0.2);
+  color: rgba(255,255,255,0.5);
+  font-style: italic;
+  letter-spacing: 0.05em;
+}
+.frame--soon:hover .frame-overlay {
+  opacity: 1;
+}
+.frame--soon:hover .frame-image img {
+  transform: none;
+}
+.frame--soon:hover .frame-enter--soon {
+  background: transparent;
+  color: rgba(255,255,255,0.5);
+  border-color: rgba(255,255,255,0.2);
+}
+
+/* =============================================
+   FOOTER
+   ============================================= */
+.footer {
+  padding: 48px;
+  border-top: 1px solid var(--border);
+  background: var(--bg);
+}
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-brand {
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 0.15em;
+}
+.footer-copy {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* =============================================
+   RESPONSIVE
+   ============================================= */
+@media (max-width: 1024px) {
+  .frame {
+    height: 60vh;
+    min-height: 400px;
+  }
+  .frame-overlay {
+    padding: 36px;
+  }
+}
+
+@media (max-width: 640px) {
+  .header {
+    padding: 20px 24px;
+  }
+  .hero {
+    padding: 100px 24px 60px;
+  }
+  .hero-title {
+    font-size: clamp(3rem, 15vw, 5rem);
+  }
+  .frame {
+    height: 50vh;
+    min-height: 350px;
+  }
+  .frame-overlay {
+    padding: 24px;
+  }
+  .frame-name {
+    font-size: clamp(1.5rem, 8vw, 2.5rem);
+  }
+  .footer {
+    padding: 32px 24px;
+  }
+  .footer-inner {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+}

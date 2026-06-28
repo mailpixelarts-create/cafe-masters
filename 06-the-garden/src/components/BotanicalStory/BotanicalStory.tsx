@@ -37,12 +37,12 @@ const BotanicalStory = () => {
           <div className="botanical-story__stack reveal">
             <div className="botanical-story__image-card botanical-story__image-card--1">
               <div className="botanical-story__image-mask">
-                <div className="botanical-story__image" />
+                <img src="/images/13-victorian-exterior.jpg" alt="Victorian glasshouse exterior" className="botanical-story__image" />
               </div>
             </div>
             <div className="botanical-story__image-card botanical-story__image-card--2">
               <div className="botanical-story__image-mask botanical-story__image-mask--organic">
-                <div className="botanical-story__image botanical-story__image--alt" />
+                <img src="/images/14-botanical-specimen.jpg" alt="Rare botanical specimen" className="botanical-story__image botanical-story__image--alt" />
               </div>
             </div>
           </div>

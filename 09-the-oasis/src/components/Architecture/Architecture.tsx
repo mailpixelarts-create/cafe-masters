@@ -116,7 +116,7 @@ export default function Architecture() {
             <div className="arch-image-item arch-image-parallax">
               <div className="img-wrapper arch-image">
                 <img
-                  src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80"
+                  src="/the-oasis-images/20-palm-shaded-terrace.jpg"
                   alt="Travertine arch detail"
                   loading="lazy"
                 />
@@ -125,7 +125,7 @@ export default function Architecture() {
             <div className="arch-image-item">
               <div className="img-wrapper arch-image">
                 <img
-                  src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=800&q=80"
+                  src="/the-oasis-images/21-oasis-water-channel.jpg"
                   alt="Desert architecture at golden hour"
                   loading="lazy"
                 />
@@ -166,7 +166,7 @@ export default function Architecture() {
         <div className="arch-large-image">
           <div className="img-wrapper">
             <img
-              src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1400&q=80"
+              src="/the-oasis-images/22-desert-approach.jpg"
               alt="THE OASIS interior - travertine and light"
               loading="lazy"
             />

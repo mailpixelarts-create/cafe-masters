@@ -48,7 +48,7 @@ export default function Reservation() {
             <h3 className="reservation__confirmation-title">Reservation Confirmed</h3>
             <p className="reservation__confirmation-text">
               Thank you, {formData.name}. We've sent a confirmation to {formData.email}.<br />
-              We look forward to welcoming you to The Atelier.
+              We look forward to welcoming you to The Aphelion.
             </p>
             <button className="reservation__confirmation-btn hover-target" onClick={() => setSubmitted(false)}>
               Make Another Reservation

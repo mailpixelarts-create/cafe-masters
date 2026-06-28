@@ -1,0 +1,163 @@
+# THE GARDEN — Image Generation Prompts
+# Luxury Botanical Cafe in Victorian Glass Conservatory
+# Aesthetic: Scandinavian calm + botanical architecture
+# Colors: Forest #244534 | Sage #7E9879 | Cream #F7F4EE | Gold #B79A65
+
+---
+
+### IMAGE 01: "The Glasshouse"
+**Aspect Ratio:** 3:2 (large)
+**Prompt:** Grand interior of a Victorian glass conservatory converted into a luxury cafe. Soaring glass roof with ornate iron framework creates a cathedral of light and greenery. Lush tropical plants, ferns, and trailing vines fill the space at every level — from floor planters to hanging baskets to wall-mounted terrariums. A central path of aged stone leads through the greenery. Cream-painted iron cafe tables and chairs are nestled among the plants. The glass roof diffuses natural light, creating a soft, even glow throughout. The iron framework casts geometric shadows on the stone floor. The atmosphere is serene, lush, botanical. Shot on Sony A7R IV, 16-35mm f/2.8 GM at 20mm, f/8, tripod-mounted, low angle looking upward. Soft diffused natural light through glass roof. Architectural interior photography, Victorian conservatory, lush green and cream tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, modern plastic, dead plants, concrete, crowds, harsh shadows, artificial light
+
+---
+
+### IMAGE 02: "Morning Light"
+**Aspect Ratio:** 2:3 (tall)
+**Prompt:** Tall vertical photograph of morning sunlight streaming through glass panels of a Victorian conservatory cafe. Parallel shafts of golden light angle through the iron framework, creating defined beams in the humid air. Dust particles and water vapor from plant misting float in the light beams, making them visible. The light falls on lush green plant leaves, making them glow translucent. A cream cafe table sits in a pool of light on the stone floor. The glass panels and iron framework create a grid of light and shadow. The atmosphere is ethereal, peaceful, sacred. Shot on Sony A7R IV, 35mm f/1.4 GM, f/2.8, vertical composition, low angle. Natural morning light as the sole light source. Architectural photography, light study, golden beams through glass, green and gold tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, artificial beams, harsh midday sun, cold light, plastic, dead plants
+
+---
+
+### IMAGE 03: "Botanical Corner"
+**Aspect Ratio:** 3:2 (wide)
+**Prompt:** Wide photograph of a lush botanical corner in a glass conservatory cafe. A dense arrangement of tropical plants — monstera, ferns, palms, trailing pothos, bird of paradise — fills one corner from floor to ceiling. Among the greenery, a cream rattan chair and a small round marble table with a gold rim. A cream ceramic cup of coffee sits on the table. The plants create a living wall of varying green textures — glossy, matte, feathery, broad-leafed. The light is soft, filtered through the leaves, creating dappled patterns on the furniture. The atmosphere is tropical, intimate, immersive. Shot on Sony A7R IV, 24-70mm f/2.8 GM at 35mm, f/4, eye-level. Soft filtered light through plant canopy. Interior photography, botanical corner, layered green tones with cream accents, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, plastic plants, sparse arrangement, bare walls, harsh light, modern plastic furniture
+
+---
+
+### IMAGE 04: "Coffee Art"
+**Aspect Ratio:** 1:1
+**Prompt:** Overhead close-up of latte art with a leaf pattern in a handmade cream ceramic cup. The microfoam is glossy, with a detailed fern leaf pattern created by the barista — a nod to the botanical surroundings. The espresso base is rich brown, the foam is bright white, and the leaf pattern is precise and botanical. The cup sits on a matching saucer on a dark wood table. A small green leaf from a nearby plant enters the frame at the corner. Soft, warm light catches the glossy foam surface. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/2.8, directly overhead, tripod-mounted. Soft warm diffused light. Editorial coffee photography, botanical latte art, cream and green accent, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, messy art, large bubbles, artificial leaf, harsh flash, cold light
+
+---
+
+### IMAGE 05: "Water Feature"
+**Aspect Ratio:** 2:3 (tall)
+**Prompt:** Tall photograph of an indoor water feature in a Victorian conservatory cafe. A tiered stone fountain with water flowing gently between levels. The water surface reflects the glass roof and surrounding greenery above. Aquatic plants — water lilies, ferns — grow around the base. The stone is aged, covered in soft moss. The sound of water is implied by the motion blur of the flow. Light from the glass roof reflects off the water surface, creating dancing patterns on the surrounding plant leaves. The atmosphere is serene, meditative, natural. Shot on Sony A7R IV, 50mm f/1.2 GM, f/2.8, vertical composition, eye-level at water surface. Natural diffused light with water reflections. Architectural detail photography, water feature, green and stone tones, reflective surface, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, plastic fountain, chlorine water, indoor pool, harsh light, modern materials
+
+---
+
+### IMAGE 06: "Pastry Display"
+**Aspect Ratio:** 1:1
+**Prompt:** Overhead view of a botanical-themed pastry arrangement on a cream linen surface. Pastries decorated with edible flowers — lavender, violas, rose petals — and green herb garnishes. A small cake topped with fresh berries and a sprig of rosemary. Macarons in sage green and cream. A small cream ceramic vase with a single botanical stem. The arrangement is organic, garden-inspired, as if the pastries grew from the conservatory floor. The colors are muted greens, creams, and soft floral tones. Soft, diffused natural light from above. Shot on Sony A7R IV, 50mm f/1.2 GM, f/4, directly overhead, tripod-mounted. Soft diffused natural light. Editorial food photography, botanical pastry display, garden-inspired, green and cream tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, artificial flowers, neon colors, plastic, harsh flash, messy arrangement
+
+---
+
+### IMAGE 07: "The Garden View"
+**Aspect Ratio:** 3:2 (wide)
+**Prompt:** Wide panoramic photograph of a garden cafe interior viewed from within the conservatory. The perspective looks through layers of greenery — foreground ferns, mid-ground palms, background hanging vines — toward a seating area with cream furniture. The glass roof is visible above, its iron framework creating a geometric canopy. The space is filled with plants at every level, creating a sense of being inside a living garden. Warm light from pendant lamps mingles with natural glass-roof light. Stone pathways wind through the greenery. The atmosphere is immersive, lush, a botanical paradise. Shot on Sony A7R IV, 16-35mm f/2.8 GM at 24mm, f/5.6, eye-level, panoramic composition. Mixed natural and warm pendant light. Interior photography, panoramic garden view, layered green tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, sparse plants, bare walls, plastic, crowds, harsh light, modern elements
+
+---
+
+### IMAGE 08: "Evening Glow"
+**Aspect Ratio:** 1:1
+**Prompt:** Victorian conservatory cafe in warm evening light. The glass roof shows a deep blue twilight sky above. Inside, warm pendant lights with gold fittings cast golden pools of light through the greenery. The plants create dramatic silhouettes against the warm light. Cream furniture glows in the amber illumination. The contrast between the cool blue twilight above and the warm gold interior below is magical. Water droplets on plant leaves catch the light like tiny jewels. The atmosphere is intimate, enchanted, warm. Shot on Sony A7R IV, 35mm f/1.4 GM, f/2.0, eye-level. Warm pendant light as key with blue twilight fill from glass roof. Interior photography, evening conservatory, warm gold and cool blue contrast, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, daytime, harsh overhead light, cold interior, plastic plants, modern elements
+
+---
+
+### IMAGE 09: "Greenhouse Bar"
+**Aspect Ratio:** 3:2 (large)
+**Prompt:** Large photograph of a bar area surrounded by plants in a Victorian glass conservatory. A long bar counter made of aged stone with a brass rail. Behind the bar, shelves of bottles and glassware are interspersed with small potted plants and trailing vines. The bar stools are cream upholstered with gold metal frames. Overhead, hanging planters with trailing ferns create a living canopy. The glass roof above shows evening sky. Warm pendant lights with gold fittings illuminate the bar surface. The atmosphere is lush, sophisticated, botanical luxury. Shot on Sony A7R IV, 24-70mm f/2.8 GM at 28mm, f/4, eye-level from customer perspective. Warm pendant light with ambient natural fill. Interior photography, botanical bar, green and gold with cream, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, plastic bar, no plants, harsh light, modern elements, clutter
+
+---
+
+### IMAGE 10: "Leaf Detail"
+**Aspect Ratio:** 1:1
+**Prompt:** Extreme close-up of a botanical leaf texture in a conservatory. A large monstera leaf fills most of the frame, its surface showing intricate vein patterns, glossy texture, and the characteristic fenestrations (natural holes). Water droplets sit on the leaf surface, each one a tiny lens reflecting the glass roof above. The leaf is deep forest green with lighter green veins. The background is a soft blur of more greenery. The light is soft, diffused, highlighting the leaf's surface texture and the water droplets. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/2.8, close-up, slightly overhead angle. Soft diffused natural light. Botanical macro photography, leaf detail, deep green tones, water droplet detail, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, plastic leaf, artificial water drops, dry leaf, harsh flash, brown spots
+
+---
+
+### IMAGE 11: "Stone Path"
+**Aspect Ratio:** 2:3 (tall)
+**Prompt:** Tall vertical photograph of a stone pathway through a garden cafe conservatory. Aged stone slabs in varying sizes form an organic path between lush plant beds. Moss grows in the joints between stones. Ferns and low plants overhang the path edges. The path curves gently, disappearing behind a large potted palm. Dappled light from the glass roof creates patterns of light and shadow on the stones. The atmosphere is contemplative, inviting, a journey through a botanical world. The stones are worn smooth by years of foot traffic. Shot on Sony A7R IV, 35mm f/1.4 GM, f/4, vertical composition, eye-level walking perspective. Dappled natural light from glass roof. Landscape photography, stone pathway, green and earth tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, perfect tiles, plastic, concrete path, harsh light, dead plants, weeds
+
+---
+
+### IMAGE 12: "Rooftop Garden"
+**Aspect Ratio:** 3:2 (wide)
+**Prompt:** Wide photograph of a rooftop garden cafe. An open-air terrace with raised planters filled with herbs, flowering plants, and small ornamental trees. Cream metal cafe tables and chairs are arranged among the planters. A glass and steel canopy structure provides partial shelter. The city skyline is visible beyond the terrace edge, softened by distance and atmospheric haze. The rooftop floor is aged stone with moss in the joints. Hanging lanterns with warm bulbs await evening. The light is soft, overcast, creating even illumination. The atmosphere is elevated, green, a sanctuary above the city. Shot on Sony A7R IV, 16-35mm f/2.8 GM at 24mm, f/8, tripod-mounted, eye-level. Soft overcast natural light. Rooftop photography, urban garden oasis, green and cream tones with city backdrop, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, plastic plants, harsh sun, rain, crowds, neon signs, bare rooftop
+
+---
+
+## BOTANICAL STORY
+
+### IMAGE 13: Victorian Conservatory — Origin Story
+**Aspect Ratio:** 3:2 (wide)
+**Prompt:** Wide photograph of the Victorian glass conservatory cafe from outside, showing the full architectural structure. The ornate iron framework and glass panels create a cathedral-like silhouette against a soft sky. Lush plants are visible through the glass — ferns, palms, trailing vines filling the interior. Climbing ivy covers parts of the exterior stone base. A small sign with the cafe name hangs from an iron bracket. The light is soft, golden hour, casting warm tones on the iron framework. The atmosphere is historic, botanical, inviting — a greenhouse transformed into a sanctuary. Shot on Sony A7R IV, 24-70mm f/2.8 GM at 28mm, f/5.6, eye-level, straight-on facade view. Warm golden hour light. Architectural photography, Victorian conservatory exterior, iron and glass with green interior, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, modern glass building, plastic, crowds, harsh midday light, cold tones
+
+---
+
+### IMAGE 14: Botanical Specimen Collection
+**Aspect Ratio:** 4:5 (tall)
+**Prompt:** Tall photograph of a botanical specimen display inside the conservatory cafe. Pressed and framed botanical illustrations hang on a cream wall — detailed drawings of ferns, orchids, and tropical plants in the style of 19th-century botanical art. Below the frames, a wooden specimen table holds glass terrariums containing live moss, small ferns, and air plants. A magnifying glass and botanical journal lie on the table. The light is soft, natural, filtering through the glass roof. The display celebrates the intersection of science and beauty — the cafe as a living botanical laboratory. The frames are brass, the table is aged oak. Shot on Sony A7R IV, 35mm f/1.4 GM, f/2.8, eye-level, slightly angled. Soft diffused natural light. Interior photography, botanical specimen display, cream and green with brass frames, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, modern prints, plastic frames, harsh light, cluttered, cold tones
+
+---
+
+## HERO
+
+### IMAGE 15: Hero — Glass Roof Canopy
+**Aspect Ratio:** 16:9
+**Prompt:** Dramatic upward-looking photograph through the glass roof canopy of a Victorian conservatory cafe. The ornate iron framework creates a geometric web overhead — radial spokes and concentric rings of dark iron against the sky. Glass panels fill the framework, some clear, some slightly frosted with age. Lush plant tendrils — fern fronds, trailing ivy — climb the iron framework, softening the geometry with organic green. The sky visible through the glass is soft blue with white clouds. The light streams through the glass, creating a cathedral-like glow. The atmosphere is transcendent, botanical, architectural — looking up into a canopy of iron, glass, and green. Shot on Sony A7R IV, 16-35mm f/2.8 GM at 16mm, f/8, looking straight up, tripod-mounted. Natural daylight through glass roof. Architectural photography, glass canopy overhead, iron and green geometry, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, flat ceiling, modern steel, plastic, crowds, harsh direct sun, cold light
+
+---
+
+## GREENHOUSE ARCHITECTURE
+
+### IMAGE 16: Iron Framework Detail
+**Aspect Ratio:** 1:1
+**Prompt:** Close-up detail of Victorian iron framework in a conservatory cafe. The ornate cast iron junction where multiple ribs meet — riveted connections, decorative scrollwork, and structural bolts. The iron is dark, painted black, with areas of wear revealing rust and the metal's age. Through the glass panel beside the framework, blurred greenery is visible. The iron surface shows decades of paint layers, each one telling a story of maintenance and care. Water droplets from recent rain sit on the iron, catching light. The composition is about craft, engineering, the beauty of functional Victorian design. The light is soft, diffused, revealing every detail of the iron's texture. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/4, close-up angle, tripod-mounted. Soft diffused natural light. Architectural detail photography, Victorian iron framework, dark iron with green blur, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, new steel, chrome, plastic, clean modern joints, harsh light, cold tones
+
+---
+
+## SIGNATURE COFFEE
+
+### IMAGE 17: Greenhouse Pour-Over
+**Aspect Ratio:** 3:4
+**Prompt:** Pour-over coffee being prepared in a Victorian conservatory cafe. A hand pours from a bronze gooseneck kettle into a ceramic V60 dripper. The pour is precise, meditative. The setting is surrounded by lush greenery — ferns and palms frame the scene. The glass roof above diffuses soft natural light. The coffee drips into a glass server, its amber liquid glowing in the botanical light. The barista's hand is steady, the pour is art. Steam rises from the dripper, catching the filtered sunlight. The atmosphere is serene, botanical, craft — coffee as a natural ritual in a natural setting. Shot on Sony A7R IV, 85mm f/1.4 GM, f/2.8, shallow depth of field, slightly overhead. Soft diffused natural light through glass roof. Editorial coffee photography, greenhouse pour-over, bronze and green botanical tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, plastic kettle, harsh flash, no plants, cold light, cluttered background
+
+---
+
+## SEASONAL DRINKS
+
+### IMAGE 18: Lavender Garden Latte
+**Aspect Ratio:** 3:4
+**Prompt:** A lavender-infused latte in a cream ceramic cup, its surface decorated with a dried lavender sprig and purple flower petals. The latte foam is pale purple, the espresso beneath visible at the edges. The cup sits on a saucer on a glass table in the conservatory. Lush lavender plants in terracotta pots are visible in the background, their purple flowers in soft focus. The light is soft, natural, filtered through the glass roof. The drink is botanical, seasonal, beautiful — the conservatory distilled into a single cup. Steam rises gently, carrying the implied scent of lavender. Shot on Sony A7R IV, 85mm f/1.4 GM, f/2.8, eye-level, shallow depth of field. Soft diffused natural light. Editorial coffee photography, lavender garden latte, purple and cream botanical, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, artificial lavender, plastic cup, harsh flash, bright colors, cold light
+
+---
+
+### IMAGE 19: Rose Petal Cold Brew
+**Aspect Ratio:** 3:4
+**Prompt:** A cold brew coffee in a tall clear glass, garnished with delicate pink rose petals floating on the surface. The coffee is deep amber, almost black, with the rose petals creating a beautiful contrast. The glass sits on a cream marble surface with scattered rose petals. Behind it, climbing roses on the conservatory's iron framework are visible in soft focus — pink and cream blooms among green leaves. The light is soft, golden, filtering through the glass roof. Condensation beads on the glass exterior. The drink is elegant, floral, romantic — a garden in a glass. Shot on Sony A7R IV, 85mm f/1.4 GM, f/2.8, eye-level, shallow depth of field. Soft golden natural light. Editorial beverage photography, rose petal cold brew, amber and pink botanical, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, artificial petals, plastic glass, harsh light, no flowers, cold tones
+
+---
+
+## VISIT
+
+### IMAGE 20: Garden Pathway Entrance
+**Aspect Ratio:** 3:2 (wide)
+**Prompt:** Wide photograph of the garden pathway leading to the conservatory cafe entrance. An aged stone path winds through lush plant beds — ferns, hostas, flowering perennials. Iron archways overhead are covered in climbing roses and wisteria. The conservatory's glass facade is visible at the path's end, its iron framework catching soft light. Cream-colored signs with botanical illustrations mark plant species along the path. The atmosphere is inviting, magical — a journey through a garden to reach a hidden sanctuary. The light is soft, dappled, filtered through the overhead climbing plants. The path is worn smooth by years of visitors. Shot on Sony A7R IV, 35mm f/1.4 GM, f/2.8, eye-level walking perspective. Dappled natural light through plant canopy. Landscape photography, garden pathway entrance, green and cream with iron archways, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, concrete path, plastic plants, harsh light, crowds, modern signage
+
+---
+
+### IMAGE 21: Seasonal Harvest Table
+**Aspect Ratio:** 1:1
+**Prompt:** Overhead photograph of a seasonal harvest display in the conservatory cafe. A long wooden table holds an abundance of seasonal produce and botanicals — fresh herbs in terracotta pots, edible flowers in small glass jars, seasonal fruits in woven baskets, and freshly baked goods garnished with garden ingredients. The arrangement is abundant, colorful, garden-to-table. The table is aged oak with visible grain. Surrounding the table, potted plants and trailing vines create a living frame. The light is soft, natural, overhead through the glass roof. The display celebrates the connection between garden and kitchen — everything fresh, everything from the conservatory. Shot on Sony A7R IV, 50mm f/1.2 GM, f/4, directly overhead, tripod-mounted. Soft diffused natural light. Editorial food photography, seasonal harvest table, abundant green and natural tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, plastic food, sparse display, harsh flash, artificial light, cold tones

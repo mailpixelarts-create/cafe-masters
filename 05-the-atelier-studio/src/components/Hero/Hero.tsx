@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { createHeroAnimation, createHeroParallax } from '../../animations/hero';
+import { HERO_IMAGE } from '../../utils/constants';
 import './Hero.scss';
 
 export default function Hero() {
@@ -15,6 +16,11 @@ export default function Hero() {
 
   return (
     <section className="hero" ref={heroRef}>
+      <div className="hero__image-container">
+        <img src={HERO_IMAGE} alt="Architect's desk with blueprints at dawn" className="hero__image" />
+        <div className="hero__image-overlay" />
+      </div>
+
       <div className="hero__blueprint">
         <svg className="hero__blueprint-svg" viewBox="0 0 1200 800" preserveAspectRatio="none">
           {/* Grid */}
@@ -37,9 +43,6 @@ export default function Hero() {
         </svg>
       </div>
 
-      <div className="hero__paper-texture" />
-      <div className="hero__noise" />
-
       <div className="hero__content">
         <div className="hero__label">
           <div className="hero__label-line" />
@@ -48,7 +51,7 @@ export default function Hero() {
         </div>
 
         <h1 className="hero__title">
-          <span className="hero__title-main">THE ATELIER</span>
+          <span className="hero__title-main">THE APHELION</span>
           <span className="hero__title-sub">STUDIO</span>
         </h1>
 

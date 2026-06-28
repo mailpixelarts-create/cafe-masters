@@ -11,6 +11,15 @@
   background: $obsidian;
   overflow: hidden;
 
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('/images/31-the-bassist.jpg') center/cover no-repeat;
+    opacity: 0.35;
+    z-index: 0;
+  }
+
   // ─── Atmosphere Layer ─────────────────────────────
   &__atmosphere {
     position: absolute;

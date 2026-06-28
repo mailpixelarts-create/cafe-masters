@@ -83,7 +83,7 @@ export default function Loader({ onComplete }: LoaderProps) {
         {/* Logo sketched */}
         <div className="loader__logo">
           <span className="loader__logo-text">THE</span>
-          <span className="loader__logo-main">ATELIER</span>
+          <span className="loader__logo-main">APHELION</span>
           <span className="loader__logo-sub">Design Studio Café</span>
         </div>
       </div>

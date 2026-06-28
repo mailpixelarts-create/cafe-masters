@@ -30,6 +30,15 @@ export default function AlpineMenu() {
           ))}
         </div>
 
+        <div className="alpine-menu__hero reveal-scale">
+          <img
+            className="alpine-menu__hero-image"
+            src={MENU_SEASONS[activeSeason].image}
+            alt={`${MENU_SEASONS[activeSeason].season} seasonal atmosphere`}
+          />
+          <div className="alpine-menu__hero-overlay" />
+        </div>
+
         <div className="alpine-menu__content">
           <div className="alpine-menu__season">
             <h3 className="alpine-menu__season-title">
@@ -54,6 +63,14 @@ export default function AlpineMenu() {
               All ingredients sourced within 12km of our summit.
               Menu changes with the mountain's rhythm.
             </p>
+          </div>
+
+          <div className="alpine-menu__visual reveal-scale">
+            <img
+              className="alpine-menu__image"
+              src="/images/13_alpine_tasting.png"
+              alt="Alpine tasting board with mountain cheese and cured meats"
+            />
           </div>
         </div>
       </div>

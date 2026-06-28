@@ -190,6 +190,9 @@ export default function OasisGarden() {
 
           <div className="garden-scene">
             <div className="garden-scene-wrapper">
+              <div className="garden-scene-image">
+                <img src="/the-oasis-images/31-guest-through-arches.jpg" alt="Guest walking through arches" loading="lazy" />
+              </div>
               {/* Sky gradient */}
               <div className="garden-sky" />
 

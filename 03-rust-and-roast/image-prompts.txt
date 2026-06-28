@@ -1,0 +1,208 @@
+# RUST & ROAST — Image Generation Prompts
+# Fashion-Editorial Cafe — Berlin
+# "Where coffee becomes couture"
+# Colors: Deep Black #0A0A0A | Concrete #B8B5B0 | Chrome #C8C8C8
+# Aesthetic: High fashion gallery, editorial, minimalist, dramatic
+
+---
+
+### IMAGE 01: "Silhouette I"
+**Aspect Ratio:** 3:4
+**Prompt:** Fashion editorial campaign photograph in a dark minimalist cafe. A solitary female figure in a structured black coat stands in three-quarter profile behind a polished concrete counter. Her silhouette is sharply defined against a tall backlit window casting a column of cool white light. The cafe interior is deep matte black with polished concrete floors reflecting the figure's outline. A single chrome espresso machine catches a glint of light. Dramatic chiaroscuro lighting, high contrast, fashion magazine aesthetic. Shot on Hasselblad X2D 100C, 80mm f/2.8, f/4, medium format, eye-level angle. Cool editorial key light from window, deep black shadows. High fashion editorial photography, monochromatic palette with concrete and chrome accents, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, color, warmth, clutter, casual clothing, smiling, busy background
+
+---
+
+### IMAGE 02: "Negative Space"
+**Aspect Ratio:** 4:5
+**Prompt:** Minimalist black and white editorial photograph of a single black espresso cup on a vast empty concrete surface. The cup sits in the lower third of the frame, surrounded by enormous negative space of raw concrete. A thin line of light from a distant window creates a geometric shadow across the surface. The composition is stark, architectural, and intentionally sparse. The concrete has visible formwork texture. Shot on Hasselblad X2D 100C, 50mm f/3.5, f/8, tripod-mounted, slightly elevated angle. Hard directional light creating defined shadows. Black and white fine art photography, extreme negative space, architectural minimalism, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, color, clutter, multiple objects, warm tones, soft focus
+
+---
+
+### IMAGE 03: "Chrome Reflection"
+**Aspect Ratio:** 1:1
+**Prompt:** Still life photograph of chrome coffee equipment in a dark gallery cafe. A polished chrome pour-over stand, chrome kettle, and chrome tamper arranged on a black matte surface. Each chrome surface reflects the surrounding dark environment and a single pinpoint of white light. The reflections create abstract patterns of light and shadow. Deep black background with no visible detail. The chrome objects appear almost liquid in their reflectivity. Shot on Hasselblad X2D 100C, 90mm f/2.8 Macro, f/5.6, tripod-mounted, eye-level angle. Single hard light source from above creating sharp highlights and deep shadows. Product editorial photography, monochromatic chrome and black, ultra-detailed reflections, film grain. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, fingerprints, smudges, warm colors, plastic, multiple light sources
+
+---
+
+### IMAGE 04: "The Pour"
+**Aspect Ratio:** 2:3
+**Prompt:** Dramatic editorial photograph of coffee being poured from a chrome gooseneck kettle into a black ceramic cup. The stream of dark coffee is captured mid-pour, backlit so it appears almost molten. Steam rises dramatically, catching a single shaft of cool editorial light. The background is pure deep black. The barista's hand is barely visible, emerging from darkness, wearing a black tailored sleeve. Extreme contrast between the luminous coffee stream and the void-like background. Shot on Hasselblad X2D 100C, 120mm macro lens, f/4, fast shutter speed to freeze motion, side angle. Hard editorial side lighting. High fashion campaign photography, dramatic chiaroscuro, monochromatic with coffee as the only warm element, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, splash, spill, bright background, warm ambient light, casual setting
+
+---
+
+### IMAGE 05: "Concrete Dreams"
+**Aspect Ratio:** 3:4
+**Prompt:** Architectural interior photograph of a minimalist concrete cafe in Berlin. Raw board-formed concrete walls with visible wood grain texture, polished concrete floor with subtle aggregate visible. A long concrete bar counter runs the length of the space. Minimal black steel bar stools with concrete seats. Tall floor-to-ceiling windows on one side letting in diffused grey Berlin light. A single chrome espresso machine on the counter is the only reflective element. The space feels monastic, gallery-like, intentionally void. Shot on Sony A7R IV, 16-35mm f/2.8 GM at 20mm, f/8, tripod-mounted, low angle looking up. Soft overcast natural light from windows. Architectural interior photography, raw concrete aesthetic, muted grey and black palette, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, warm colors, wood furniture, plants, clutter, people, decorative elements
+
+---
+
+### IMAGE 06: "Minimalist Form"
+**Aspect Ratio:** 4:5
+**Prompt:** Editorial still life of a single black ceramic coffee cup placed off-center on a raw concrete pedestal. The cup is perfectly round with a thin rim, matte black with a subtle texture. Vast empty space surrounds it — grey concrete floor and wall merging into infinity. A single overhead spotlight creates a pool of light around the cup, fading into deep shadow. The composition follows the rule of thirds with extreme negative space. Shot on Hasselblad X2D 100C, 80mm f/2.8, f/5.6, tripod-mounted, eye-level. Single focused overhead light source. Fine art still life photography, minimalist composition, monochromatic palette, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, color, multiple objects, clutter, warm tones, decorative surface
+
+---
+
+### IMAGE 07: "Black on Black"
+**Aspect Ratio:** 1:1
+**Prompt:** Ultra-dark still life photograph of a black coffee cup filled with black espresso sitting on a black matte surface. The only light reveals the thin rim of the cup and the surface tension of the coffee. The espresso has a dark, almost obsidian quality with the faintest golden crema ring. The composition is nearly entirely black with the subject emerging from darkness through careful lighting. Shot on Hasselblad X2D 100C, 90mm f/2.8 Macro, f/4, tripod-mounted, slightly overhead angle. Single pinpoint light source from the side. Dark moody product photography, black-on-black aesthetic, extreme low-key lighting, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, bright light, warm colors, visible background, spill, reflection
+
+---
+
+### IMAGE 08: "Steam & Light"
+**Aspect Ratio:** 2:3
+**Prompt:** Ethereal still life of steam rising from a black coffee cup, captured against a dark background. The steam is illuminated by a single hard light source from behind, making it glow white against the deep black void. The cup sits on a polished concrete surface, barely visible. The steam forms organic, swirling patterns that appear almost like fabric or smoke. The image is high contrast with the steam as the hero element. Shot on Hasselblad X2D 100C, 120mm macro lens, f/2.8, fast shutter speed, eye-level angle. Strong backlight creating rim lighting on the steam. Fine art photography, high contrast, monochromatic, ethereal atmosphere, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, colored steam, warm background, multiple cups, clutter
+
+---
+
+### IMAGE 09: "The Architect"
+**Aspect Ratio:** 3:4
+**Prompt:** Fashion editorial portrait of a male barista in a dark minimalist cafe. He wears a tailored black chef's jacket with chrome button details. He stands behind a concrete bar, hands precisely tamping espresso, eyes focused downward. The lighting is dramatic — a single key light from the left creates deep shadows on one side of his face. The background is deep black with only the faint outline of chrome equipment visible. His posture is precise, architectural, like a fashion model in a campaign. Shot on Hasselblad X2D 100C, 80mm f/2.8, f/3.5, medium format, eye-level angle. Hard editorial key light with deep shadows. Fashion portrait photography, high contrast, monochromatic palette, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, smile, casual pose, warm colors, cluttered background, bright environment
+
+---
+
+### IMAGE 10: "Gallery View"
+**Aspect Ratio:** 4:5
+**Prompt:** Wide interior photograph of a cafe designed as a gallery space. Long white concrete walls with minimal black-framed photographs hung at precise intervals. A polished concrete floor reflects the ceiling track lighting. Black steel cafe tables and chairs are sparsely arranged. The far wall features a floor-to-ceiling window showing a grey Berlin cityscape. A chrome espresso bar runs along one wall. The space is intentionally sparse, allowing the architecture to breathe. Shot on Sony A7R IV, 24mm f/1.4 GM, f/8, tripod-mounted, eye-level perspective. Cool diffused natural light mixed with warm track lighting. Architectural interior photography, gallery aesthetic, muted palette, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, crowds, colorful art, warm wood, clutter, plants, signage
+
+---
+
+### IMAGE 11: "Ceramic Study"
+**Aspect Ratio:** 1:1
+**Prompt:** Dramatic still life of a single handmade black ceramic cup on a raw concrete surface. The cup has an organic, slightly imperfect form with visible throwing lines and a matte charcoal glaze. A single hard light from the upper left creates a dramatic shadow and highlights the texture of the ceramic. The background is deep matte black. The cup appears sculptural, like a museum artifact. Shot on Hasselblad X2D 100C, 90mm f/2.8 Macro, f/5.6, tripod-mounted, slightly low angle. Single directional hard light. Fine art product photography, dramatic chiaroscuro, monochromatic, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, perfect symmetry, glossy finish, warm colors, multiple objects
+
+---
+
+### IMAGE 12: "Editorial I"
+**Aspect Ratio:** 2:3
+**Prompt:** Full editorial composition in a dark minimalist cafe. A chrome coffee siphon stands on a black marble counter, its glass chambers filled with dark coffee. Behind it, a floor-to-ceiling window shows a blurred Berlin street at dusk. The interior is deep black with polished concrete floors. A single black steel chair sits empty in the foreground, slightly out of focus. The composition is cinematic, layered, with depth created through foreground, midground, and background elements. Shot on Hasselblad X2D 100C, 50mm f/3.5, f/5.6, tripod-mounted, eye-level angle. Mixed natural dusk light and warm interior accent. Editorial photography, fashion magazine aesthetic, deep blacks and chrome highlights, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, bright colors, clutter, people, warm wood, plants
+
+---
+
+### IMAGE 13: "White Volume"
+**Aspect Ratio:** 3:4
+**Prompt:** Architectural interior photograph of a white voluminous cafe space. Tall white plaster walls with dramatic height, a single black steel staircase leading to a mezzanine. The floor is polished light concrete. Minimal black furniture — a few tables and chairs scattered sparsely. A massive window floods the space with diffused white light. The architecture is the hero — clean lines, geometric forms, negative space. The space feels like a contemporary art gallery. Shot on Sony A7R IV, 16-35mm f/2.8 GM at 20mm, f/11, tripod-mounted, low angle looking upward. Soft diffused natural light filling the volume. Architectural interior photography, white minimalism, high contrast with black accents, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, warm colors, wood, plants, clutter, people, signage, decorations
+
+---
+
+### IMAGE 14: "The Ritual"
+**Aspect Ratio:** 4:5
+**Prompt:** Editorial photograph of coffee preparation as performance art. A barista's hands in black gloves precisely pour water from a chrome gooseneck kettle into a black ceramic V60. The pour is captured mid-stream, the water creating a perfect spiral. The barista wears a black apron with chrome hardware. The background is deep black with a single concrete column visible. Every movement is deliberate, choreographed, like a fashion editorial. Shot on Hasselblad X2D 100C, 80mm f/2.8, f/3.5, medium format, slightly overhead angle. Hard side lighting creating dramatic shadows. Editorial fashion photography applied to coffee craft, monochromatic, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, messy pour, bare hands, warm background, clutter, casual
+
+---
+
+### IMAGE 15: "Noir Essence"
+**Aspect Ratio:** 2:3
+**Prompt:** Dark moody brand essence photograph for a fashion-editorial cafe. A black coffee cup sits on a black concrete surface, a thin wisp of steam rising. Behind it, the cafe interior fades into deep black with only the faintest glint of chrome equipment. The composition is minimal, dark, and deeply atmospheric. The coffee is the only element with any warmth — its dark surface reflecting a single point of light. The image captures the essence of the brand: darkness, precision, beauty in restraint. Shot on Hasselblad X2D 100C, 80mm f/2.8, f/4, medium format, eye-level angle. Single soft key light from above. Brand photography, extreme low-key, monochromatic with coffee as warm accent, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, bright light, warm background, clutter, people, color
+
+---
+
+### IMAGE 16: Main Hall — The Studio
+**Aspect Ratio:** 3:4
+**Prompt:** Dramatic large interior of a fashion-editorial cafe studio space. Double-height ceiling with exposed black steel beams and concrete walls. A long concrete bar runs the length of the space with chrome pendant lights suspended above. Black steel and leather bar stools line the counter. The floor is polished dark concrete reflecting the overhead lighting. At the far end, a massive window shows a grey Berlin skyline. The space is dramatic, cavernous, gallery-like. Shot on Sony A7R IV, 16-35mm f/2.8 GM at 24mm, f/8, tripod-mounted, low angle. Mix of natural overcast light and warm pendant lighting. Architectural interior photography, industrial gallery aesthetic, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, warm wood, plants, clutter, people, colorful decor
+
+---
+
+### IMAGE 17: Tasting Room
+**Aspect Ratio:** 4:5
+**Prompt:** Medium intimate tasting room within a fashion-editorial cafe. A round black concrete table set with three black ceramic cupping bowls, a chrome cupping spoon, and a small glass of water. Dark walls with a single abstract black-and-white photograph in a thin chrome frame. A low black leather bench along one wall. The lighting is intimate — a single pendant light above the table creates a warm pool while the rest of the room falls into shadow. The atmosphere is focused, serious, like a wine tasting. Shot on Sony A7R IV, 35mm f/1.4 GM, f/2.8, shallow depth of field, eye-level. Warm pendant light with deep shadows. Editorial interior photography, intimate scale, monochromatic palette, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, bright colors, clutter, casual setting, multiple people, warm wood
+
+---
+
+### IMAGE 18: The Bar
+**Aspect Ratio:** 3:4
+**Prompt:** Medium shot of a fashion-editorial cafe bar. The bar counter is polished black concrete with a waterfall edge. Behind it, a wall of chrome espresso equipment — group heads, steam wands, pour-over stands — arranged with geometric precision. Black subway tiles with grey grout create a grid pattern. A single chrome grinder sits on the counter. Two empty black steel bar stools wait. The lighting is editorial — a strip of LED light under the bar shelf creates a dramatic underlight effect on the chrome. Shot on Sony A7R IV, 50mm f/1.2 GM, f/2.8, eye-level angle. Cool LED accent with warm overhead fill. Editorial interior photography, chrome and black aesthetic, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, warm wood, plants, clutter, people, colorful items, messy counter
+
+---
+
+### IMAGE 19: Gallery Wall
+**Aspect Ratio:** 1:1
+**Prompt:** Small detail shot of a gallery wall in a fashion-editorial cafe. Three black-and-white photographs in thin chrome frames hung on a raw concrete wall with visible formwork holes. The photographs show abstract architectural details — curves, lines, shadows. Below them, a single black steel shelf holds a small chrome vase with a single black dried flower. The composition is precise, gallery-curated. Track lighting from above creates defined shadows beneath the frames. Shot on Sony A7R IV, 50mm f/1.2 GM, f/4, straight-on angle. Focused track lighting. Gallery photography, curated minimalism, monochromatic, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, color photos, cluttered wall, warm wood, neon, signage
+
+---
+
+### IMAGE 20: Kitchen Studio
+**Aspect Ratio:** 1:1
+**Prompt:** Behind-the-scenes view of a cafe kitchen designed like a studio. Stainless steel prep surfaces, a chrome espresso machine, black ceramic vessels arranged on open steel shelving. A concrete wall with a small window showing natural light. The space is functional but styled — every object in its place. A black apron hangs on a chrome hook. Coffee beans in a clear glass jar catch the light. The atmosphere is focused, professional, like a photographer's darkroom. Shot on Sony A7R IV, 35mm f/1.4 GM, f/2.8, slightly tight framing. Natural light from the small window with warm interior fill. Behind-the-scenes editorial photography, industrial kitchen aesthetic, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, dirty surfaces, clutter, warm wood, plants, people, colorful items
+
+---
+
+### IMAGE 21: Terrace
+**Aspect Ratio:** 1:1
+**Prompt:** Small outdoor terrace of a fashion-editorial cafe at dusk. Black steel bistro table and two chairs on a polished concrete terrace. A concrete wall with climbing dark ivy. The sky above is deep grey-blue Berlin dusk. A single chrome wall sconce casts a warm pool of light on the table. The cafe interior glows faintly through a glass door in the background. The atmosphere is quiet, contemplative, cool. The city is a soft blur beyond the terrace wall. Shot on Sony A7R IV, 35mm f/1.4 GM, f/2.0, shallow depth of field, eye-level. Mixed dusk natural light and warm wall sconce. Editorial outdoor photography, cool blue hour tones with warm accent, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, bright daylight, crowds, warm wood, plants in pots, clutter
+
+---
+
+### IMAGE 22: Mood Board
+**Aspect Ratio:** 4:5
+**Prompt:** Overhead flat-lay photograph of a fashion-editorial cafe mood board. Black-and-white architectural photographs, fabric swatches in charcoal and concrete grey, chrome material samples, torn pages from fashion magazines, and a single espresso cup — all arranged on a raw concrete surface. Black steel clips hold some papers. The composition is intentional, editorial, like a stylist's workspace. Shot on Hasselblad X2D 100C, 50mm f/3.5, f/8, directly overhead, tripod-mounted. Even diffused light from above. Editorial flat-lay photography, curated chaos, monochromatic palette, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, color, warmth, random clutter, bright colors, food
+
+---
+
+### IMAGE 23: Material Samples
+**Aspect Ratio:** 1:1
+**Prompt:** Close-up overhead photograph of material samples for a fashion-editorial cafe. A slab of raw concrete, a piece of polished chrome steel, a sheet of dark tinted glass, and a sample of black leather — all arranged on a black matte surface. Each material catches light differently: the concrete absorbs, the chrome reflects, the glass transmits, the leather absorbs softly. The textures are the hero. Shot on Hasselblad X2D 100C, 90mm f/2.8 Macro, f/8, directly overhead, tripod-mounted. Even diffused lighting to reveal texture. Product photography, material study, monochromatic palette, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, color, warmth, wood, fabric, plants, food
+
+---
+
+### IMAGE 24: Sketches
+**Aspect Ratio:** 3:4
+**Prompt:** Overhead photograph of architectural sketches and blueprints for a cafe design. White paper with precise black ink drawings — floor plans, elevation views, detail drawings — spread across a concrete surface. A chrome mechanical pencil and a black ruler lie on top. A single black espresso cup sits at the corner. The drawings are precise, technical, like a fashion designer's croquis. The paper contrasts starkly with the dark concrete below. Shot on Hasselblad X2D 100C, 50mm f/3.5, f/8, directly overhead, tripod-mounted. Even diffused light. Architectural photography, technical precision, monochromatic, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch (except intended sketches), distorted, deformed, extra limbs, bad anatomy, color, warmth, casual drawing, messy, food
+
+---
+
+### IMAGE 25: The Compose
+**Aspect Ratio:** 2:3
+**Prompt:** Editorial photograph of final precision composition — a perfectly arranged cafe table setting from above. A black ceramic cup centered on a black concrete saucer, a chrome spoon aligned at 45 degrees, a black linen napkin folded precisely, all on a raw concrete table surface. The composition is geometric, architectural, every element placed with intention. The lighting is editorial — a single soft source from the upper left creating gentle shadows that define each form. Shot on Hasselblad X2D 100C, 80mm f/2.8, f/5.6, directly overhead, tripod-mounted. Single diffused key light. Editorial still life, precision composition, monochromatic, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, asymmetric placement, clutter, color, warmth, casual arrangement
+
+---
+
+### IMAGE 26: "The Art of Negative Space"
+**Aspect Ratio:** 3:4
+**Prompt:** Philosophical editorial photograph representing negative space. A vast empty concrete cafe interior with a single black chair in the far corner. The majority of the frame is empty — raw concrete walls and floor stretching to infinity. A thin line of light from a hidden window creates a geometric shadow. The single chair is small, almost insignificant, emphasizing the emptiness. The image is about absence, restraint, the beauty of what is not there. Shot on Sony A7R IV, 24mm f/1.4 GM, f/11, tripod-mounted, low angle. Soft diffused natural light. Fine art architectural photography, extreme negative space, monochromatic, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, clutter, multiple objects, warm colors, people, decorations
+
+---
+
+### IMAGE 27: "Concrete & Ceramics"
+**Aspect Ratio:** 4:5
+**Prompt:** Editorial still life celebrating materials. A raw concrete block sits beside a handmade black ceramic cup on a dark surface. The concrete shows its aggregate and formwork marks. The ceramic shows throwing lines and a matte charcoal glaze. A thin crack in the concrete contrasts with the ceramic's smooth curves. The two materials speak to each other — raw and refined. Side lighting emphasizes texture. Shot on Hasselblad X2D 100C, 80mm f/2.8, f/5.6, tripod-mounted, eye-level. Hard side light creating texture-revealing shadows. Material still life photography, monochromatic, textural, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, color, warmth, smooth surfaces, plastic, glass
+
+---
+
+### IMAGE 28: "Editorial Pour-Over"
+**Aspect Ratio:** 2:3
+**Prompt:** Full editorial composition of a pour-over coffee process in a dark cafe. A chrome gooseneck kettle pours a thin stream of water into a black ceramic V60 sitting on a chrome stand. Steam rises dramatically, caught by a single backlight. The barista's hand in a black glove holds the kettle with precision. The background is deep black with faint outlines of chrome equipment. The pour is frozen in time, the water stream crystal clear. The image feels like a fashion campaign for coffee. Shot on Hasselblad X2D 100C, 120mm macro, f/4, fast shutter speed, eye-level angle. Hard backlight for steam, soft fill from front. Campaign photography, dramatic lighting, monochromatic with warm coffee accent, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, splash, spill, bright background, casual setting, bare hands
+
+---
+
+### IMAGE 29: Runway Film — Cinematic Coffee Preparation
+**Aspect Ratio:** 16:9 (cinematic)
+**Prompt:** Cinematic film still of a coffee preparation sequence in a dark fashion-editorial cafe. A barista in a tailored black uniform moves with choreographed precision behind a concrete bar. Chrome equipment gleams under dramatic editorial lighting. Steam rises in slow motion. The depth of field is shallow, focusing on the barista's hands as they tamp espresso. The background is deep black with bokeh from distant chrome surfaces. The image has a cinematic aspect ratio and film grain like a fashion runway film. The atmosphere is intense, focused, performative. Shot on ARRI Alexa Mini with Cooke S7/i 75mm lens, T2, anamorphic, cinematic color grading. Dramatic key light with deep shadows. Cinematic fashion film still, 2.39:1 aspect ratio, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, bright colors, casual setting, multiple people, warm wood, plants, signage

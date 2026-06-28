@@ -10,6 +10,7 @@ const COFFEES = [
     price: '$5.50',
     color: '#8B8B8B',
     size: 60,
+    image: '/images/17_mercury_espresso.jpg',
   },
   {
     name: 'Lunar Latte',
@@ -19,6 +20,7 @@ const COFFEES = [
     price: '$6.50',
     color: '#DDE4EE',
     size: 80,
+    image: '/images/18_lunar_latte.jpg',
   },
   {
     name: 'Nebula Mocha',
@@ -28,6 +30,7 @@ const COFFEES = [
     price: '$7.50',
     color: '#6A4FFF',
     size: 100,
+    image: '/images/19_nebula_mocha.jpg',
   },
   {
     name: 'Solar Flare',
@@ -37,6 +40,7 @@ const COFFEES = [
     price: '$6.00',
     color: '#F6D37A',
     size: 90,
+    image: '/images/20_solar_flare_coffee.jpg',
   },
   {
     name: 'Orion Pour-Over',
@@ -46,6 +50,7 @@ const COFFEES = [
     price: '$8.00',
     color: '#4B6FFF',
     size: 70,
+    image: '/images/21_orion_pourover.jpg',
   },
   {
     name: 'Dark Matter',
@@ -55,6 +60,7 @@ const COFFEES = [
     price: '$7.00',
     color: '#1a1a2e',
     size: 85,
+    image: '/images/22_dark_matter_coffee.jpg',
   },
 ];
 
@@ -87,14 +93,7 @@ function CoffeeCollection() {
               style={{ '--planet-color': coffee.color, '--card-delay': `${i * 0.1}s` } as React.CSSProperties}
             >
               <div className="collection__card-planet">
-                <div
-                  className="collection__card-sphere"
-                  style={{
-                    background: `radial-gradient(circle at 35% 35%, ${coffee.color}dd, ${coffee.color}44)`,
-                    width: coffee.size,
-                    height: coffee.size,
-                  }}
-                />
+                <img src={coffee.image} alt={coffee.name} className="collection__card-image" />
                 <div className="collection__card-ring" />
                 <div className="collection__card-orbit">
                   {[...Array(3)].map((_, j) => (

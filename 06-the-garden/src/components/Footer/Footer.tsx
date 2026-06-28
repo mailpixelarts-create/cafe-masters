@@ -1,8 +1,6 @@
 import './Footer.scss';
 
 const Footer = () => {
-  const currentYear = new Date().getFullYear();
-
   return (
     <footer className="footer">
       <div className="footer__top-line" />
@@ -49,14 +47,11 @@ const Footer = () => {
 
         <div className="footer__bottom">
           <div className="footer__credits">
-            <p className="footer__studio">
-              A <span className="footer__studio-name">LOOKBOOK</span> Studio Experience
-            </p>
             <p className="footer__copyright">
-              © {currentYear} Norman James. All rights reserved.
+              © 2026 Norman James. All rights reserved.
             </p>
             <p className="footer__made">
-              Made with <span className="footer__heart">❤️</span> by <span className="footer__empathy">Empathy Studio</span>
+              Made with <span className="footer__heart">♥</span> by <span className="footer__empathy">Empathy Studio</span> +91 9833274308
             </p>
           </div>
 

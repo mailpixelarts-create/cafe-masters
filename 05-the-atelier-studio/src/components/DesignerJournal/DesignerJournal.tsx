@@ -1,4 +1,4 @@
-import { JOURNAL_ARTICLES } from '../../utils/constants';
+import { JOURNAL_ARTICLES, JOURNAL_IMAGES } from '../../utils/constants';
 import './DesignerJournal.scss';
 
 export default function DesignerJournal() {
@@ -17,16 +17,12 @@ export default function DesignerJournal() {
           {/* Featured article */}
           <article className="journal__article journal__article--featured">
             <div className="journal__article-image">
-              <div className="journal__article-placeholder">
-                <svg viewBox="0 0 200 150" fill="none">
-                  <rect x="10" y="10" width="180" height="130" stroke="#303030" strokeWidth="0.5" />
-                  <line x1="10" y1="50" x2="190" y2="50" stroke="#C7C4BD" strokeWidth="0.5" />
-                  <line x1="10" y1="90" x2="190" y2="90" stroke="#C7C4BD" strokeWidth="0.5" />
-                  <line x1="70" y1="10" x2="70" y2="140" stroke="#C7C4BD" strokeWidth="0.5" />
-                  <line x1="130" y1="10" x2="130" y2="140" stroke="#C7C4BD" strokeWidth="0.5" />
-                  <text x="100" y="75" textAnchor="middle" fill="#303030" fontSize="8" fontFamily="monospace">ARTICLE IMAGE</text>
-                </svg>
-              </div>
+              <img
+                src={JOURNAL_IMAGES[0]}
+                alt={JOURNAL_ARTICLES[0].title}
+                className="journal__article-img"
+                loading="lazy"
+              />
               <span className="journal__article-category">{JOURNAL_ARTICLES[0].category}</span>
             </div>
             <div className="journal__article-content">
@@ -47,14 +43,12 @@ export default function DesignerJournal() {
           {JOURNAL_ARTICLES.slice(1).map((article, index) => (
             <article key={article.title} className="journal__article">
               <div className="journal__article-image">
-                <div className="journal__article-placeholder">
-                  <svg viewBox="0 0 200 150" fill="none">
-                    <rect x="10" y="10" width="180" height="130" stroke="#303030" strokeWidth="0.5" />
-                    <line x1="10" y1="50" x2="190" y2="50" stroke="#C7C4BD" strokeWidth="0.5" />
-                    <line x1="10" y1="90" x2="190" y2="90" stroke="#C7C4BD" strokeWidth="0.5" />
-                    <text x="100" y="75" textAnchor="middle" fill="#303030" fontSize="8" fontFamily="monospace">ARTICLE {index + 2}</text>
-                  </svg>
-                </div>
+                <img
+                  src={JOURNAL_IMAGES[index + 1]}
+                  alt={article.title}
+                  className="journal__article-img"
+                  loading="lazy"
+                />
                 <span className="journal__article-category">{article.category}</span>
               </div>
               <div className="journal__article-content">

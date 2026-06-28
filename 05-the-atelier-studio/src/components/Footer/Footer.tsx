@@ -7,13 +7,13 @@ export default function Footer() {
         {/* Marquee */}
         <div className="footer__marquee">
           <div className="footer__marquee-track">
-            <span>THE ATELIER</span>
+            <span>THE APHELION</span>
             <span>·</span>
             <span>Design Studio Café</span>
             <span>·</span>
             <span>Coffee · Craft · Architecture</span>
             <span>·</span>
-            <span>THE ATELIER</span>
+            <span>THE APHELION</span>
             <span>·</span>
             <span>Design Studio Café</span>
             <span>·</span>
@@ -26,7 +26,7 @@ export default function Footer() {
           <div className="footer__brand">
             <div className="footer__logo">
               <span className="footer__logo-prefix">THE</span>
-              <span className="footer__logo-name">ATELIER</span>
+              <span className="footer__logo-name">APHELION</span>
             </div>
             <p className="footer__tagline">A LOOKBOOK Studio Experience</p>
           </div>
@@ -57,10 +57,10 @@ export default function Footer() {
           <div className="footer__divider" />
           <div className="footer__bottom-content">
             <p className="footer__copyright">
-              © Norman James
+              © 2026 Norman James. All rights reserved.
             </p>
             <p className="footer__credit">
-              Made with love ❤️ by <span className="footer__studio-name">Empathy Studio</span>
+              Made with <span className="footer__heart">♥</span> by <span className="footer__studio-name">Empathy Studio</span> +91 9833274308
             </p>
           </div>
         </div>

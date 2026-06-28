@@ -1,3 +1,4 @@
+import { PHILOSOPHY_IMAGES } from '../../utils/constants';
 import './Philosophy.scss';
 
 export default function Philosophy() {
@@ -17,7 +18,7 @@ export default function Philosophy() {
           <div className="philosophy__manifesto">
             <p className="philosophy__text">
               Every cup is an exercise in precision. Every space, a study in atmosphere.
-              The Atelier was founded on the conviction that a café can be a studio — a place
+              The Aphelion was founded on the conviction that a café can be a studio — a place
               where the creative process unfolds over perfectly extracted espresso.
             </p>
             <p className="philosophy__text">
@@ -30,6 +31,17 @@ export default function Philosophy() {
               from the grain of the oak counter to the temperature of the water —
               has been considered, tested, and refined.
             </p>
+          </div>
+
+          <div className="philosophy__images">
+            <div className="philosophy__image-item">
+              <img src={PHILOSOPHY_IMAGES[0]} alt="Honest materials" loading="lazy" />
+              <span className="philosophy__image-label">Honest Materials</span>
+            </div>
+            <div className="philosophy__image-item">
+              <img src={PHILOSOPHY_IMAGES[1]} alt="Architecture meets coffee" loading="lazy" />
+              <span className="philosophy__image-label">Architecture Meets Coffee</span>
+            </div>
           </div>
 
           <div className="philosophy__principles">

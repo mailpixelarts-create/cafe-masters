@@ -11,6 +11,21 @@
   background: linear-gradient(180deg, $snow 0%, darken($snow, 5%) 100%);
   overflow: hidden;
 
+  // ─── Background Image ─────────────────────────────
+  &__bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  &__bg-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.35;
+  }
+
   // ─── Atmosphere ───────────────────────────────────
   &__atmosphere {
     position: absolute;

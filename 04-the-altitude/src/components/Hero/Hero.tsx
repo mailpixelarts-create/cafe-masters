@@ -15,6 +15,13 @@ export default function Hero() {
 
   return (
     <section className="hero" ref={heroRef}>
+      <div className="hero__bg">
+        <img
+          className="hero__bg-image"
+          src="/images/14_hero_glass_pavilion.png"
+          alt="Glass pavilion at sunrise"
+        />
+      </div>
       <div className="hero__atmosphere">
         <div className="hero__sky" />
         

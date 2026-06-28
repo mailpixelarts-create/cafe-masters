@@ -31,10 +31,25 @@
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 2rem;
-    margin-bottom: 5rem;
+    margin-bottom: 3rem;
     padding: 3rem;
     background: $cloud-white;
     border-radius: 4px;
+  }
+
+  &__visual {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto 4rem;
+    aspect-ratio: 16/9;
+    overflow: hidden;
+    border-radius: 4px;
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
   }
 
   &__stat {
@@ -90,13 +105,32 @@
 
   &__event {
     display: grid;
-    grid-template-columns: 80px 30px 1fr;
+    grid-template-columns: 80px 30px 1fr 100px;
     gap: 1rem;
     padding: 1.5rem 0;
     border-bottom: 1px solid rgba($charcoal, 0.04);
+    align-items: center;
 
     &:last-child {
       border-bottom: none;
+    }
+
+    &-image-wrap {
+      width: 100px;
+      height: 65px;
+      overflow: hidden;
+      border-radius: 4px;
+    }
+
+    &-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform $duration-normal $ease-smooth;
+    }
+
+    &:hover &-image {
+      transform: scale(1.05);
     }
 
     &-year {

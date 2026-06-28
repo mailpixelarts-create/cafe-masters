@@ -11,6 +11,16 @@
   background: linear-gradient(175deg, $cream 0%, #e8e4dc 50%, $stone 100%);
   overflow: hidden;
 
+  &__bg-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.15;
+    z-index: 0;
+  }
+
   // ─── Botanical Layer ──────────────────────────────
   &__botanical {
     position: absolute;

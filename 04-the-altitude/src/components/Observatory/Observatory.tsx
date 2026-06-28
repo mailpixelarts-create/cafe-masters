@@ -43,6 +43,11 @@ export default function Observatory() {
         </div>
 
         <div className="observatory__view reveal-scale">
+          <img
+            className="observatory__image"
+            src="/images/10_observatory_telescope.png"
+            alt="Telescope view from the observatory at night"
+          />
           <div className="observatory__sphere" style={{ transform: `rotateY(${rotation}deg)` }}>
             <svg viewBox="0 0 800 400" fill="none" className="observatory__panorama">
               <defs>

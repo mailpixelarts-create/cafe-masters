@@ -55,6 +55,14 @@ export default function Sustainability() {
           ))}
         </div>
 
+        <div className="sustainability__visual reveal-scale">
+          <img
+            className="sustainability__image"
+            src="/images/12_solar_panels.png"
+            alt="Solar panels on the mountain observatory roof"
+          />
+        </div>
+
         <div className="sustainability__timeline" ref={timelineRef}>
           <h3 className="sustainability__timeline-title reveal">Our Mountain Journey</h3>
           <div className="sustainability__events">
@@ -65,6 +73,9 @@ export default function Sustainability() {
                 <div className="sustainability__event-content">
                   <h4 className="sustainability__event-title">{event.title}</h4>
                   <p className="sustainability__event-desc">{event.desc}</p>
+                </div>
+                <div className="sustainability__event-image-wrap">
+                  <img src={event.image} alt={event.title} className="sustainability__event-image" />
                 </div>
               </div>
             ))}

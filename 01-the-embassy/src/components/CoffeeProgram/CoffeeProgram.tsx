@@ -3,6 +3,12 @@ import { revealOnScroll, staggerRevealOnScroll } from '../../animations/sections
 import { COFFEE_PROGRAM } from '../../utils/constants';
 import './CoffeeProgram.scss';
 
+const COFFEE_IMAGES = [
+  '/images/07-pour-over-coffee.jpg',
+  '/images/25-espresso-machine.jpg',
+  '/images/32-coffee-beans-grinding.jpg',
+];
+
 export default function CoffeeProgram() {
   const headerRef = useRef<HTMLDivElement>(null);
   const cardsRef = useRef<HTMLDivElement>(null);
@@ -44,28 +50,14 @@ export default function CoffeeProgram() {
               </div>
 
               <div className="coffee__card-visual">
-                <div className="coffee__card-circle">
-                  <svg viewBox="0 0 120 120" className="coffee__card-svg">
-                    <circle
-                      cx="60"
-                      cy="60"
-                      r="58"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="0.5"
-                      strokeDasharray="4 4"
-                    />
-                    <circle
-                      cx="60"
-                      cy="60"
-                      r="40"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="0.5"
-                    />
-                  </svg>
-                  <span className="coffee__card-price">${coffee.price}</span>
+                <div className="coffee__card-image image-hover">
+                  <img
+                    src={COFFEE_IMAGES[i]}
+                    alt={coffee.name}
+                    loading="lazy"
+                  />
                 </div>
+                <span className="coffee__card-price">${coffee.price}</span>
               </div>
 
               <h3 className="coffee__card-name">{coffee.name}</h3>

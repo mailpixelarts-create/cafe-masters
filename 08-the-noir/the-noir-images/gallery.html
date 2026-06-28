@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>THE NOIR — Underground Jazz Coffee Lounge</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500&display=swap');
+
+    :root {
+      --obsidian: #0B0B0B;
+      --brass: #B48A4A;
+      --brass-light: #D4AA6A;
+      --ivory: #F3EFE7;
+      --wine: #4D1F28;
+      --shadow: rgba(11,11,11,0.85);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background-color: var(--obsidian);
+      color: var(--ivory);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 300;
+      letter-spacing: 0.04em;
+    }
+
+    /* HEADER */
+    header {
+      text-align: center;
+      padding: 80px 24px 48px;
+      border-bottom: 1px solid rgba(180,138,74,0.25);
+    }
+    header .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: var(--brass);
+      margin-bottom: 20px;
+    }
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(52px, 10vw, 96px);
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--ivory);
+      line-height: 1;
+      margin-bottom: 16px;
+    }
+    header h1 span { color: var(--brass); }
+    header .tagline {
+      font-size: 12px;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: rgba(243,239,231,0.45);
+      margin-top: 8px;
+    }
+    .brass-rule {
+      width: 60px;
+      height: 1px;
+      background: var(--brass);
+      margin: 28px auto;
+      opacity: 0.7;
+    }
+
+    /* SECTION HEADERS */
+    .section-label {
+      text-align: center;
+      padding: 64px 24px 40px;
+    }
+    .section-label .num {
+      font-size: 10px;
+      letter-spacing: 0.4em;
+      color: var(--brass);
+      display: block;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+    .section-label h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(22px, 4vw, 32px);
+      font-weight: 400;
+      font-style: italic;
+      color: var(--ivory);
+      letter-spacing: 0.05em;
+    }
+
+    /* EDITORIAL GALLERY — mixed grid */
+    .editorial-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 6px;
+      padding: 0 6px 6px;
+      max-width: 1600px;
+      margin: 0 auto;
+    }
+
+    .editorial-grid .cell { position: relative; overflow: hidden; background: #111; }
+    .editorial-grid .cell img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.6s ease, filter 0.6s ease;
+      filter: brightness(0.92) contrast(1.05);
+    }
+    .editorial-grid .cell:hover img {
+      transform: scale(1.035);
+      filter: brightness(1) contrast(1.08);
+    }
+    .editorial-grid .cell .caption {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      padding: 32px 20px 18px;
+      background: linear-gradient(to top, rgba(11,11,11,0.88) 0%, transparent 100%);
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+    .editorial-grid .cell:hover .caption { opacity: 1; }
+    .caption .title {
+      font-family: 'Playfair Display', serif;
+      font-size: 15px;
+      font-style: italic;
+      color: var(--ivory);
+      display: block;
+    }
+    .caption .tag {
+      font-size: 9px;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--brass);
+      margin-top: 4px;
+      display: block;
+    }
+
+    /* Grid placements — Editorial */
+    .c-bar       { grid-column: 1 / 6;  grid-row: 1; aspect-ratio: 3/4; }
+    .c-vault     { grid-column: 6 / 9;  grid-row: 1; aspect-ratio: 4/5; }
+    .c-live      { grid-column: 9 / 13; grid-row: 1; aspect-ratio: 4/5; }
+    .c-ritual    { grid-column: 1 / 5;  grid-row: 2; aspect-ratio: 2/3; }
+    .c-parlor    { grid-column: 5 / 9;  grid-row: 2; aspect-ratio: 4/5; }
+    .c-terrace   { grid-column: 9 / 13; grid-row: 2; aspect-ratio: 3/4; }
+
+    /* STACKED GALLERY */
+    .stacked-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      padding: 0 6px 6px;
+      max-width: 1600px;
+      margin: 0 auto;
+    }
+    .stacked-grid .cell { position: relative; overflow: hidden; background: #111; aspect-ratio: 2/3; }
+    .stacked-grid .cell img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.6s ease, filter 0.6s ease;
+      filter: brightness(0.92) contrast(1.05);
+    }
+    .stacked-grid .cell:hover img {
+      transform: scale(1.04);
+      filter: brightness(1) contrast(1.08);
+    }
+    .stacked-grid .cell .caption {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      padding: 32px 18px 16px;
+      background: linear-gradient(to top, rgba(11,11,11,0.88) 0%, transparent 100%);
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+    .stacked-grid .cell:hover .caption { opacity: 1; }
+
+    /* SIGNATURE — single hero */
+    .signature-section {
+      max-width: 1600px;
+      margin: 0 auto;
+      padding: 0 6px 6px;
+    }
+    .signature-hero {
+      position: relative;
+      overflow: hidden;
+      background: #111;
+      aspect-ratio: 3/4;
+      max-height: 85vh;
+    }
+    .signature-hero img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: brightness(0.9) contrast(1.08);
+      transition: transform 0.8s ease;
+    }
+    .signature-hero:hover img { transform: scale(1.025); }
+    .signature-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 60px 48px;
+      background: linear-gradient(to top, rgba(11,11,11,0.72) 0%, transparent 55%);
+    }
+    .signature-overlay .label {
+      font-size: 10px;
+      letter-spacing: 0.4em;
+      color: var(--brass);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .signature-overlay h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(28px, 5vw, 54px);
+      font-weight: 400;
+      color: var(--ivory);
+      letter-spacing: 0.05em;
+      line-height: 1.15;
+    }
+    .signature-overlay p {
+      margin-top: 14px;
+      font-size: 12px;
+      color: rgba(243,239,231,0.6);
+      max-width: 420px;
+      line-height: 1.7;
+    }
+
+    /* PENDING placeholder */
+    .pending {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #111;
+      color: rgba(180,138,74,0.4);
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      gap: 10px;
+    }
+    .pending::before {
+      content: '◈';
+      font-size: 28px;
+      color: rgba(180,138,74,0.3);
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 64px 24px 48px;
+      border-top: 1px solid rgba(180,138,74,0.2);
+      margin-top: 64px;
+    }
+    footer .wordmark {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.25em;
+      color: var(--brass);
+    }
+    footer p {
+      font-size: 10px;
+      letter-spacing: 0.3em;
+      color: rgba(243,239,231,0.3);
+      margin-top: 12px;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 900px) {
+      .editorial-grid, .stacked-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .c-bar, .c-vault, .c-live,
+      .c-ritual, .c-parlor, .c-terrace {
+        grid-column: auto;
+        grid-row: auto;
+        aspect-ratio: 4/5;
+      }
+      .stacked-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 520px) {
+      .editorial-grid, .stacked-grid {
+        grid-template-columns: 1fr;
+      }
+      header { padding: 48px 16px 32px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <p class="eyebrow">Underground Jazz Coffee Lounge</p>
+  <h1>THE <span>NOIR</span></h1>
+  <div class="brass-rule"></div>
+  <p class="tagline">Darkness · Reflections · Jazz · Velvet · Brass</p>
+</header>
+
+<!-- ── EDITORIAL GALLERY ── -->
+<div class="section-label">
+  <span class="num">01 — Editorial Gallery</span>
+  <h2>The Space, The Sound, The Ritual</h2>
+</div>
+
+<div class="editorial-grid">
+
+  <div class="cell c-bar">
+    <img src="01-the-bar.jpg" alt="The Bar" />
+    <div class="caption">
+      <span class="title">"The Bar"</span>
+      <span class="tag">Brass &amp; Obsidian · 3:4</span>
+    </div>
+  </div>
+
+  <div class="cell c-vault">
+    <img src="02-the-vault.jpg" alt="The Vault" />
+    <div class="caption">
+      <span class="title">"The Vault"</span>
+      <span class="tag">Private · Candlelight · 4:5</span>
+    </div>
+  </div>
+
+  <div class="cell c-live">
+    <img src="03-live-sessions.jpg" alt="Live Sessions" />
+    <div class="caption">
+      <span class="title">"Live Sessions"</span>
+      <span class="tag">Jazz Quartet · Stage · 4:5</span>
+    </div>
+  </div>
+
+  <div class="cell c-ritual">
+    <img src="04-the-ritual.jpg" alt="The Ritual" />
+    <div class="caption">
+      <span class="title">"The Ritual"</span>
+      <span class="tag">Coffee · Barista · 2:3</span>
+    </div>
+  </div>
+
+  <div class="cell c-parlor">
+    <img src="05-the-parlor.jpg" alt="The Parlor" />
+    <div class="caption">
+      <span class="title">"The Parlor"</span>
+      <span class="tag">Velvet · Emerald · 4:5</span>
+    </div>
+  </div>
+
+  <div class="cell c-terrace">
+    <img src="06-the-terrace.jpg" alt="The Terrace" />
+    <div class="caption">
+      <span class="title">"The Terrace"</span>
+      <span class="tag">Night Air · Cobblestone · 3:4</span>
+    </div>
+  </div>
+
+</div>
+
+<!-- ── STACKED GALLERY ── -->
+<div class="section-label">
+  <span class="num">02 — Stacked Gallery</span>
+  <h2>Closer. Quieter. Deeper.</h2>
+</div>
+
+<div class="stacked-grid">
+
+  <div class="cell">
+    <img src="07-the-bar-stacked.jpg" alt="The Bar — Stacked" />
+    <div class="caption">
+      <span class="title">"The Bar" — Bartender's View</span>
+      <span class="tag">Behind the Bar · 2:3</span>
+    </div>
+  </div>
+
+  <div class="cell">
+    <img src="08-the-vault-stacked.jpg" alt="The Vault — Stacked" />
+    <div class="caption">
+      <span class="title">"The Vault" — Overhead</span>
+      <span class="tag">Table Setting · 2:3</span>
+    </div>
+  </div>
+
+  <div class="cell">
+    <img src="09-live-sessions-stacked.jpg" alt="Live Sessions — Stacked" />
+    <div class="caption">
+      <span class="title">"Live Sessions" — Saxophone</span>
+      <span class="tag">Shadow Portrait · 2:3</span>
+    </div>
+  </div>
+
+  <div class="cell">
+    <img src="10-the-ritual-stacked.jpg" alt="The Ritual — Stacked" />
+    <div class="caption">
+      <span class="title">"The Ritual" — The Pour</span>
+      <span class="tag">Macro Detail · 2:3</span>
+    </div>
+  </div>
+
+  <div class="cell">
+    <img src="11-the-parlor-stacked.jpg" alt="The Parlor — Stacked" />
+    <div class="caption">
+      <span class="title">"The Parlor" — Velvet Detail</span>
+      <span class="tag">Texture &amp; Brass · 2:3</span>
+    </div>
+  </div>
+
+  <div class="cell">
+    <img src="12-the-terrace-stacked.jpg" alt="The Terrace — Stacked" />
+    <div class="caption">
+      <span class="title">"The Terrace" — Solitude</span>
+      <span class="tag">Night Air · 2:3</span>
+    </div>
+  </div>
+
+</div>
+
+<!-- ── SIGNATURE ── -->
+<div class="section-label">
+  <span class="num">03 — Signature Coffee</span>
+  <h2>The Cup</h2>
+</div>
+
+<div class="signature-section">
+  <div class="signature-hero">
+    <img src="13-noir-signature-blend.jpg" alt="Noir Signature Blend" />
+    <div class="signature-overlay">
+      <span class="label">Signature Coffee · Image 13</span>
+      <h3>"Noir Signature Blend"</h3>
+      <p>Dark. Concentrated. Sophisticated. The lounge itself distilled into a single cup — double espresso, thick crema, brass rim on obsidian ceramic, black marble beneath.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── EXTENDED GALLERY ── -->
+<div class="section-label">
+  <span class="num">04 — Extended Gallery</span>
+  <h2>Deeper Into The Dark</h2>
+</div>
+
+<div class="editorial-grid" style="grid-template-columns: repeat(12,1fr);">
+
+  <div class="cell" style="grid-column:1/5; aspect-ratio:4/5;">
+    <img src="14-the-pianist.jpg" alt="The Pianist" />
+    <div class="caption">
+      <span class="title">"The Pianist"</span>
+      <span class="tag">Solo · Stage · Shadow</span>
+    </div>
+  </div>
+
+  <div class="cell" style="grid-column:5/8; aspect-ratio:4/5;">
+    <img src="15-the-gramophone.jpg" alt="The Gramophone" />
+    <div class="caption">
+      <span class="title">"The Gramophone"</span>
+      <span class="tag">Brass · Vinyl · Nostalgia</span>
+    </div>
+  </div>
+
+  <div class="cell" style="grid-column:8/13; aspect-ratio:4/5;">
+    <img src="16-the-listener.jpg" alt="The Listener" />
+    <div class="caption">
+      <span class="title">"The Listener"</span>
+      <span class="tag">Portrait · Candlelight · Wine</span>
+    </div>
+  </div>
+
+  <div class="cell" style="grid-column:1/4; aspect-ratio:2/3;">
+    <img src="17-the-cellar.jpg" alt="The Cellar" />
+    <div class="caption">
+      <span class="title">"The Cellar"</span>
+      <span class="tag">Spirits · Amber · Bar</span>
+    </div>
+  </div>
+
+  <div class="cell" style="grid-column:4/7; aspect-ratio:2/3;">
+    <img src="18-the-vinyl.jpg" alt="The Vinyl" />
+    <div class="caption">
+      <span class="title">"The Vinyl"</span>
+      <span class="tag">Ritual · Turntable · Brass</span>
+    </div>
+  </div>
+
+  <div class="cell" style="grid-column:7/10; aspect-ratio:2/3;">
+    <img src="19-the-entrance.jpg" alt="The Entrance" />
+    <div class="caption">
+      <span class="title">"The Entrance"</span>
+      <span class="tag">Door · Cobblestone · Night</span>
+    </div>
+  </div>
+
+  <div class="cell" style="grid-column:10/13; aspect-ratio:2/3;">
+    <img src="20-the-smoke.jpg" alt="The Smoke" />
+    <div class="caption">
+      <span class="title">"The Smoke"</span>
+      <span class="tag">Atmospheric · Light · Abstract</span>
+    </div>
+  </div>
+
+  <div class="cell" style="grid-column:1/5; aspect-ratio:3/4;">
+    <img src="21-the-night-cap.jpg" alt="The Night Cap" />
+    <div class="caption">
+      <span class="title">"The Night Cap"</span>
+      <span class="tag">Whiskey · Espresso · Amber</span>
+    </div>
+  </div>
+
+  <div class="cell" style="grid-column:5/9; aspect-ratio:3/4;">
+    <img src="22-the-coat-check.jpg" alt="The Coat Check" />
+    <div class="caption">
+      <span class="title">"The Coat Check"</span>
+      <span class="tag">Threshold · Brass · Dark Wood</span>
+    </div>
+  </div>
+
+  <div class="cell" style="grid-column:9/13; aspect-ratio:3/4;">
+    <img src="23-the-window.jpg" alt="The Window" />
+    <div class="caption">
+      <span class="title">"The Window"</span>
+      <span class="tag">Rain · Reflection · Cold vs Warm</span>
+    </div>
+  </div>
+
+</div>
+
+<!-- ── WOMEN & THE NOIR ── -->
+<div class="section-label">
+  <span class="num">05 — Women &amp; The Noir</span>
+  <h2>She Belongs to the Night</h2>
+</div>
+
+<div class="editorial-grid" style="grid-template-columns: repeat(12,1fr);">
+
+  <div class="cell" style="grid-column:1/5; aspect-ratio:4/5;">
+    <img src="24-the-regular.jpg" alt="The Regular" />
+    <div class="caption">
+      <span class="title">"The Regular"</span>
+      <span class="tag">Woman at the Bar · Velvet Gown</span>
+    </div>
+  </div>
+
+  <div class="cell" style="grid-column:5/9; aspect-ratio:4/5;">
+    <img src="25-the-vocalist.jpg" alt="The Vocalist" />
+    <div class="caption">
+      <span class="title">"The Vocalist"</span>
+      <span class="tag">Jazz Singer · Wine Satin · Stage</span>
+    </div>
+  </div>
+
+  <div class="cell" style="grid-column:9/13; aspect-ratio:4/5;">
+    <img src="26-the-barista.jpg" alt="The Barista" />
+    <div class="caption">
+      <span class="title">"The Barista"</span>
+      <span class="tag">Female Barista · Ritual · Brass</span>
+    </div>
+  </div>
+
+  <div class="cell" style="grid-column:1/6; aspect-ratio:3/4;">
+    <img src="27-the-confidantes.jpg" alt="The Confidantes" />
+    <div class="caption">
+      <span class="title">"The Confidantes"</span>
+      <span class="tag">Two Women · Velvet Booth · Candlelight</span>
+    </div>
+  </div>
+
+  <div class="cell" style="grid-column:6/9; aspect-ratio:3/4;">
+    <img src="28-the-dreamer.jpg" alt="The Dreamer" />
+    <div class="caption">
+      <span class="title">"The Dreamer"</span>
+      <span class="tag">Rainy Window · Reflection · Pensive</span>
+    </div>
+  </div>
+
+  <div class="cell" style="grid-column:9/13; aspect-ratio:3/4;">
+    <img src="29-the-reader.jpg" alt="The Reader" />
+    <div class="caption">
+      <span class="title">"The Reader"</span>
+      <span class="tag">Booth · Book · Amber Light</span>
+    </div>
+  </div>
+
+  <div class="cell" style="grid-column:1/4; aspect-ratio:2/3;">
+    <img src="30-the-cigarette.jpg" alt="The Cigarette" />
+    <div class="caption">
+      <span class="title">"The Cigarette"</span>
+      <span class="tag">Noir Fashion · Satin Gloves · Smoke</span>
+    </div>
+  </div>
+
+  <div class="cell" style="grid-column:4/7; aspect-ratio:2/3;">
+    <img src="31-the-bassist.jpg" alt="The Bassist" />
+    <div class="caption">
+      <span class="title">"The Bassist"</span>
+      <span class="tag">Female Musician · Double Bass · Stage</span>
+    </div>
+  </div>
+
+  <div class="cell" style="grid-column:7/10; aspect-ratio:2/3;">
+    <img src="32-the-arrival.jpg" alt="The Arrival" />
+    <div class="caption">
+      <span class="title">"The Arrival"</span>
+      <span class="tag">Trench Coat · Threshold · Rain</span>
+    </div>
+  </div>
+
+  <div class="cell" style="grid-column:10/13; aspect-ratio:2/3;">
+    <img src="33-the-mirror.jpg" alt="The Mirror" />
+    <div class="caption">
+      <span class="title">"The Mirror"</span>
+      <span class="tag">Art Deco · Brass Frame · Reflection</span>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wordmark">THE NOIR</div>
+  <p>Underground Jazz Coffee Lounge &nbsp;·&nbsp; Editorial Gallery &nbsp;·&nbsp; 2026</p>
+</footer>
+
+</body>
+</html>

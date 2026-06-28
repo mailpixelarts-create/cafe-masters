@@ -61,6 +61,15 @@ The Embassy is not merely a café — it is a living room for the world. A space
 ├── tsconfig.json
 ├── tsconfig.node.json
 ├── README.md
+├── public/
+│   └── images/               # 46 local JPG assets
+│       ├── 01-grand-hall.jpg
+│       ├── 02-library.jpg
+│       ├── 03-garden.jpg
+│       ├── 04-salon.jpg
+│       ├── 05-coffee-preparation.jpg
+│       ├── ... (46 total images)
+│       └── 46-rooftop-terrace.jpg
 └── src/
     ├── main.tsx                    # Entry point
     ├── App.tsx                     # Main app component
@@ -83,15 +92,15 @@ The Embassy is not merely a café — it is a living room for the world. A space
     └── components/
         ├── Loader/                 # Architectural line-drawing loader
         ├── Navigation/             # Transparent → solid navbar
-        ├── Hero/                   # 100vh hero with video bg
+        ├── Hero/                   # 100vh hero with background image
         ├── Manifesto/              # Editorial typography section
         ├── Architecture/           # Fullscreen imagery + stats
-        ├── CoffeeProgram/          # Three-column coffee menu
-        ├── ReadingRoom/            # Horizontal scroll book gallery
+        ├── CoffeeProgram/          # Three-column coffee menu with images
+        ├── ReadingRoom/            # Horizontal scroll book gallery with images
         ├── CulturalCalendar/       # Timeline of events
         ├── SignatureSpaces/        # Four immersive space sections
         ├── Gallery/                # Masonry layout with parallax
-        ├── Journal/                # Editorial article cards
+        ├── Journal/                # Editorial article cards with images
         ├── Reservation/            # Minimal booking form
         ├── Footer/                 # Institutional footer
         └── Cursor/                 # Custom bronze cursor
@@ -128,6 +137,28 @@ npm run build
 - **Horizontal Scroll** — Reading Room book gallery with pinned horizontal scroll
 - **Responsive Navigation** — Transparent navbar that solidifies on scroll, full-screen mobile menu
 - **Form Validation** — Clean, minimal reservation form with proper UX
+- **Local Images** — 46 high-quality JPG assets in public/images/
+
+---
+
+## Image Assets
+
+All images are stored in `public/images/` and served as static assets by Vite. Key image groups:
+
+| Category | Images | Usage |
+|---|---|---|
+| Spaces | 01-04 | Grand Hall, Library, Garden, Salon |
+| Coffee | 05-07, 25, 32 | Preparation, pour-over, espresso, beans |
+| Details | 06, 16, 35 | Brass fixtures, staircase, nameplate |
+| Journal | 08-10 | Cultural diplomacy, literary evening, exhibition |
+| Coffee Program | 11-13 | Ambassador, Consulate, Attache blends |
+| Hero | 14 | Facade twilight shot |
+| Reading Room | 15, 21 | Library interior, bookshelf detail |
+| Spaces Detail | 17-20, 22 | Wine bar, dining, foyer, overhead, garden |
+| Food & Drink | 23-24, 26, 30, 43-45 | Pastry, tea, cocktails, dessert, scones, pizza, aperitivo |
+| Interiors | 27-29, 31, 33 | Powder room, study, whisky lounge, breakfast, chess |
+| Architecture | 34, 36-39 | Staircase, dinner setting, conservatory, cellar, piano |
+| Lifestyle | 40-42, 46 | Rainy window, latte art, guest book, rooftop |
 
 ---
 
@@ -143,6 +174,5 @@ npm run build
 
 ## Credits
 
-- **A LOOKBOOK Studio Experience**
-- **© Norman James**
-- **Made with ❤️ by Empathy Studio**
+- **© 2026 Norman James. All rights reserved.**
+- **Made with ♥ by Empathy Studio +91 9833274308**

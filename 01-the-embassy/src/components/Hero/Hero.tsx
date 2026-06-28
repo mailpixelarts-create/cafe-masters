@@ -15,6 +15,10 @@ export default function Hero() {
 
   return (
     <section className="hero" ref={heroRef}>
+      <div className="hero__bg">
+        <img src="/images/14-hero-facade-twilight.jpg" alt="" />
+      </div>
+
       <div className="hero__architecture">
         <svg className="hero__blueprint" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
           {/* Grid lines */}
@@ -45,7 +49,6 @@ export default function Hero() {
       </div>
 
       <div className="hero__vignette" />
-      <div className="hero__noise" />
 
       <div className="hero__content">
         <div className="hero__passport">

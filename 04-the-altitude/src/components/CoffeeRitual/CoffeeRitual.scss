@@ -47,14 +47,33 @@
   &__step {
     position: relative;
     display: grid;
-    grid-template-columns: 60px 1fr;
+    grid-template-columns: 60px 1fr 120px;
     gap: 2rem;
     padding: 2.5rem 0;
     border-bottom: 1px solid rgba($charcoal, 0.06);
+    align-items: center;
 
     &:last-child {
       border-bottom: none;
     }
+  }
+
+  &__step-image-wrap {
+    width: 120px;
+    height: 80px;
+    overflow: hidden;
+    border-radius: 4px;
+  }
+
+  &__step-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform $duration-normal $ease-smooth;
+  }
+
+  &__step:hover &__step-image {
+    transform: scale(1.05);
   }
 
   &__step-number {
@@ -103,6 +122,23 @@
   &__cta {
     text-align: center;
     margin-top: 4rem;
+  }
+
+  &__visual {
+    margin-top: 4rem;
+    width: 100%;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    aspect-ratio: 3/4;
+    overflow: hidden;
+    border-radius: 4px;
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
   }
 
   &__btn {

@@ -5,37 +5,37 @@ import './Gallery.scss';
 
 const GALLERY_ITEMS = [
   {
-    src: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80',
+    src: '/images/01-grand-hall.jpg',
     alt: 'The Grand Hall marble bar',
     span: 'large',
   },
   {
-    src: 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&q=80',
+    src: '/images/05-coffee-preparation.jpg',
     alt: 'Coffee preparation ritual',
     span: 'small',
   },
   {
-    src: 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=600&q=80',
+    src: '/images/02-library.jpg',
     alt: 'The Library reading room',
     span: 'small',
   },
   {
-    src: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80',
+    src: '/images/03-garden.jpg',
     alt: 'The Garden courtyard',
     span: 'large',
   },
   {
-    src: 'https://images.unsplash.com/photo-1559329007-40df8a9345d8?w=600&q=80',
+    src: '/images/06-brass-detail.jpg',
     alt: 'Brass detail close-up',
     span: 'small',
   },
   {
-    src: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80',
+    src: '/images/07-pour-over-coffee.jpg',
     alt: 'Pour-over coffee preparation',
     span: 'small',
   },
   {
-    src: 'https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=800&q=80',
+    src: '/images/04-salon.jpg',
     alt: 'The Salon interior',
     span: 'large',
   },

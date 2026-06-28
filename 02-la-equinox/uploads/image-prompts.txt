@@ -1,0 +1,319 @@
+# LA EQUINOX — Image Generation Prompts
+# Parisian Artisan Cafe & Patisserie
+# Aesthetic: Warm, tactile, handcrafted, Parisian charm
+# Colors: Canvas #F8F4EE | Dark Coffee #2C241F | Bronze #A27B5C | Muted Olive #8C9074
+
+---
+
+## MORNING RITUAL
+
+### IMAGE 01: ritual-01.jpg — "Before Sunrise"
+**Aspect Ratio:** 4:5
+**Prompt:** Pre-dawn bakery scene at 4AM. A baker's flour-dusted hands kneading pale dough on a marble work surface. The kitchen is dimly lit by a single warm tungsten bulb overhead, creating dramatic shadows. Bags of French T55 flour stacked in the background. A vintage kitchen timer and a brass scale sit nearby. The atmosphere is quiet, meditative, the city still asleep. The dough is supple, alive, being folded with practiced precision. Shot on Sony A7R IV, 35mm f/1.4 GM, f/2.0, shallow depth of field, slightly overhead angle. Single warm tungsten bulb with soft ambient fill. Editorial food photography, warm canvas and dark coffee tones, intimate pre-dawn atmosphere, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, bright daylight, clean hands, modern equipment, plastic, neon
+
+---
+
+### IMAGE 02: ritual-02.jpg — "The First Rise"
+**Aspect Ratio:** 4:5
+**Prompt:** Early morning bakery at 5:30AM. Rows of proofed croissants on a wire rack, perfectly shaped with visible lamination layers. The croissants are pale gold, ready for the oven. Warm light from the oven's glass door casts an amber glow across the scene. The background shows stainless steel prep tables and the faint outline of the bakery. Steam from a nearby pot creates soft atmospheric haze. The croissants are uniform, precise, evidence of the baker's skill. Shot on Sony A7R IV, 50mm f/1.2 GM, f/2.8, shallow depth of field, eye-level angle. Warm oven light as key, soft ambient fill. Editorial food photography, warm bakery tones, morning anticipation, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, burned pastry, uneven shapes, cold lighting, plastic trays, messy workspace
+
+---
+
+### IMAGE 03: ritual-03.jpg — "Coffee is Brewed"
+**Aspect Ratio:** 4:5
+**Prompt:** 6:30AM coffee preparation in a Parisian cafe. A hand pouring single-origin Ethiopian beans from a brown paper bag into a chrome grinder. The beans are glossy, dark, catching warm morning light. A pour-over setup sits nearby — ceramic V60, glass server, bronze gooseneck kettle. The first light of dawn enters through a window, mixing with warm interior lighting. The cafe is still empty, quiet, the ritual before opening. Shot on Sony A7R IV, 50mm f/1.2 GM, f/2.0, shallow depth of field, 45-degree angle. Warm tungsten mixed with soft dawn window light. Editorial food photography, warm canvas tones with bronze accents, intimate morning ritual, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, bright daylight, pre-ground coffee, plastic equipment, clutter, harsh flash
+
+---
+
+### IMAGE 04: ritual-04.jpg — "The Ovens Sing"
+**Aspect Ratio:** 4:5
+**Prompt:** 7:00AM bakery ovens in full production. Golden pastries baking inside a large professional oven, visible through the glass door. The pastries are rising, turning golden, their layered architecture becoming visible. The oven's interior light creates a warm amber glow. Outside the oven, cooling racks hold freshly baked croissants and pain au chocolat, their surfaces glistening with caramelized butter. The bakery is warm, alive, productive. Steam and the faint haze of flour dust fill the air. Shot on Sony A7R IV, 35mm f/1.4 GM, f/2.8, eye-level angle, tight composition. Warm oven glow as primary light source. Editorial food photography, golden pastry tones, warm bakery atmosphere, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, burned pastries, dirty oven, cold lighting, plastic, clutter
+
+---
+
+### IMAGE 05: ritual-05.jpg — "Opening Doors"
+**Aspect Ratio:** 4:5
+**Prompt:** 7:30AM, the cafe opens its doors. Shot from inside looking toward the entrance as the first customer enters through a glass door with brass hardware. Morning sunlight streams in, creating a bright rectangular patch on the herringbone wood floor. The customer is silhouetted against the light, stepping from the bright Parisian street into the warm cafe interior. The pastry display case glows with golden pastries. The cafe interior is warm, inviting, with cream walls and dark wood accents. The moment is transitional — night to day, empty to welcoming. Shot on Sony A7R IV, 24-70mm f/2.8 GM at 35mm, f/4, eye-level angle. Bright morning backlight from door, warm interior fill. Editorial street photography meets interior, warm Parisian morning, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, crowds, evening light, cold tones, modern signage, plastic
+
+---
+
+## SIGNATURE COFFEE
+
+### IMAGE 06: coffee-espresso.jpg — Colombia & Ethiopia Blend Espresso
+**Aspect Ratio:** 1:1
+**Prompt:** Overhead close-up of a single espresso in a handmade cream ceramic cup with a bronze rim, sitting on a matching saucer. The espresso has a rich, tiger-striped crema in deep amber and golden tones. A small bronze spoon rests on the saucer. The cup sits on a dark coffee-stained wood surface. The crema is thick, velvety, showing the quality of the Colombia-Ethiopia blend. A faint wisp of steam rises. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/2.8, directly overhead, tripod-mounted. Warm diffused natural light from a nearby window. Editorial coffee photography, warm canvas and dark coffee tones, intimate detail, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, thin crema, dirty cup, plastic, harsh flash, cold lighting
+
+---
+
+### IMAGE 07: coffee-pourover.jpg — Ethiopia Yirgacheffe Pour-Over
+**Aspect Ratio:** 3:4
+**Prompt:** A clear glass server of Ethiopia Yirgacheffe pour-over coffee, its liquid a luminous amber-gold. The server sits on a wooden tray with a handmade cream ceramic cup beside it. A thin stream of coffee drips from the V60 filter above. Backlit by soft window light, the coffee glows like liquid gold. The background is a softly blurred Parisian cafe interior with warm wood and cream tones. The light reveals the clarity and body of the single-origin coffee. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/2.8, eye-level angle. Backlit by natural window light. Editorial coffee photography, warm golden tones, clarity and translucence, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, cloudy coffee, dirty server, plastic, harsh flash, cold light
+
+---
+
+### IMAGE 08: coffee-chemex.jpg — Guatemala Huehuetenango Chemex
+**Aspect Ratio:** 3:4
+**Prompt:** A Chemex glass coffeemaker filled with freshly brewed Guatemala Huehuetenango coffee. The iconic wood collar and leather tie are visible. The coffee inside is a rich, deep amber. The Chemex sits on a marble surface with a cream ceramic cup poured beside it. Soft morning light from a window creates gentle highlights on the glass. The cafe interior is softly blurred in the background — warm wood, cream walls, a pastry case. The Chemex is the hero, its elegant hourglass form perfectly centered. Shot on Sony A7R IV, 50mm f/1.2 GM, f/2.8, eye-level angle. Soft natural window light. Editorial product photography, warm Parisian cafe tones, elegant form, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, cracked glass, dirty Chemex, plastic, harsh flash, clutter
+
+---
+
+### IMAGE 09: coffee-coldbrew.jpg — Brazil Santos Cold Brew
+**Aspect Ratio:** 3:4
+**Prompt:** A tall glass of Brazil Santos cold brew coffee over large, clear ice cubes. The coffee is deep, dark mahogany, almost black, with condensation beading on the glass exterior. A small cream ceramic pitcher of milk sits beside it. The glass sits on a dark wood surface with a linen napkin. Soft, diffused light creates highlights on the ice and glass. The background is a warm, blurred cafe interior. The cold brew looks refreshing, bold, and refined. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/2.8, eye-level angle. Soft diffused natural light. Editorial beverage photography, dark coffee tones with warm ambient, condensation detail, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, warm coffee, melted ice, dirty glass, plastic, harsh flash
+
+---
+
+### IMAGE 10: coffee-houseblend.jpg — House Blend Latte Art
+**Aspect Ratio:** 1:1
+**Prompt:** Overhead close-up of a house blend latte in a wide cream ceramic bowl cup. The latte art is a detailed rosetta pattern in white microfoam against the rich brown espresso. The foam is glossy, with tiny uniform bubbles showing perfect milk steaming. The cup sits on a dark wood surface with a small bronze spoon. A few scattered coffee beans lie nearby. The light catches the surface of the foam, revealing its silky texture. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/2.8, directly overhead, tripod-mounted. Warm diffused light. Editorial coffee photography, latte art detail, warm cream and dark coffee tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, messy art, large bubbles, spilled coffee, plastic, harsh flash
+
+---
+
+## SEASONAL PASTRIES
+
+### IMAGE 11: pastry-croissant.jpg — 22-Layer Hand-Laminated Croissant
+**Aspect Ratio:** 1:1
+**Prompt:** Close-up of a single 22-layer hand-laminated croissant on a cream ceramic plate. The croissant is perfectly golden, its layers visibly separated and flaky. The exterior is deeply caramelized with a slight sheen from butter. One end is slightly pulled apart, revealing the honeycomb interior structure of the lamination. The plate sits on a dark wood surface with a linen napkin. Warm side light emphasizes the flaky texture and golden color. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/2.8, 45-degree angle, tripod-mounted. Warm directional side light. Editorial food photography, golden pastry detail, butter and crust texture, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, burned, pale, flat, dense, plastic, harsh flash, cold light
+
+---
+
+### IMAGE 12: pastry-painchocolat.jpg — Pain au Chocolat with Valrhona
+**Aspect Ratio:** 1:1
+**Prompt:** Close-up of a pain au chocolat broken in half on a cream ceramic plate, revealing layers of dark Valrhona chocolate inside. The pastry is golden and flaky, the chocolate is glossy and partially melted, oozing slightly from the warm interior. The cross-section shows the beautiful lamination layers alternating with dark chocolate batons. The plate sits on a dark marble surface. Warm side light catches the chocolate's sheen and the pastry's caramelized crust. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/2.8, 45-degree angle, tripod-mounted. Warm directional side light. Editorial food photography, chocolate and pastry detail, rich golden and dark brown tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, cold chocolate, pale pastry, plastic, harsh flash, clutter
+
+---
+
+### IMAGE 13: pastry-tarte.jpg — Tarte aux Fruits with Seasonal Fruits
+**Aspect Ratio:** 1:1
+**Prompt:** Overhead view of a tarte aux fruits on a marble surface. The tarte has a buttery pâte sucrée shell filled with vanilla pastry cream and topped with arranged seasonal fruits — sliced figs, blackberries, and small golden berries — in a precise geometric pattern. A light apricot glaze gives the fruit a subtle sheen. The tarte is on a cream ceramic plate with a bronze knife beside it. The composition is elegant, painterly, like a Dutch still life. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/4, directly overhead, tripod-mounted. Soft diffused natural light. Editorial food photography, painterly composition, warm fruit tones against cream, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting (except intended painterly style), distorted, deformed, extra limbs, bad anatomy, wilted fruit, cracked shell, plastic, harsh flash
+
+---
+
+### IMAGE 14: pastry-escargot.jpg — Pistachio Escargot
+**Aspect Ratio:** 1:1
+**Prompt:** Close-up of a pistachio escargot pastry on a cream ceramic plate. The pastry is a spiral of golden puff pastry filled with vibrant green pistachio frangipane. The spiral is tight and precise, showing the swirl pattern clearly. The top is lightly caramelized with a few crushed pistachios scattered on top. The green of the pistachio contrasts beautifully with the golden pastry. The plate sits on a dark wood surface. Warm light emphasizes the spiral structure and the green-gold color contrast. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/2.8, 45-degree angle, tripod-mounted. Warm directional light. Editorial food photography, spiral detail, green and gold tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, pale, dense, uneven spiral, plastic, harsh flash, cold light
+
+---
+
+### IMAGE 15: pastry-kouignamann.jpg — Kouign-Amann Breton Classic
+**Aspect Ratio:** 1:1
+**Prompt:** Close-up of a Kouign-Amann on a cream ceramic plate. The pastry is deeply caramelized with a dark amber, almost mahogany exterior of crystallized butter and sugar. The top is irregular, craggy, glistening with caramelized sugar. The edges are crisp and shattering, while the center appears soft and buttery. A small pool of melted caramel sits at the base. The plate is on a dark marble surface. Warm light catches the caramelized sugar, creating jewel-like highlights. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/2.8, 45-degree angle, tripod-mounted. Warm directional side light. Editorial food photography, caramelized texture, deep amber tones, Breton rustic elegance, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, pale, undercooked, flat, plastic, harsh flash, cold light
+
+---
+
+### IMAGE 16: pastry-parisbrest.jpg — Paris-Brest Hazelnut Praline
+**Aspect Ratio:** 1:1
+**Prompt:** Side-view close-up of a Paris-Brest on a cream ceramic plate. The choux pastry ring is golden and split, filled with a generous piped hazelnut praline mousseline cream. The cream is piped in precise, tall rosettes showing the star tip pattern. The top is garnished with toasted hazelnut praline pieces and a light dusting of powdered sugar. The cross-section shows the airy choux interior and the rich, smooth cream. The plate sits on a dark marble surface. Warm side light highlights the cream's texture and the pastry's golden crust. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/2.8, eye-level angle, tripod-mounted. Warm directional side light. Editorial food photography, elegant pastry detail, warm hazelnut and gold tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, deflated choux, runny cream, plastic, harsh flash, cold light
+
+---
+
+## THE BAKERY
+
+### IMAGE 17: bakery-main.jpg — Bakery Interior
+**Aspect Ratio:** 3:4
+**Prompt:** Warm morning light flooding a Parisian bakery interior. Long wooden work tables dusted with flour, wire cooling racks filled with golden pastries, a large professional oven with its door slightly ajar releasing warm light. Cream-colored walls with exposed stone, dark wood shelving holding copper bowls and baking equipment. A large window at the back lets in soft Parisian morning light, creating long shadows across the herringbone floor. The space feels alive, productive, warm. Flour dust hangs in the light beams. Shot on Sony A7R IV, 24-70mm f/2.8 GM at 35mm, f/5.6, eye-level angle. Soft morning window light as primary source. Editorial interior photography, warm bakery atmosphere, cream and dark wood tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, cold lighting, stainless steel sterile, clutter, plastic, modern equipment
+
+---
+
+### IMAGE 18: bakery-side1.jpg — Dough Preparation Close-Up
+**Aspect Ratio:** 3:4
+**Prompt:** Tight close-up of hands working dough on a marble surface. The hands are dusted with flour, pressing and folding a supple, elastic dough. The marble surface shows years of use — subtle scratches and flour residue. In the soft background, a brass scale and copper bowl are visible. The light is warm and directional, catching the flour particles in the air and highlighting the dough's smooth, elastic texture. The image captures the tactile, handcrafted nature of artisan baking. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/2.8, tight close-up, slightly overhead angle. Warm directional side light. Editorial food photography, tactile detail, warm tones, flour particles in light, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, bare hands without flour, plastic surface, cold light, machine kneading
+
+---
+
+### IMAGE 19: bakery-side2.jpg — Fresh Pastries on Cooling Rack
+**Aspect Ratio:** 3:4
+**Prompt:** A wire cooling rack filled with freshly baked pastries — croissants, pain au chocolat, and small kouign-amann — sitting on a wooden work table. The pastries are golden brown, still warm, with a slight sheen from caramelized butter. Steam is faintly visible rising from the freshest ones. The background shows the bakery interior — warm, slightly blurred, with copper equipment and cream walls. The morning light from a nearby window creates a warm glow on the pastry surfaces. The composition is abundant, generous, celebrating the morning's production. Shot on Sony A7R IV, 50mm f/1.2 GM, f/2.8, 45-degree angle. Warm morning window light. Editorial food photography, abundant pastry display, golden warm tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, burned pastries, empty rack, cold light, plastic, clutter, mess
+
+---
+
+## THE STUDIO
+
+### IMAGE 20: studio-ceramics.jpg — Handmade Ceramics
+**Aspect Ratio:** 1:1
+**Prompt:** Still life of handmade ceramic cafe-ware arranged on a dark wood shelf. A collection of cream-glazed cups, saucers, and small plates — each slightly unique, showing the maker's hand. The glaze has subtle variations: some areas thicker and whiter, others thinner showing the clay body beneath. A small bronze vase holds a dried olive branch. The ceramics have a warm, tactile quality, clearly handmade by a Parisian ceramicist. Soft, diffused light reveals the subtle texture of the glaze. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/4, eye-level angle, tripod-mounted. Soft diffused natural light. Editorial product photography, handmade ceramic detail, warm cream tones, artisan craft, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, perfect symmetry, factory-made, plastic, harsh flash, cold light
+
+---
+
+### IMAGE 21: studio-furniture.jpg — Custom Reclaimed Oak Furniture
+**Aspect Ratio:** 3:4
+**Prompt:** Detail shot of custom furniture made from reclaimed Parisian oak in a cafe setting. A thick oak table top with visible grain, knots, and the patina of age. The edge is hand-finished, slightly irregular. A black steel leg with a welded joint is visible beneath. The wood is warm, honey-toned, with character marks from its previous life in a Parisian building. On the table, a cream ceramic cup and a small linen napkin. Soft window light rakes across the surface, emphasizing the wood's texture and grain. Shot on Sony A7R IV, 50mm f/1.2 GM, f/2.8, slightly overhead angle. Warm directional window light. Editorial interior detail, reclaimed wood texture, warm honey tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, new wood, plastic laminate, perfect surface, cold light, modern minimalism
+
+---
+
+### IMAGE 22: studio-space.jpg — Former Printmaker's Workshop
+**Aspect Ratio:** 3:4
+**Prompt:** Interior of a Parisian cafe occupying a former printmaker's workshop. High ceilings with exposed iron beams and cream plaster walls showing traces of the building's industrial past. Large steel-framed windows let in abundant natural light. The original concrete floor is polished and sealed. Vintage printing equipment — a letterpress, ink rollers, metal type trays — are preserved as decorative elements on shelves. The cafe tables are reclaimed oak with black steel legs. The space feels layered with history, creative, authentic. Shot on Sony A7R IV, 24-70mm f/2.8 GM at 28mm, f/8, tripod-mounted, eye-level. Abundant natural window light. Architectural interior photography, creative workspace heritage, warm industrial tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, modern sterile, cold lighting, plastic, new construction, cluttered
+
+---
+
+## GALLERY
+
+### IMAGE 23: gallery-01.jpg — Morning Light
+**Aspect Ratio:** 1:1
+**Prompt:** Soft morning light streaming through a tall Parisian window onto a cafe interior. The light creates a warm rectangular patch on the dark wood floor, illuminating floating dust particles. A cream ceramic cup of coffee sits in the light beam on a small oak table. The light is golden, warm, directional, creating long shadows. The cafe interior is quiet, empty, contemplative. The window has simple cream linen curtains that soften the light. Shot on Sony A7R IV, 35mm f/1.4 GM, f/2.0, shallow depth of field, eye-level. Natural morning window light as the sole light source. Editorial interior photography, warm Parisian morning, golden light study, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, harsh midday light, cold tones, clutter, modern elements
+
+---
+
+### IMAGE 24: gallery-02.jpg — Latte Art
+**Aspect Ratio:** 1:1
+**Prompt:** Close-up of latte art in a handmade cream ceramic cup. The latte art is a delicate tulip pattern in white microfoam against rich brown espresso. The cup has a slightly irregular, handmade form with visible throwing lines. It sits on a matching saucer on a dark wood surface. A small bronze spoon rests beside it. The light is soft and warm, catching the glossy surface of the foam. The background is a blurred warm cafe interior. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/2.8, slightly overhead angle, tripod-mounted. Soft warm diffused light. Editorial coffee photography, latte art detail, cream and coffee tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, messy art, large bubbles, machine-made cup, harsh flash
+
+---
+
+### IMAGE 25: gallery-03.jpg — Croissant Display
+**Aspect Ratio:** 1:1
+**Prompt:** Overhead view of croissants arranged on a cream linen cloth. Six golden croissants in a loose, organic arrangement, each showing visible lamination layers and a slightly different shape — evidence of handcraft. The croissants are deeply caramelized, flaky, with butter glistening on the surface. A few crumbs and a small bronze knife are scattered nearby. The linen has a soft, tactile texture. Warm, diffused light from above creates gentle shadows. Shot on Sony A7R IV, 50mm f/1.2 GM, f/4, directly overhead, tripod-mounted. Soft diffused natural light. Editorial food photography, artisan croissant display, warm golden tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, uniform shapes, pale, dense, plastic, harsh flash, cold light
+
+---
+
+### IMAGE 26: gallery-04.jpg — Ceramic Cups
+**Aspect Ratio:** 1:1
+**Prompt:** Collection of handmade ceramic cups arranged on a dark wood shelf. Each cup is unique — slightly different shapes, sizes, and glaze variations in cream, warm grey, and soft olive tones. Some are stacked, some stand alone. A small dried flower stem rests between them. The cups show the wabi-sabi aesthetic — beautiful imperfection. The shelf is against a cream plaster wall. Soft, diffused light reveals the subtle glaze textures and variations. Shot on Sony A7R IV, 50mm f/1.2 GM, f/2.8, eye-level angle. Soft diffused natural light. Editorial product photography, handmade ceramic collection, warm muted tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, identical cups, perfect symmetry, plastic, harsh flash, cold light
+
+---
+
+### IMAGE 27: gallery-05.jpg — Storefront at Dawn
+**Aspect Ratio:** 3:4
+**Prompt:** Parisian cafe storefront at dawn, viewed from the street. The cafe's glass door and windows glow with warm interior light against the cool blue dawn sky. A brass sign reads the cafe name in elegant typography. The facade is cream stone with dark wood trim. A small chalkboard menu leans against the wall. The street is empty, quiet, with wet cobblestones reflecting the warm cafe light. The moment is transitional — night ending, day beginning. The cafe beckons from the cold morning. Shot on Sony A7R IV, 35mm f/1.4 GM, f/2.8, eye-level from across the street. Mixed cool dawn ambient and warm interior glow. Editorial street photography, Parisian morning, warm and cool contrast, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, bright daylight, crowds, cars, neon signs, modern elements
+
+---
+
+### IMAGE 28: gallery-06.jpg — Coffee Beans Roasting
+**Aspect Ratio:** 1:1
+**Prompt:** Close-up of freshly roasted coffee beans in a cooling tray. The beans are medium-dark roast, glossy with oils, in various shades of rich brown. A few beans are mid-twirl, captured in motion as they cool. The metal tray is bronze-toned with circular perforations. A faint wisp of smoke rises from the warm beans. The light catches the oily surface of the beans, creating small highlights across the composition. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/4, overhead angle, fast shutter speed. Warm directional light. Editorial food photography, coffee bean detail, rich brown tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, green beans, burned beans, plastic tray, harsh flash
+
+---
+
+### IMAGE 29: gallery-07.jpg — Tilework
+**Aspect Ratio:** 1:1
+**Prompt:** Overhead detail of vintage Parisian cafe tilework. Encaustic cement tiles in a geometric pattern of cream, warm grey, muted olive, and dark coffee brown. The tiles show age — slight wear, subtle discoloration at the edges, a beautiful patina. A corner of a dark wood chair leg and the edge of a cream ceramic cup on a saucer enter the frame at the borders. The composition celebrates the pattern and texture of the historic tiles. Soft, even light reveals the matte surface of the tiles. Shot on Sony A7R IV, 50mm f/1.2 GM, f/5.6, directly overhead, tripod-mounted. Even diffused light. Architectural detail photography, vintage tilework pattern, warm muted tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, new tiles, plastic, perfect uniformity, cold light, modern pattern
+
+---
+
+### IMAGE 30: gallery-08.jpg — Pastry Chef Dusting
+**Aspect Ratio:** 4:5
+**Prompt:** A pastry chef in a cream linen apron dusting powdered sugar over a tarte aux fruits. The sugar falls in a fine, luminous cloud, caught by warm side light. The chef's hands are precise, deliberate. The tarte sits on a dark marble counter, its colorful fruit arrangement visible beneath the falling sugar. The background is a blurred bakery interior with warm tones. The moment is captured mid-action, the sugar suspended in air like snow. Shot on Sony A7R IV, 85mm f/1.4 GM, f/2.8, fast shutter speed, eye-level angle. Warm directional side light catching the sugar particles. Editorial food photography, action moment, warm bakery tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, excessive sugar, messy, cold light, plastic equipment, harsh flash
+
+---
+
+### IMAGE 31: gallery-09.jpg — Bread Loaves
+**Aspect Ratio:** 1:1
+**Prompt:** Rustic bread loaves on a wooden cutting board. A large sourdough boule with a deeply scored, crackled crust sits beside two smaller baguettes. The crust is dark golden with flour dusting in the score marks. The bread has a artisanal, handcrafted appearance — slightly irregular, clearly handmade. A bread knife with a dark wood handle lies nearby. The cutting board shows years of use. Warm side light emphasizes the crust's texture and the flour patterns. Shot on Sony A7R IV, 50mm f/1.2 GM, f/2.8, 45-degree angle. Warm directional side light. Editorial food photography, rustic bread detail, warm golden crust tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, pale crust, uniform shape, plastic, harsh flash, cold light, sliced bread
+
+---
+
+### IMAGE 32: gallery-10.jpg — Espresso Machine
+**Aspect Ratio:** 3:4
+**Prompt:** Close-up of a vintage-style espresso machine in a Parisian cafe. The machine is polished chrome with brass accents, its group head and steam wand gleaming. A portafilter is locked in place, a thin stream of espresso beginning to flow into a cream ceramic cup below. The machine's surface reflects the warm cafe interior in distorted, beautiful patterns. Steam curls from the steam wand. The background is a blurred cafe interior with warm tones. The machine is the hero — a piece of functional art. Shot on Sony A7R IV, 50mm f/1.2 GM, f/2.8, eye-level angle. Warm ambient light with chrome reflections. Editorial product photography, espresso machine detail, chrome and warm tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, plastic machine, dirty, modern industrial, harsh flash, cold light
+
+---
+
+### IMAGE 33: gallery-11.jpg — Outdoor Seating
+**Aspect Ratio:** 3:4
+**Prompt:** Parisian cafe outdoor seating on a quiet side street. Small round marble-topped tables with black iron chairs arranged along the sidewalk. A few tables are occupied by coffee cups and croissants. A large cream canvas umbrella provides shade. The building facade is cream stone with dark green shutters. A small olive tree in a bronze planter adds greenery. The light is soft, dappled, filtering through the umbrella and nearby trees. The scene is quintessentially Parisian — relaxed, elegant, timeless. Shot on Sony A7R IV, 35mm f/1.4 GM, f/4, eye-level from the sidewalk. Soft diffused natural daylight. Editorial street photography, Parisian cafe culture, warm and relaxed, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, crowds, modern plastic, neon, harsh sun, wet weather
+
+---
+
+### IMAGE 34: gallery-12.jpg — Bar Counter
+**Aspect Ratio:** 3:4
+**Prompt:** The bar counter of a Parisian cafe. A long dark wood counter with a marble top, its surface worn smooth by years of use. Behind it, shelves of bottles, glassware, and a chrome espresso machine. A few cream ceramic cups are stacked ready for service. The back wall is cream with dark wood trim. A brass rail runs along the front of the bar. The counter is clean, organized, ready for the day. Warm overhead pendant lights create pools of golden light on the marble surface. Shot on Sony A7R IV, 35mm f/1.4 GM, f/2.8, eye-level from the customer's perspective. Warm pendant lighting with ambient fill. Editorial interior photography, classic cafe bar, warm cream and dark wood tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, modern bar, plastic, clutter, neon, cold light, stainless steel
+
+---
+
+### IMAGE 35: gallery-13.jpg — Fruit Tart Detail
+**Aspect Ratio:** 1:1
+**Prompt:** Extreme close-up detail of a fruit tart's surface. Sliced fresh figs, blackberries, and golden berries arranged in a precise pattern on vanilla pastry cream. A thin apricot glaze gives the fruit a jewel-like sheen. The detail is extraordinary — you can see the individual seeds of the figs, the drupelets of the blackberries, the smooth surface of the berries. The tart sits on a cream ceramic plate, only the edge of which is visible. Macro detail fills the frame. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/4, directly overhead, tripod-mounted. Soft diffused natural light. Editorial food photography, extreme fruit detail, jewel-like colors, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, wilted fruit, canned fruit, plastic, harsh flash, cold light
+
+---
+
+### IMAGE 36: gallery-14.jpg — Reading Corner
+**Aspect Ratio:** 3:4
+**Prompt:** A cozy reading corner in a Parisian cafe. A deep leather club chair in dark brown sits beside a small oak side table. On the table: a cream ceramic cup of coffee, an open book, and a small vase with a single olive branch. Behind the chair, a floor-to-ceiling bookshelf filled with leather-bound volumes. A reading lamp with a bronze base and cream shade casts a warm pool of light. The atmosphere is quiet, contemplative, inviting. The light is warm, intimate, focused on the chair and table. Shot on Sony A7R IV, 35mm f/1.4 GM, f/2.0, shallow depth of field, eye-level. Warm reading lamp as key light with soft ambient fill. Editorial interior photography, intimate reading nook, warm tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, bright overhead light, modern chair, digital devices, clutter
+
+---
+
+### IMAGE 37: gallery-15.jpg — Steam from Coffee
+**Aspect Ratio:** 1:1
+**Prompt:** Close-up of steam rising from a fresh cup of coffee in a cream ceramic cup. The steam is captured against a dark background, illuminated by a warm side light that makes it glow. The steam forms delicate, swirling patterns — organic, ephemeral, beautiful. The cup sits on a dark wood surface, only the top rim and the coffee surface visible. The focus is on the steam — its texture, movement, and the way it catches the light. The image is warm, intimate, sensory. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/2.8, fast shutter speed to freeze steam, eye-level. Warm side light backlighting the steam. Editorial still life, steam study, warm intimate tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, no steam, cold coffee, bright background, harsh flash, plastic cup
+
+---
+
+### IMAGE 38: gallery-16.jpg — Kitchen Team
+**Aspect Ratio:** 3:4
+**Prompt:** A bakery kitchen team at work in a Parisian bakery. Three bakers in cream linen aprons work at a long marble counter — one kneading dough, one shaping croissants, one loading pastries into the oven. The kitchen is warm, alive with activity. Flour dusts the air. Copper bowls, wire racks, and baking equipment fill the shelves. Warm overhead lighting mixes with natural window light. The team works with focused, practiced movements — a choreography of artisan production. Shot on Sony A7R IV, 35mm f/1.4 GM, f/2.8, wide enough to capture the team, eye-level. Warm mixed lighting. Editorial documentary photography, bakery team at work, warm bakery tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, single person, sterile kitchen, plastic, cold light, modern equipment, posed
+
+---
+
+### IMAGE 39: gallery-17.jpg — Window Display
+**Aspect Ratio:** 3:4
+**Prompt:** View of a Parisian cafe's window display from the street. The large glass window showcases an arrangement of pastries on tiered cream ceramic stands — croissants, tarts, eclairs, and seasonal specialties. A cream linen backdrop and warm interior lighting make the pastries glow like jewels. The cafe's name is etched in elegant script on the glass. Reflections of the Parisian street — buildings, sky, a passing cyclist — are visible on the glass, layered over the interior display. The composition is rich, layered, inviting. Shot on Sony A7R IV, 35mm f/1.4 GM, f/4, straight-on angle from the sidewalk. Warm interior lighting with natural street reflections. Editorial street photography, window display, layered reflections, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, plastic food, neon, modern signage, crowds, harsh flash
+
+---
+
+### IMAGE 40: gallery-18.jpg — Evening Ambiance
+**Aspect Ratio:** 3:4
+**Prompt:** Parisian cafe interior in the evening. Warm pendant lights cast golden pools on dark wood tables. The cream walls glow warmly. A few patrons sit quietly — silhouettes in the warm light, reading, talking softly. The pastry case is still illuminated, its golden contents visible. Through the window, the blue evening sky contrasts with the warm interior. The atmosphere is intimate, convivial, the perfect end to the day. The light is entirely artificial — warm, golden, inviting. Shot on Sony A7R IV, 35mm f/1.4 GM, f/1.4, shallow depth of field, eye-level. Warm tungsten pendant lighting exclusively. Editorial interior photography, evening cafe ambiance, warm golden glow, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, bright daylight, empty cafe, cold light, modern elements, clutter
+
+---
+
+## JOURNAL
+
+### IMAGE 41: journal-01.jpg — "Following the Bean: Journey to Yirgacheffe"
+**Aspect Ratio:** 3:4
+**Prompt:** Split-composition editorial photograph. On the left, a close-up of green unroasted coffee beans in a burlap sack, their pale green surface showing the raw material. On the right, a landscape of the Ethiopian Yirgacheffe highlands — lush green coffee growing terraces on misty hillsides under a soft sky. A thin bronze divider line separates the two halves. The image tells the journey from origin to cup. The green beans are detailed, tactile; the landscape is atmospheric, evocative. Shot on Sony A7R IV, 50mm f/1.2 GM, f/4 for the beans and 24-70mm at f/8 for the landscape, composite edit. Soft diffused light for both halves. Editorial travel photography, origin story, warm green and earth tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, artificial landscape, plastic beans, harsh light, cold tones
+
+---
+
+### IMAGE 42: journal-02.jpg — "The 72-Hour Croissant"
+**Aspect Ratio:** 3:4
+**Prompt:** Time-lapse style composite showing the stages of a 72-hour croissant process. Three frames arranged vertically: top — raw dough being laminated with butter folds visible; middle — shaped croissants proofing, doubled in size, on a wire rack; bottom — golden baked croissants fresh from the oven, flaky and caramelized. Each frame is a separate photograph with consistent warm lighting. The progression shows the time, craft, and patience behind the pastry. The images are tight, detailed, focused on the transformation. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/4, consistent framing across all three. Warm bakery lighting throughout. Editorial food photography, process documentation, warm golden tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, single stage only, inconsistent lighting, plastic, cold tones
+
+---
+
+### IMAGE 43: journal-03.jpg — "Ceramics by Eloise"
+**Aspect Ratio:** 3:4
+**Prompt:** Portrait of a Parisian ceramicist's hands shaping a cup on a pottery wheel. The hands are covered in wet clay, centered on the spinning form. The cup is emerging — a cream-glazed vessel taking shape. The workshop is visible in the soft background — shelves of finished pieces, bags of clay, tools. The light is warm, natural, coming from a large window. The image celebrates the handcraft behind the cafe's ceramics — the maker's art, the human touch. The wheel spins, the hands guide, the form emerges. Shot on Sony A7R IV, 85mm f/1.4 GM, f/2.0, shallow depth of field, eye-level. Warm natural window light. Editorial portrait photography, handcraft story, warm earth tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, wheel not spinning, clean hands, modern factory, plastic, harsh flash

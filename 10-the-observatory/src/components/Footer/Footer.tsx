@@ -122,10 +122,10 @@ function Footer() {
 
         <div className="footer__bottom">
           <p className="footer__credit">
-            A <span className="footer__highlight">LOOKBOOK Studio</span> Experience
+            © 2026 Norman James. All rights reserved.
           </p>
           <p className="footer__credit">
-            © Norman James, made with love ❤️ by <span className="footer__highlight">Empathy Studio</span>
+            Made with <span className="footer__heart">♥</span> by <span className="footer__highlight">Empathy Studio</span> +91 9833274308
           </p>
           <button className="footer__back-top" onClick={scrollToTop} aria-label="Back to top">
             <span className="footer__back-top-arrow">↑</span>

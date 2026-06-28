@@ -2,18 +2,18 @@ import { useEffect, useRef } from 'react';
 import './GardenGallery.scss';
 
 const galleryItems = [
-  { id: 1, type: 'large', title: 'The Glasshouse' },
-  { id: 2, type: 'tall', title: 'Morning Light' },
-  { id: 3, type: 'wide', title: 'Botanical Corner' },
-  { id: 4, type: 'normal', title: 'Coffee Art' },
-  { id: 5, type: 'tall', title: 'Water Feature' },
-  { id: 6, type: 'normal', title: 'Pastry Display' },
-  { id: 7, type: 'wide', title: 'The Garden View' },
-  { id: 8, type: 'normal', title: 'Evening Glow' },
-  { id: 9, type: 'large', title: 'Greenhouse Bar' },
-  { id: 10, type: 'normal', title: 'Leaf Detail' },
-  { id: 11, type: 'tall', title: 'Stone Path' },
-  { id: 12, type: 'wide', title: 'Rooftop Garden' },
+  { id: 1, type: 'large', title: 'The Glasshouse', image: '/images/01-the-glasshouse.jpg' },
+  { id: 2, type: 'tall', title: 'Morning Light', image: '/images/02-morning-light.jpg' },
+  { id: 3, type: 'wide', title: 'Botanical Corner', image: '/images/03-botanical-corner.jpg' },
+  { id: 4, type: 'normal', title: 'Coffee Art', image: '/images/04-coffee-art.jpg' },
+  { id: 5, type: 'tall', title: 'Water Feature', image: '/images/05-water-feature.jpg' },
+  { id: 6, type: 'normal', title: 'Pastry Display', image: '/images/06-pastry-display.jpg' },
+  { id: 7, type: 'wide', title: 'The Garden View', image: '/images/07-garden-view.jpg' },
+  { id: 8, type: 'normal', title: 'Evening Glow', image: '/images/08-evening-glow.jpg' },
+  { id: 9, type: 'large', title: 'Greenhouse Bar', image: '/images/09-greenhouse-bar.jpg' },
+  { id: 10, type: 'normal', title: 'Leaf Detail', image: '/images/10-leaf-detail.jpg' },
+  { id: 11, type: 'tall', title: 'Stone Path', image: '/images/11-stone-path.jpg' },
+  { id: 12, type: 'wide', title: 'Rooftop Garden', image: '/images/12-rooftop-garden.jpg' },
 ];
 
 const GardenGallery = () => {
@@ -56,9 +56,11 @@ const GardenGallery = () => {
               style={{ animationDelay: `${index * 0.1}s` }}
             >
               <div className="garden-gallery__image-mask">
-                <div
+                <img
+                  src={item.image}
+                  alt={item.title}
                   className="garden-gallery__image"
-                  style={{ background: getGradient(index) }}
+                  loading="lazy"
                 />
                 <div className="garden-gallery__light-leak" />
               </div>
@@ -75,23 +77,5 @@ const GardenGallery = () => {
     </section>
   );
 };
-
-function getGradient(index: number): string {
-  const gradients = [
-    'linear-gradient(135deg, #244534 0%, #7E9879 100%)',
-    'linear-gradient(135deg, #D9D5CE 0%, #F7F4EE 100%)',
-    'linear-gradient(135deg, #7E9879 0%, #B79A65 100%)',
-    'linear-gradient(135deg, #F7F4EE 0%, #D9D5CE 100%)',
-    'linear-gradient(135deg, #244534 0%, #B79A65 100%)',
-    'linear-gradient(135deg, #B79A65 0%, #7E9879 100%)',
-    'linear-gradient(135deg, #D9D5CE 0%, #7E9879 100%)',
-    'linear-gradient(135deg, #F7F4EE 0%, #244534 100%)',
-    'linear-gradient(135deg, #7E9879 0%, #244534 100%)',
-    'linear-gradient(135deg, #B79A65 0%, #D9D5CE 100%)',
-    'linear-gradient(135deg, #244534 0%, #D9D5CE 100%)',
-    'linear-gradient(135deg, #7E9879 0%, #F7F4EE 100%)',
-  ];
-  return gradients[index % gradients.length];
-}
 
 export default GardenGallery;

@@ -80,10 +80,8 @@
   }
 
   &__bottom {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
     padding-top: 2rem;
+    text-align: center;
   }
 
   &__credit {
@@ -94,6 +92,10 @@
       color: rgba($cloud-white, 0.3);
       line-height: 1.8;
     }
+  }
+
+  &__heart {
+    color: #e74c3c;
   }
 
   &__legal {

@@ -4,10 +4,10 @@ import { SIGNATURE_SPACES } from '../../utils/constants';
 import './SignatureSpaces.scss';
 
 const SPACE_IMAGES = [
-  'https://images.unsplash.com/photo-1497366216548-37526070297c?w=1000&q=80',
-  'https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1000&q=80',
-  'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000&q=80',
-  'https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1000&q=80',
+  '/images/01-grand-hall.jpg',
+  '/images/02-library.jpg',
+  '/images/03-garden.jpg',
+  '/images/04-salon.jpg',
 ];
 
 export default function SignatureSpaces() {

@@ -46,11 +46,11 @@ export default function Footer() {
         <div className="footer__divider" />
 
         <div className="footer__bottom">
-          <p className="footer__credit">
-            A <span className="footer__credit-highlight">LOOKBOOK Studio</span> Experience
-          </p>
           <p className="footer__copyright">
-            &copy; {new Date().getFullYear()} Norman James. Made with love by <span className="footer__credit-highlight">Empathy Studio</span>.
+            &copy; 2026 Norman James. All rights reserved.
+          </p>
+          <p className="footer__credit">
+            Made with <span className="footer__heart">♥</span> by <span className="footer__credit-highlight">Empathy Studio</span> +91 9833274308
           </p>
         </div>
       </div>

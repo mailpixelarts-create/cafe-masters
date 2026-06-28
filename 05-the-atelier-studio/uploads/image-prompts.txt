@@ -1,0 +1,223 @@
+# THE APHELION — Image Generation Prompts
+# Architecture/Design Studio Cafe
+# Aesthetic: Blueprint grids, construction lines, precise, material-driven
+# Colors: Paper White #F6F5F2 | Concrete #C7C4BD | Oak #9C7545 | Ink #1C1C1C
+
+---
+
+### IMAGE 01: material-concrete.jpg — Raw Concrete Texture
+**Aspect Ratio:** 1:1
+**Prompt:** Extreme close-up of raw, unfinished concrete texture. The surface shows board-formed impressions — the wood grain of the formwork permanently imprinted in the concrete. Aggregate is visible — small stones and sand embedded in the cement matrix. Hairline cracks and air bubble marks add character. The color is cool grey with subtle warm undertones. The texture is honest, brutal, beautiful in its rawness. The light is even and diffused, revealing every detail of the surface without harsh shadows. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/8, directly perpendicular to surface, tripod-mounted. Even diffused studio light. Material texture photography, raw concrete, neutral grey tones, extreme detail, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, polished concrete, painted surface, warm colors, plastic, smooth finish
+
+---
+
+### IMAGE 02: material-oak.jpg — Warm Oak Wood Texture
+**Aspect Ratio:** 1:1
+**Prompt:** Extreme close-up of warm, organic oak wood texture. The surface shows rich grain patterns — cathedral arches, straight grain, medullary rays characteristic of European oak. The wood has a warm honey-amber tone with subtle variations — lighter earlywood and darker latewood creating natural rhythm. A few small knots add character and authenticity. The surface is smoothly sanded but not overly finished — the natural texture is palpable. The light rakes across the surface at a low angle, emphasizing the grain depth and creating subtle shadows in the pores. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/8, directly perpendicular to surface, tripod-mounted. Low-angle raking light to emphasize grain. Material texture photography, natural oak, warm honey tones, extreme detail, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, artificial wood, laminate, cold tones, plastic, painted surface, pine
+
+---
+
+### IMAGE 03: material-steel.jpg — Refined Steel Texture
+**Aspect Ratio:** 1:1
+**Prompt:** Extreme close-up of refined industrial steel texture. The surface shows a brushed finish — fine parallel lines catching light in a directional pattern. The steel has a cool silver-grey tone with subtle blue undertones. A slight oil sheen creates iridescent reflections at the edges. The surface is precise, industrial, controlled — the opposite of organic but beautiful in its own way. Tiny scratches from handling add authenticity. The light is directional, raking across the brushed surface to emphasize the linear texture. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/8, directly perpendicular to surface, tripod-mounted. Directional raking light. Material texture photography, brushed steel, cool silver-grey tones, extreme detail, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, rust, chrome mirror finish, warm tones, plastic, painted metal
+
+---
+
+### IMAGE 04: material-paper.jpg — Pure Paper Texture
+**Aspect Ratio:** 1:1
+**Prompt:** Extreme close-up of pure, high-quality paper texture. The surface shows a subtle tooth — the tactile quality of fine cotton or linen paper. The color is warm white, not stark — a natural, creamy tone. Visible fiber patterns create a delicate, organic web within the surface. The edge of the paper is slightly deckled — a torn, feathered edge that reveals the paper's thickness and fiber composition. The light is soft and even, revealing the subtle texture without creating harsh shadows. The image is about tactility — you can almost feel the surface. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/5.6, directly perpendicular, tripod-mounted. Soft even diffused light. Material texture photography, fine paper, warm white tones, tactile detail, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, glossy paper, plastic coating, cold white, printed text, colored paper
+
+---
+
+### IMAGE 05: material-glass.jpg — Transparent Glass Texture
+**Aspect Ratio:** 1:1
+**Prompt:** Close-up of transparent, luminous glass texture. A thick pane of clear architectural glass viewed from a slight angle. The glass edge is visible — a pale green-blue line showing the glass thickness. Light passes through the glass, creating subtle refractions and caustic patterns on the surface behind. The glass surface is nearly perfect but shows the faintest undulations characteristic of float glass. A thin reflection of the surrounding environment is visible on the surface — ghostly, transparent. The light transmits through the glass, creating a luminous, ethereal quality. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/5.6, slight angle to show edge and transmission, tripod-mounted. Backlight to emphasize transparency. Material texture photography, architectural glass, luminous transparency, cool tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, frosted glass, colored glass, broken, dirty, opaque, plastic
+
+---
+
+### IMAGE 06: material-copper.jpg — Aged Patinated Copper Texture
+**Aspect Ratio:** 1:1
+**Prompt:** Extreme close-up of aged, patinated copper texture. The surface shows a rich patina — areas of warm original copper color transitioning through brown氧化 to verdigris green. The patina is uneven, organic, living — evidence of time and atmosphere acting on the metal. The surface has a matte quality where patinated and a warm glow where the original copper shows through. Small scratches and marks reveal layers of patination history. The light is soft and even, revealing the full range of colors in the patina. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/8, directly perpendicular, tripod-mounted. Soft even light to reveal color range. Material texture photography, patinated copper, warm-to-green gradient, living surface detail, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, polished new copper, uniform patina, plastic, painted surface, chrome, steel
+
+---
+
+## HERO
+
+### IMAGE 07: Hero — Blueprint Grid at Dawn
+**Aspect Ratio:** 16:9
+**Prompt:** Dramatic overhead photograph of an architect's desk at dawn, covered with blueprints, material samples, and design tools. Large architectural blueprint sheets spread across a concrete desk surface, showing floor plans and elevation drawings in white lines on dark blue paper. Material samples — concrete, oak, steel, copper — are arranged beside the drawings. A brass compass, architectural pencils, and a scale ruler lie on the blueprints. Dawn light streams through a large window, casting long shadows across the desk. The light catches the copper samples, creating warm highlights. The atmosphere is creative, precise, early-morning focus — the design studio waking up. Shot on Sony A7R IV, 24-70mm f/2.8 GM at 28mm, f/5.6, overhead angle. Warm dawn window light. Editorial still life, blueprint desk at dawn, blue and copper tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, digital screen, plastic samples, harsh light, cluttered mess, cold light
+
+---
+
+## DESIGNER JOURNAL
+
+### IMAGE 08: Blueprint to Reality — Built Form
+**Aspect Ratio:** 3:2 (wide)
+**Prompt:** Split-view photograph showing an architectural blueprint on the left and the built form on the right. The blueprint shows a detailed floor plan of a cafe interior — seating areas, bar counter, kitchen, restrooms — drawn in white lines on dark blue paper. The built form shows the actual constructed space — concrete walls, oak shelving, steel fixtures, copper accents — matching the blueprint exactly. The transition between blueprint and reality is seamless, showing the design-to-build journey. The light is even, architectural, designed to show both drawings and construction clearly. The atmosphere is precise, professional, craft — architecture made real. Shot on Sony A7R IV, 24-70mm f/2.8 GM at 35mm, f/5.6, straight-on angle. Even architectural light. Editorial architecture photography, blueprint to reality, blue and concrete tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, digital render, plastic, harsh light, cold tones, construction site
+
+---
+
+### IMAGE 09: Material Palette — Concrete and Oak
+**Aspect Ratio:** 1:1
+**Prompt:** Overhead flat-lay of an architectural material palette. A concrete sample slab sits at center, surrounded by oak wood samples, brushed steel strips, white paper sheets, clear glass tiles, and copper pieces. Each material is labeled with small white tags. The samples are arranged in a precise grid on a dark ink surface. The light is even, diffused, designed to reveal each material's true color and texture without harsh shadows. The palette tells the story of the design — raw concrete for structure, warm oak for warmth, steel for precision, glass for transparency, copper for accent. The composition is geometric, precise, architectural. Shot on Sony A7R IV, 50mm f/1.2 GM, f/5.6, directly overhead, tripod-mounted. Even diffused studio light. Product photography, material palette, concrete grey and oak warm tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, plastic samples, harsh shadows, bright colors, cold light, cluttered
+
+---
+
+### IMAGE 10: Architectural Sketch — Concept Drawing
+**Aspect Ratio:** 4:5 (tall)
+**Prompt:** Close-up of an architect's concept sketch for a cafe interior, drawn in graphite and ink on trace paper. The sketch shows a perspective view of the space — concrete walls, oak shelves, a copper pendant light, a customer at a table. The drawing style is loose, confident, expressive — quick lines suggesting form and atmosphere rather than precise detail. Annotations in pencil note materials and dimensions. The trace paper is slightly translucent, showing a faint grid beneath. Eraser marks and multiple iterations show the design process. The light is warm, from a desk lamp, illuminating the paper evenly. The atmosphere is creative, iterative, the birth of an idea on paper. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/4, overhead angle, tripod-mounted. Warm desk lamp light. Editorial still life, architectural sketch, graphite and ink on trace paper, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, digital render, perfect lines, plastic, harsh light, cold tones
+
+---
+
+### IMAGE 11: Grid Systems in Latte Art
+**Aspect Ratio:** 1:1
+**Prompt:** Close-up overhead photograph of a latte with a precise geometric grid pattern in the microfoam, inspired by Swiss design principles. The latte art shows clean intersecting lines forming a grid — like architectural graph paper rendered in milk foam against rich brown espresso. The cup is a minimalist dark ceramic with a thin concrete-grey rim. The cup sits on a dark ink surface with faint blueprint grid lines visible. A small brass compass and a graphite pencil lie beside the cup, connecting the latte grid to architectural drafting. The light is warm, focused, from above, making the white grid lines glow against the dark coffee. The atmosphere is precise, creative, intellectual — design thinking applied to coffee craft. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/2.8, directly overhead, tripod-mounted. Warm focused overhead light. Editorial coffee photography, grid latte art, dark and concrete tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, messy art, large bubbles, bright cup, harsh flash, cold light
+
+---
+
+## CREATIVE PROCESS
+
+### IMAGE 12: Process Step 1 — Research & Inspiration
+**Aspect Ratio:** 3:4
+**Prompt:** An architect's research board for a cafe project, pinned to a concrete wall. The board is covered with inspiration images — photographs of Japanese temples, Scandinavian interiors, industrial lofts, botanical gardens — all related to the cafe concept. Material clippings, color swatches, and handwritten notes are pinned between the images. A small shelf below holds reference books and a coffee cup. The light is warm, focused on the board by a brass picture light. The atmosphere is exploratory, creative, the research phase of design — gathering ideas before synthesis. The board is a visual mind map of influences. Shot on Sony A7R IV, 35mm f/1.4 GM, f/2.8, straight-on angle. Warm picture light as key. Editorial photography, design research board, mixed inspiration tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, digital screen, plastic, modern office, harsh light, cold tones
+
+---
+
+### IMAGE 13: Process Step 2 — Sketching & Modeling
+**Aspect Ratio:** 3:4
+**Prompt:** Hands sketching an architectural detail on trace paper, with a physical scale model visible beside. The hands hold a graphite pencil, mid-stroke, adding shadow to a perspective drawing. The model — made of concrete-colored foam board, balsa wood, and copper wire — sits on the desk, showing the same detail in three dimensions. Reference photographs and material samples surround the workspace. The light is warm, focused on the drawing surface. The atmosphere is focused, tactile, the translation of ideas from paper to form. The sketch is loose, confident; the model is precise, measured. Shot on Sony A7R IV, 50mm f/1.2 GM, f/2.8, slightly overhead. Warm desk lamp light. Editorial process photography, sketching and modeling, warm workspace tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, digital tablet, 3D printer, plastic model, harsh light, cold tones
+
+---
+
+### IMAGE 14: Process Step 3 — Material Selection
+**Aspect Ratio:** 4:5 (tall)
+**Prompt:** An architect holding a concrete sample up to a window, examining its texture and color in natural light. The hand holds a small square of board-formed concrete, turning it to catch the light at different angles. Behind the sample, the window shows a blurred cityscape. On the desk below, other material samples are laid out — oak, steel, glass, copper — each being evaluated. A notebook with material specifications and supplier notes is open. The light is natural, diffused window light, ideal for evaluating true material colors. The atmosphere is deliberate, considered, the careful selection of every surface. The concrete sample shows beautiful texture — wood grain impressions and aggregate. Shot on Sony A7R IV, 85mm f/1.4 GM, f/2.8, eye-level, shallow depth of field. Natural window light. Editorial process photography, material selection, concrete and natural tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, plastic samples, harsh flash, bright colors, cold light, cluttered
+
+---
+
+### IMAGE 15: Process Step 4 — Construction & Build
+**Aspect Ratio:** 16:9
+**Prompt:** Wide photograph of a cafe interior under construction — the build phase. Raw concrete walls are freshly poured, steel beams are exposed overhead, and copper pipes are being installed. A construction worker in a hard hat and tool belt is visible in the background. Scaffolding and construction materials fill the space. Through the unfinished walls, the building's structural skeleton is visible. The light is harsh, industrial — work lights and natural light through unfinished openings. The atmosphere is raw, dynamic, transformative — the design becoming reality through physical labor. The space is half-built, the potential visible in the raw materials. Shot on Sony A7R IV, 16-35mm f/2.8 GM at 24mm, f/5.6, eye-level. Harsh industrial work light. Documentary photography, construction phase, raw concrete and steel, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, finished space, plastic, crowds, modern equipment, cold light
+
+---
+
+## STUDIO TEAM
+
+### IMAGE 16: Elena Vasquez — Head Barista & Design Director
+**Aspect Ratio:** 3:4
+**Prompt:** Portrait of Elena Vasquez, Head Barista & Design Director, in a design studio. A woman in her mid-30s with sharp, creative features, wearing a dark navy turtleneck and grey wool blazer. She stands at a concrete desk, one hand resting on a material sample, the other holding a pencil. Her expression is focused, contemplative — the designer evaluating her work. Behind her, a wall of architectural drawings and material samples. The light is warm, directional, from a large window to her left, creating soft shadows on her face. The atmosphere is professional, creative, authoritative — the architect turned coffee artist in her element. Shot on Sony A7R IV, 85mm f/1.4 GM, f/2.0, medium format feel, eye-level. Natural window light as key. Editorial portrait photography, design director in studio, warm concrete and navy tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, casual pose, bright light, plastic, modern office, cold tones
+
+---
+
+### IMAGE 17: Marcus Chen — Roast Master
+**Aspect Ratio:** 3:4
+**Prompt:** Portrait of Marcus Chen, Roast Master, in a roastery lab. A man in his late 40s with weathered, experienced features, wearing a dark work apron over a charcoal henley. He holds a cupping spoon in one hand and a tray of roasted coffee samples in the other, examining the beans with a trained eye. Behind him, a sample roaster and rows of green coffee samples in glass jars. Natural light from a high window illuminates his face and the beans. His expression is focused, discerning — fifteen years of perfecting the roast visible in his gaze. The background is warm, industrial — copper, steel, burlap. Shot on Sony A7R IV, 85mm f/1.4 GM, f/2.0, medium format feel, eye-level. Natural window light as key. Editorial portrait, roast master in lab, warm copper and charcoal tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, casual smile, bright light, plastic, modern office, cold tones
+
+---
+
+### IMAGE 18: Sofia Laurent — Creative Director
+**Aspect Ratio:** 3:4
+**Prompt:** Portrait of Sofia Laurent, Creative Director, in a materials library. A woman in her early 40s with precise, artistic features, wearing a white linen shirt and dark trousers. She sits among shelves of material samples — fabric swatches, wood tiles, stone samples, metal finishes — each organized in labeled drawers. She holds a copper sample in one hand and a fabric swatch in the other, comparing their tones. Natural light from a skylight above illuminates her face and the materials. Her expression is discerning, passionate — the award-winning designer shaping every touchpoint. The background is a grid of textures and colors. Shot on Sony A7R IV, 85mm f/1.4 GM, f/2.0, medium format feel, eye-level. Natural skylight. Editorial portrait, creative director in materials library, warm material tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, casual smile, bright light, plastic, modern office, cold tones
+
+---
+
+### IMAGE 19: James Okafor — Workshop Lead
+**Aspect Ratio:** 3:4
+**Prompt:** Portrait of James Okafor, Workshop Lead, in a coffee design workshop. A man in his mid-30s with warm, engaging features, wearing a dark apron with copper hardware over a black shirt. He stands at a workbench covered with coffee equipment — pour-over drippers, grinders, and design tools. Behind him, shelves display workshop materials and student projects. The light is warm, editorial — a copper pendant light above creates a focused pool on his hands and the equipment. His expression is enthusiastic, approachable — someone who teaches craft through hands-on design thinking. The atmosphere is creative, educational, warm. Shot on Sony A7R IV, 85mm f/1.4 GM, f/2.0, medium format feel, eye-level. Warm pendant light as key. Editorial portrait, workshop lead, copper and concrete tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, casual pose, bright light, plastic, chain cafe aesthetic, cold light
+
+---
+
+## THE WORKSHOP
+
+### IMAGE 20: Workshop — Tools of the Trade
+**Aspect Ratio:** 3:4
+**Prompt:** Overhead photograph of an architect's workshop tools arranged on a concrete work surface. Precision instruments laid out in an organized grid — a brass compass, architects' scale, T-square, steel rulers, graphite pencils of varying hardness, an X-Acto knife, and a small concrete testing kit. The tools are quality, well-used, professional — each one showing signs of craft. The concrete surface beneath has pencil marks and material stains from years of use. The light is even, diffused, designed to show each tool clearly. The atmosphere is precise, professional, craft — the instruments that make design possible. The composition is geometric, orderly, architectural. Shot on Sony A7R IV, 50mm f/1.2 GM, f/5.6, directly overhead, tripod-mounted. Even diffused studio light. Product photography, architect's tools, brass and steel on concrete, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, plastic tools, digital tablet, harsh shadows, cold light, cluttered
+
+---
+
+### IMAGE 21: Workshop — Materials Library
+**Aspect Ratio:** 16:9
+**Prompt:** Wide photograph of an architectural materials library — floor-to-ceiling shelves filled with organized material samples. Concrete blocks, oak wood planks, steel sheets, glass tiles, copper pieces, fabric swatches, stone samples — each in its labeled section. The shelves are industrial steel, the samples are arranged by material type and color. A small review table with two chairs sits in the center of the library. Natural light from a skylight illuminates the space. The atmosphere is curated, professional, tactile — a physical database of design possibilities. The materials create a gradient of textures and colors across the shelves. Shot on Sony A7R IV, 16-35mm f/2.8 GM at 24mm, f/5.6, eye-level, wide composition. Natural skylight. Interior photography, materials library, industrial shelves with material samples, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, plastic samples, digital screen, harsh light, cold tones, cluttered mess
+
+---
+
+### IMAGE 22: Workshop — Workbench Detail
+**Aspect Ratio:** 1:1
+**Prompt:** Close-up of an architect's workbench surface — a thick oak slab scarred with years of use. Pencil marks, knife cuts, glue stains, and concrete dust tell the story of countless projects. A half-finished scale model sits on the bench — balsa wood walls, a copper wire railing, concrete-colored foam board floors. Graphite pencils, a brass compass, and a small bottle of wood glue are scattered around the model. The light is warm, focused, from a desk lamp, casting dramatic shadows across the textured surface. The atmosphere is tactile, creative, authentic — a workspace that earns its marks. The bench is beautiful in its wear — every scratch a memory of creation. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/4, close-up angle. Warm desk lamp light. Detail photography, workbench surface, oak and copper craft tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, pristine surface, plastic, harsh light, cold tones, sterile
+
+---
+
+## SIGNATURE COFFEE
+
+### IMAGE 23: Blueprint Espresso
+**Aspect Ratio:** 1:1
+**Prompt:** A double espresso in a concrete ceramic cup with a thin copper rim, sitting on a dark ink surface. The espresso has a thick, hazelnut-brown crema. The cup is minimalist, architectural — raw concrete with a precise copper edge detail. Beside the cup, a small architectural pencil lies on a scrap of blueprint paper. The surface beneath is dark, like an architect's ink drawing board. The light is focused, warm, from a desk lamp, creating a pool of light on the cup. The atmosphere is precise, creative, professional — the architect's essential fuel. The espresso is strong, concentrated, built with precision. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/2.8, slightly overhead angle. Warm focused desk lamp light. Editorial coffee photography, Blueprint espresso, concrete and copper tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, thin crema, plastic cup, harsh flash, bright light, cold tones
+
+---
+
+### IMAGE 24: Oak Cortado
+**Aspect Ratio:** 1:1
+**Prompt:** A cortado in a handmade ceramic cup with a warm oak glaze, sitting on an oak wood surface. The cortado is balanced — equal parts espresso and steamed milk, the surface smooth and glossy. The cup has a warm honey-brown oak glaze with subtle wood-grain texture. The surface beneath is solid oak — visible grain, knots, and warm color. A small oak coaster sits nearby. The light is warm, natural, from a window, emphasizing the wood tones. The atmosphere is warm, organic, balanced — the warmth of oak in a cup. The cortado is the architectural equivalent of a warm material — precise, balanced, inviting. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/2.8, slightly overhead. Warm natural window light. Editorial coffee photography, Oak cortado, warm honey and wood tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, thin milk, plastic cup, harsh flash, cold light, artificial wood
+
+---
+
+### IMAGE 25: Copper Pour-Over
+**Aspect Ratio:** 3:4
+**Prompt:** A pour-over coffee setup with a copper gooseneck kettle as the hero. The kettle — polished copper with a precise gooseneck spout — pours a thin stream of water into a white ceramic V60 dripper. The pour is precise, meditative. The setup sits on a concrete counter with an oak base. The copper catches warm light, creating a rich, glowing surface. Steam rises from the dripper, backlit by a window. The coffee drips into a glass server below, its amber liquid visible. The atmosphere is craft, precision, materials — copper, concrete, oak, ceramic coming together in a ritual. Shot on Sony A7R IV, 85mm f/1.4 GM, f/2.8, shallow depth of field, slightly overhead. Warm directional window light. Editorial coffee photography, copper pour-over, warm copper and concrete tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, plastic kettle, harsh flash, no steam, cold light, cluttered
+
+---
+
+## PHILOSOPHY
+
+### IMAGE 26: Philosophy — Honest Materials
+**Aspect Ratio:** 3:2 (wide)
+**Prompt:** A still life arrangement of raw architectural materials, celebrating their honest beauty. A large concrete block, a thick oak plank, a brushed steel sheet, a clear glass pane, and a copper pipe — each material in its purest form, unadorned, unapologetic. The materials are arranged on a dark ink surface, each catching light differently — concrete absorbs, oak warms, steel reflects, glass transmits, copper glows. The light is even, designed to reveal each material's true character. The composition is minimal, powerful — five materials, five textures, five stories. The atmosphere is philosophical, celebratory — beauty in rawness. Shot on Sony A7R IV, 24-70mm f/2.8 GM at 35mm, f/5.6, overhead angle. Even diffused studio light. Product photography, honest materials, five texture study, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, polished surfaces, plastic, painted, harsh shadows, cold tones
+
+---
+
+### IMAGE 27: Philosophy — Architecture Meets Coffee
+**Aspect Ratio:** 4:5 (tall)
+**Prompt:** A composed still life where architecture and coffee intersect. An architectural scale model of a cafe interior sits on a concrete desk — miniature concrete walls, oak shelves, tiny copper pendant lights. Beside the model, a real espresso in a concrete cup — the full-size version of the model's coffee station. The scale model and the real cup create a dialogue between design and reality, between the architect's vision and the daily ritual. The light is warm, focused, from a desk lamp, casting shadows from both the model and the cup. The atmosphere is conceptual, creative — the cafe existing simultaneously as idea and reality. Shot on Sony A7R IV, 50mm f/1.2 GM, f/2.8, eye-level. Warm desk lamp light. Editorial still life, architecture meets coffee, scale and reality, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, plastic model, harsh flash, cluttered, cold light
+
+---
+
+## VISIT
+
+### IMAGE 28: Visit — Studio Entrance
+**Aspect Ratio:** 3:4
+**Prompt:** The entrance to an architecture-themed cafe design studio. A raw concrete facade with a large glass window reveals the interior — material samples on shelves, a concrete bar, copper pendant lights. The entrance door is solid oak with a copper handle, slightly ajar. A small brass nameplate reads the cafe name in minimal typography. The building is industrial — exposed brick, steel beams, large factory windows. A single potted plant in a concrete planter sits by the door. The light is warm, inviting, spilling from the interior onto the sidewalk. The atmosphere is creative, professional, welcoming — the design studio as public cafe. Shot on Sony A7R IV, 35mm f/1.4 GM, f/2.8, eye-level, straight-on facade. Warm interior light spilling outward. Architectural photography, studio entrance, concrete and oak with warm light, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, modern glass entrance, plastic, crowds, harsh light, cold tones
+
+---
+
+### IMAGE 29: Visit — Design Gallery
+**Aspect Ratio:** 16:9
+**Prompt:** Wide photograph of a design gallery within an architecture-themed cafe. A long concrete wall displays framed architectural photographs and material studies — each in thin black frames, evenly spaced, professionally lit by picture lights. Below the frames, a concrete shelf holds architectural models, material samples, and design books. The floor is polished concrete, reflecting the gallery lighting. A few cafe tables with oak tops and steel bases are positioned for viewing. The light is gallery-quality — focused picture lights on each frame, ambient light from copper pendants above. The atmosphere is curated, professional, cultural — the cafe as design gallery. Shot on Sony A7R IV, 24-70mm f/2.8 GM at 28mm, f/4, eye-level, symmetrical composition. Gallery picture lights as key. Interior photography, design gallery, concrete and copper gallery space, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, crowded, modern art, plastic frames, harsh light, cold space

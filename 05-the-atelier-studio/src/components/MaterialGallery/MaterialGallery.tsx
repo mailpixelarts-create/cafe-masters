@@ -25,9 +25,12 @@ export default function MaterialGallery() {
             className={`gallery__item gallery__item--${index % 3 === 0 ? 'tall' : index % 3 === 1 ? 'wide' : 'standard'}`}
           >
             <div className="gallery__image-wrapper">
-              <div className="gallery__image" style={{ background: getMaterialGradient(index) }}>
-                <div className="gallery__image-texture" style={{ backgroundImage: getMaterialTexture(index) }} />
-              </div>
+              <img
+                src={material.image}
+                alt={`${material.name} texture`}
+                className="gallery__image"
+                loading="lazy"
+              />
               <div className="gallery__overlay">
                 <span className="gallery__overlay-name">{material.name}</span>
                 <span className="gallery__overlay-texture">{material.texture}</span>
@@ -60,28 +63,4 @@ export default function MaterialGallery() {
       </div>
     </section>
   );
-}
-
-function getMaterialGradient(index: number): string {
-  const gradients = [
-    'linear-gradient(135deg, #8a8a8a 0%, #b0b0b0 50%, #6a6a6a 100%)',
-    'linear-gradient(135deg, #a07840 0%, #c89050 50%, #805830 100%)',
-    'linear-gradient(135deg, #606870 0%, #808890 50%, #505860 100%)',
-    'linear-gradient(135deg, #e8e4dc 0%, #f4f0e8 50%, #d8d4cc 100%)',
-    'linear-gradient(135deg, #c0d0e0 0%, #e0f0ff 50%, #a0b8c8 100%)',
-    'linear-gradient(135deg, #b87333 0%, #d89050 50%, #986020 100%)',
-  ];
-  return gradients[index] || gradients[0];
-}
-
-function getMaterialTexture(index: number): string {
-  const textures = [
-    'repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(0,0,0,0.03) 2px, rgba(0,0,0,0.03) 4px)',
-    'repeating-linear-gradient(45deg, transparent, transparent 4px, rgba(0,0,0,0.02) 4px, rgba(0,0,0,0.02) 8px)',
-    'repeating-linear-gradient(0deg, transparent, transparent 3px, rgba(0,0,0,0.04) 3px, rgba(0,0,0,0.04) 6px)',
-    'repeating-linear-gradient(135deg, transparent, transparent 2px, rgba(0,0,0,0.01) 2px, rgba(0,0,0,0.01) 4px)',
-    'radial-gradient(circle at 30% 30%, rgba(255,255,255,0.2) 0%, transparent 60%)',
-    'repeating-linear-gradient(60deg, transparent, transparent 3px, rgba(0,0,0,0.03) 3px, rgba(0,0,0,0.03) 6px)',
-  ];
-  return textures[index] || textures[0];
 }

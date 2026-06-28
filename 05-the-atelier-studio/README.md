@@ -1,10 +1,10 @@
-# THE ATELIER — Design Studio Café
+# THE APHELION — Design Studio Café
 
 A luxury artisan café website inspired by architecture studios, design ateliers and creative workshops. Coffee, craftsmanship and spatial design merge into a gallery-quality digital experience.
 
 ## Brand
 
-- **Name:** THE ATELIER
+- **Name:** THE APHELION
 - **Concept:** Design Studio, Architecture, Creative Process, Minimalism, Gallery
 - **Materials:** Concrete, Wood, Craftsmanship
 

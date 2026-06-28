@@ -6,6 +6,34 @@
   overflow: hidden;
 }
 
+.reservation-bg-image {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 45%;
+  height: 100%;
+  opacity: 0.15;
+  pointer-events: none;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, $stone 0%, transparent 30%, transparent 70%, rgba($stone, 0.5) 100%);
+  }
+
+  @media (max-width: $bp-desktop) {
+    display: none;
+  }
+}
+
 .reservation-reflection {
   position: absolute;
   top: 20%;

@@ -19,7 +19,7 @@ export default function Navigation() {
       <div className="nav__inner">
         <a href="#" className="nav__logo hover-target">
           <span className="nav__logo-prefix">THE</span>
-          <span className="nav__logo-name">ATELIER</span>
+          <span className="nav__logo-name">APHELION</span>
         </a>
 
         <div className="nav__links">

@@ -9,6 +9,7 @@ const drinks = [
     ingredients: ['Lavender', 'Earl Grey', 'Oat Milk', 'Honey'],
     price: '6.50',
     season: 'Spring',
+    image: '/images/18-lavender-latte.jpg',
   },
   {
     id: 2,
@@ -17,6 +18,7 @@ const drinks = [
     ingredients: ['Cold Brew', 'Rosemary', 'Citrus', 'Tonic'],
     price: '7.00',
     season: 'Summer',
+    image: '/images/19-rose-cold-brew.jpg',
   },
   {
     id: 3,
@@ -25,6 +27,7 @@ const drinks = [
     ingredients: ['Mushroom', 'Cacao', 'Maple', 'Oat Milk'],
     price: '8.00',
     season: 'Autumn',
+    image: '/images/28-matcha-latte.jpg',
   },
   {
     id: 4,
@@ -33,6 +36,7 @@ const drinks = [
     ingredients: ['Matcha', 'Vanilla', 'Oat Milk', 'Honey'],
     price: '7.50',
     season: 'Winter',
+    image: '/images/33-botanical-cocktail.jpg',
   },
 ];
 
@@ -75,17 +79,14 @@ const SeasonalDrinks = () => {
               className="seasonal-drinks__card reveal"
               style={{ animationDelay: `${index * 0.15}s` }}
             >
+              <div className="seasonal-drinks__card-visual">
+                <img src={drink.image} alt={drink.name} className="seasonal-drinks__card-image" loading="lazy" />
+              </div>
+
               <div className="seasonal-drinks__card-steam">
                 <div className="seasonal-drinks__steam-line" />
                 <div className="seasonal-drinks__steam-line" />
                 <div className="seasonal-drinks__steam-line" />
-              </div>
-
-              <div className="seasonal-drinks__card-cup">
-                <svg viewBox="0 0 80 60" className="seasonal-drinks__cup-svg">
-                  <path d="M10 10 L15 55 L65 55 L70 10 Z" fill="none" stroke="currentColor" strokeWidth="1.5" />
-                  <ellipse cx="40" cy="10" rx="30" ry="6" fill="none" stroke="currentColor" strokeWidth="1.5" />
-                </svg>
               </div>
 
               <span className="seasonal-drinks__season">{drink.season}</span>

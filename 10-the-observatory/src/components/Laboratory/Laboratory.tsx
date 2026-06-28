@@ -34,6 +34,10 @@ const INSTRUMENTS = [
 function Laboratory() {
   return (
     <section className="lab section-padding" id="laboratory">
+      <div className="lab__hero">
+        <img src="/images/30_barista_station.jpg" alt="Barista Station" className="lab__hero-image" />
+      </div>
+
       <div className="container">
         <div className="lab__header" data-reveal>
           <span className="lab__label">The Laboratory</span>

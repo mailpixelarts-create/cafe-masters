@@ -2,21 +2,21 @@ import { useRef, useState } from 'react';
 import './Gallery.scss';
 
 const GALLERY_ITEMS = [
-  { id: 1, title: 'The Glass Dome at Dawn', category: 'Architecture', color: '#4B6FFF' },
-  { id: 2, title: 'Nebula Pour', category: 'Cocktails', color: '#6A4FFF' },
-  { id: 3, title: 'Stellar Latte Art', category: 'Craft', color: '#F6D37A' },
-  { id: 4, title: 'Constellation Menu', category: 'Design', color: '#75D9FF' },
-  { id: 5, title: 'Moonlight Roast', category: 'Coffee', color: '#DDE4EE' },
-  { id: 6, title: 'The Telescope Bar', category: 'Interior', color: '#4B6FFF' },
-  { id: 7, title: 'Dark Matter Cold Brew', category: 'Coffee', color: '#1a1a2e' },
-  { id: 8, title: 'Galaxy Floor Mosaic', category: 'Architecture', color: '#6A4FFF' },
-  { id: 9, title: 'Orion Espresso', category: 'Coffee', color: '#F6D37A' },
-  { id: 10, title: 'Aurora Borealis Ceiling', category: 'Interior', color: '#75D9FF' },
-  { id: 11, title: 'Solar Flare Glassware', category: 'Design', color: '#F6D37A' },
-  { id: 12, title: 'The Void Chamber', category: 'Architecture', color: '#060914' },
-  { id: 13, title: 'Lunar Surface Table', category: 'Interior', color: '#DDE4EE' },
-  { id: 14, title: 'Meteor Shower Special', category: 'Cocktails', color: '#6A4FFF' },
-  { id: 15, title: 'The Final Sip', category: 'Mood', color: '#4B6FFF' },
+  { id: 1, title: 'The Glass Dome at Dawn', category: 'Architecture', color: '#4B6FFF', image: '/images/01_glass_dome_at_dawn.jpg' },
+  { id: 2, title: 'Nebula Pour', category: 'Cocktails', color: '#6A4FFF', image: '/images/02_nebula_pour.jpg' },
+  { id: 3, title: 'Stellar Latte Art', category: 'Craft', color: '#F6D37A', image: '/images/03_stellar_latte_art.jpg' },
+  { id: 4, title: 'Constellation Menu', category: 'Design', color: '#75D9FF', image: '/images/04_constellation_menu.jpg' },
+  { id: 5, title: 'Moonlight Roast', category: 'Coffee', color: '#DDE4EE', image: '/images/05_moonlight_roast.jpg' },
+  { id: 6, title: 'The Telescope Bar', category: 'Interior', color: '#4B6FFF', image: '/images/06_telescope_bar.jpg' },
+  { id: 7, title: 'Dark Matter Cold Brew', category: 'Coffee', color: '#1a1a2e', image: '/images/07_dark_matter_cold_brew.jpg' },
+  { id: 8, title: 'Galaxy Floor Mosaic', category: 'Architecture', color: '#6A4FFF', image: '/images/08_galaxy_floor_mosaic.jpg' },
+  { id: 9, title: 'Orion Espresso', category: 'Coffee', color: '#F6D37A', image: '/images/09_orion_espresso.jpg' },
+  { id: 10, title: 'Aurora Borealis Ceiling', category: 'Interior', color: '#75D9FF', image: '/images/10_aurora_borealis_ceiling.jpg' },
+  { id: 11, title: 'Solar Flare Glassware', category: 'Design', color: '#F6D37A', image: '/images/11_solar_flare_glassware.jpg' },
+  { id: 12, title: 'The Void Chamber', category: 'Architecture', color: '#060914', image: '/images/12_void_chamber.jpg' },
+  { id: 13, title: 'Lunar Surface Table', category: 'Interior', color: '#DDE4EE', image: '/images/13_lunar_surface_table.jpg' },
+  { id: 14, title: 'Meteor Shower Special', category: 'Cocktails', color: '#6A4FFF', image: '/images/14_meteor_shower_special.jpg' },
+  { id: 15, title: 'The Final Sip', category: 'Mood', color: '#4B6FFF', image: '/images/15_the_final_sip.jpg' },
 ];
 
 function Gallery() {
@@ -64,27 +64,8 @@ function Gallery() {
               onClick={() => setSelectedItem(item)}
             >
               <div className="gallery__item-visual">
-                <div
-                  className="gallery__item-gradient"
-                  style={{
-                    background: `linear-gradient(135deg, ${item.color}33 0%, ${item.color}11 50%, transparent 100%)`,
-                  }}
-                />
-                <div className="gallery__item-stars">
-                  {[...Array(8)].map((_, j) => (
-                    <div
-                      key={j}
-                      className="gallery__item-star"
-                      style={{
-                        left: `${Math.random() * 100}%`,
-                        top: `${Math.random() * 100}%`,
-                        animationDelay: `${Math.random() * 3}s`,
-                        width: `${Math.random() * 3 + 1}px`,
-                        height: `${Math.random() * 3 + 1}px`,
-                      }}
-                    />
-                  ))}
-                </div>
+                <img src={item.image} alt={item.title} className="gallery__item-image" loading="lazy" />
+                <div className="gallery__item-overlay" />
                 <div className="gallery__item-shine" />
               </div>
 
@@ -105,27 +86,8 @@ function Gallery() {
         <div className="gallery__modal" onClick={() => setSelectedItem(null)}>
           <div className="gallery__modal-content glass-panel" onClick={(e) => e.stopPropagation()}>
             <button className="gallery__modal-close" onClick={() => setSelectedItem(null)}>✕</button>
-            <div
-              className="gallery__modal-visual"
-              style={{
-                background: `linear-gradient(135deg, ${selectedItem.color}44 0%, ${selectedItem.color}11 50%, transparent 100%)`,
-              }}
-            >
-              <div className="gallery__modal-stars">
-                {[...Array(20)].map((_, j) => (
-                  <div
-                    key={j}
-                    className="gallery__item-star"
-                    style={{
-                      left: `${Math.random() * 100}%`,
-                      top: `${Math.random() * 100}%`,
-                      animationDelay: `${Math.random() * 3}s`,
-                      width: `${Math.random() * 3 + 1}px`,
-                      height: `${Math.random() * 3 + 1}px`,
-                    }}
-                  />
-                ))}
-              </div>
+            <div className="gallery__modal-visual">
+              <img src={selectedItem.image} alt={selectedItem.title} className="gallery__modal-image" />
             </div>
             <div className="gallery__modal-info">
               <span className="gallery__modal-category">{selectedItem.category}</span>

@@ -6,30 +6,35 @@ const TIMELINE = [
     title: 'Stellar Origins',
     description: 'Ancient Ethiopian nomads observed coffee growing beneath canopies of starlit skies, believing the beans held celestial energy.',
     icon: '🌑',
+    image: '/images/08_galaxy_floor_mosaic.jpg',
   },
   {
     year: '1400 CE',
     title: 'Sufi Star-Gazers',
     description: 'Yemeni monks brewed coffee to fuel late-night astronomical observations, mapping constellations while sipping dark roasts.',
     icon: '☕',
+    image: '/images/29_celestial_tea.jpg',
   },
   {
     year: '1609',
     title: 'Galileo\'s Cup',
     description: 'When Galileo first turned his telescope skyward, he held a cup of coffee — the drink that kept his mind sharp through the night.',
     icon: '🔭',
+    image: '/images/37_guest_telescope_rooftop.jpg',
   },
   {
     year: '1969',
     title: 'One Giant Sip',
     description: 'Coffee traveled to space aboard Apollo 11. Astronauts drank the first espresso in lunar orbit, 240,000 miles from the nearest café.',
     icon: '🚀',
+    image: '/images/13_lunar_surface_table.jpg',
   },
   {
     year: '2026',
     title: 'THE OBSERVATORY',
     description: 'We open our glass dome above the clouds, where every cup is an invitation to look up and wonder.',
     icon: '✦',
+    image: '/images/28_cafe_entrance.jpg',
   },
 ];
 
@@ -66,6 +71,9 @@ function Story() {
                 <span className="story__event-year">{item.year}</span>
                 <h3 className="story__event-title">{item.title}</h3>
                 <p className="story__event-desc">{item.description}</p>
+                <div className="story__event-image-wrap">
+                  <img src={item.image} alt={item.title} className="story__event-image" />
+                </div>
               </div>
             </div>
           ))}

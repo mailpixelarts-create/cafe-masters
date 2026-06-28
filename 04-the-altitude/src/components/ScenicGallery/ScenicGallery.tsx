@@ -45,14 +45,11 @@ export default function ScenicGallery() {
         <div className="scenic-gallery__showcase">
           <div className="scenic-gallery__active" ref={activeRef}>
             <div className="scenic-gallery__active-image">
-              <div className="scenic-gallery__placeholder">
-                <svg viewBox="0 0 1200 700" fill="none">
-                  <rect width="1200" height="700" fill="#e8f4f8"/>
-                  <path d="M0,700 L200,500 L400,550 L600,350 L800,450 L1000,300 L1200,400 L1200,700 Z" fill="#28435E" opacity="0.2"/>
-                  <path d="M0,700 L300,550 L600,500 L900,400 L1200,500 L1200,700 Z" fill="#28435E" opacity="0.35"/>
-                  <circle cx="900" cy="200" r="80" fill="#ffd700" opacity="0.3"/>
-                </svg>
-              </div>
+              <img
+                src={GALLERY_ITEMS[activeIndex].src}
+                alt={GALLERY_ITEMS[activeIndex].alt}
+                className="scenic-gallery__image"
+              />
               <div className="scenic-gallery__caption">
                 <span className="scenic-gallery__caption-text">
                   {GALLERY_ITEMS[activeIndex].caption}
@@ -73,7 +70,7 @@ export default function ScenicGallery() {
                 data-hover
               >
                 <div className="scenic-gallery__thumb">
-                  <div className="scenic-gallery__thumb-placeholder" />
+                  <img src={item.src} alt={item.alt} className="scenic-gallery__thumb-image" />
                 </div>
                 <span className="scenic-gallery__thumb-label">{item.caption}</span>
               </button>

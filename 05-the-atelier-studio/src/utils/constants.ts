@@ -1,5 +1,5 @@
 export const SITE = {
-  name: 'THE ATELIER',
+  name: 'THE APHELION',
   tagline: 'Design Studio Café',
   description: 'Where coffee, craftsmanship and spatial design merge into a gallery-quality experience.',
 } as const;
@@ -69,6 +69,51 @@ export const MATERIALS = [
   { name: 'Copper', image: '/images/material-copper.jpg', texture: 'Aged, patinated, living' },
 ] as const;
 
+export const HERO_IMAGE = '/images/image-07.jpg';
+
+export const JOURNAL_IMAGES = [
+  '/images/image-08.jpg',
+  '/images/image-09.jpg',
+  '/images/image-10.jpg',
+  '/images/image-11.jpg',
+] as const;
+
+export const PROCESS_IMAGES = [
+  '/images/image-12.jpg',
+  '/images/image-13.jpg',
+  '/images/image-14.jpg',
+  '/images/image-15.jpg',
+] as const;
+
+export const TEAM_IMAGES = [
+  '/images/image-16.jpg',
+  '/images/image-17.jpg',
+  '/images/image-18.jpg',
+  '/images/image-19.jpg',
+] as const;
+
+export const WORKSHOP_IMAGES = {
+  hero: '/images/image-20.jpg',
+  library: '/images/image-21.jpg',
+  detail: '/images/image-22.jpg',
+} as const;
+
+export const COFFEE_IMAGES = [
+  '/images/image-23.jpg',
+  '/images/image-24.jpg',
+  '/images/image-25.jpg',
+] as const;
+
+export const PHILOSOPHY_IMAGES = [
+  '/images/image-26.jpg',
+  '/images/image-27.jpg',
+] as const;
+
+export const VISIT_IMAGES = [
+  '/images/image-28.jpg',
+  '/images/image-28.jpg',
+] as const;
+
 export const TEAM_MEMBERS = [
   {
     name: 'Elena Vasquez',
@@ -83,7 +128,7 @@ export const TEAM_MEMBERS = [
   {
     name: 'Sofia Laurent',
     role: 'Creative Director',
-    bio: 'Award-winning designer shaping every touchpoint of The Atelier experience.',
+    bio: 'Award-winning designer shaping every touchpoint of The Aphelion experience.',
   },
   {
     name: 'James Okafor',

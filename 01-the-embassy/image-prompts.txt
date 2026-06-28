@@ -1,0 +1,126 @@
+# THE EMBASSY — Image Generation Prompts
+# Luxury International Cultural Cafe & Diplomatic House — London
+# Aesthetic: Refined, quiet, intelligent, cultured, architectural, editorial, timeless
+# Colors: Cream #F6F2EA | Dark #151515 | Bronze #A67C52
+
+---
+
+### IMAGE 01: The Grand Hall
+**Aspect Ratio:** 3:2 (1200x800)
+**Prompt:** Wide-angle interior photograph of a luxury grand hall in a London diplomatic cafe. Expansive marble bar counter with honed Carrara marble surface, polished brass fixtures and fittings catching warm ambient light. Tall ceiling with ornate crown moulding, floor-to-ceiling windows draped in cream linen. Bronze pendant lights suspended above the bar. Herringbone dark oak flooring reflecting soft golden light. Cream and dark palette with bronze accent details. Shot on Sony A7R IV, 16-35mm f/2.8 GM lens at 24mm, f/8, tripod-mounted, eye-level perspective. Soft natural light from tall windows combined with warm tungsten interior fixtures. Architectural editorial photography, editorial color grading, muted tones with cream warmth, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, people, crowds, clutter, plastic materials, neon colors, harsh shadows
+
+---
+
+### IMAGE 02: The Library
+**Aspect Ratio:** 4:3 (800x600)
+**Prompt:** Intimate reading room in a refined London cafe. Floor-to-ceiling walnut bookshelves filled with leather-bound volumes in muted earth tones. Deep leather club chairs in dark chocolate brown, a reading lamp with a bronze base and cream shade casting a warm pool of light. A small round marble side table with a brass rim. Herringbone flooring, dark walls painted in deep charcoal. Quiet, contemplative atmosphere with dust motes visible in a shaft of soft window light. Shot on Sony A7R IV, 35mm f/1.4 GM lens, f/2.8, shallow depth of field, eye-level angle. Warm tungsten lighting with subtle natural window fill. Editorial interior photography, muted cream and dark tones with bronze accents, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, bright colors, clutter, modern furniture, digital screens, harsh lighting
+
+---
+
+### IMAGE 03: The Garden
+**Aspect Ratio:** 5:4 (1000x800)
+**Prompt:** Elegant courtyard garden cafe in a London diplomatic residence. Manicured greenery and climbing ivy on sandstone walls. Wrought iron cafe tables with cream linen tablecloths, each set with a small bronze vase holding a single white peony. Central fountain with a bronze basin surrounded by box hedges. Dappled sunlight filtering through a glass canopy overhead. Warm afternoon light casting long shadows across gravel pathways. Cream, dark, and bronze color palette with lush green accents. Shot on Sony A7R IV, 24-70mm f/2.8 GM lens at 35mm, f/5.6, eye-level perspective. Soft golden hour natural light. Editorial garden photography, muted tones, elegant composition, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, crowds, plastic furniture, neon, overgrown weeds, dead plants
+
+---
+
+### IMAGE 04: The Salon
+**Aspect Ratio:** 5:4 (1000x800)
+**Prompt:** Elegant salon seating area in a refined London cafe. Curved cream velvet sofa with bronze piping, paired with dark wood armchairs upholstered in charcoal fabric. A low marble coffee table with a brass base holds a small arrangement of white roses in a bronze vessel. Warm wall sconces with fabric shades cast pools of golden light on dark panelled walls. Deep cream carpet, dark wood wainscoting, and subtle bronze hardware throughout. Intimate, conversational atmosphere. Shot on Sony A7R IV, 50mm f/1.2 GM lens, f/2.0, shallow depth of field, 45-degree angle from slightly above. Warm tungsten key light with soft fill from sconces. Editorial interior photography, muted cream and dark palette with bronze highlights, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, cold colors, plastic materials, clutter, modern minimalism, harsh shadows
+
+---
+
+### IMAGE 05: Coffee Preparation
+**Aspect Ratio:** 3:4 (600x800)
+**Prompt:** Close-up of a barista's hands performing a pour-over coffee ritual. Weathered masculine hands holding a bronze gooseneck kettle, thin stream of hot water spiraling over a bed of freshly ground single-origin coffee in a white ceramic V60 dripper. Steam rising softly, catching warm side light. Dark marble countertop with a cream linen cloth nearby. The background is softly blurred showing the cafe's warm interior. Shot on Sony A7R IV, 90mm f/2.8 Macro G lens, f/2.8, tight close-up, slightly overhead angle. Warm directional side light from a window, soft shadows. Editorial food photography, muted cream and dark tones, bronze accents, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, dirty hands, messy workspace, plastic equipment, harsh overhead light
+
+---
+
+### IMAGE 06: Brass Detail
+**Aspect Ratio:** 1:1 (600x600)
+**Prompt:** Extreme close-up of polished brass hardware and fixtures in a luxury London cafe. A brass door handle with Art Deco geometric detailing, mounted on dark walnut wood. Subtle patina showing the warmth of age. Reflection of the cafe's warm interior visible in the polished surface. Macro detail showing the grain of the metal and the precision of the casting. Shot on Sony A7R IV, 90mm f/2.8 Macro G lens, f/4, tripod-mounted, straight-on angle. Warm ambient light with a subtle highlight catching the brass surface. Editorial product photography, muted cream and dark background, bronze as hero color, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, scratched metal, plastic imitation, chrome, cold steel, fingerprints
+
+---
+
+### IMAGE 07: Pour-Over Coffee
+**Aspect Ratio:** 1:1 (600x600)
+**Prompt:** Overhead close-up of a single-origin pour-over coffee in a handmade cream ceramic cup on a dark marble saucer. The coffee has a rich, clear amber tone with a thin golden crema ring. Wisps of steam rising and catching warm side light. A small bronze spoon rests beside the cup on a dark linen napkin. The background is a softly blurred cream marble surface. Minimalist, contemplative composition. Shot on Sony A7R IV, 90mm f/2.8 Macro G lens, f/2.8, 60-degree overhead angle. Warm directional window light with soft shadow. Editorial still life photography, muted cream and dark palette, bronze accents, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, spilled coffee, dirty cup, plastic, harsh flash, cold lighting
+
+---
+
+## JOURNAL
+
+### IMAGE 08: Journal — Cultural Diplomacy
+**Aspect Ratio:** 3:2 (wide)
+**Prompt:** An elegant editorial still life representing cultural diplomacy in a luxury London cafe. A collection of international items arranged on a dark walnut desk — a leather-bound journal open to handwritten notes, a vintage brass compass, a small stack of foreign currency, a worn passport, and a ceramic cup of espresso. The items are arranged casually, as if someone has just been working. Warm light from a bronze desk lamp creates intimate pools of light. The background is a blurred library wall with leather-bound books. The atmosphere is intellectual, traveled, cultured — the cafe as a crossroads of nations. Shot on Sony A7R IV, 50mm f/1.2 GM, f/2.8, overhead angle, tripod-mounted. Warm desk lamp light. Editorial still life, cultural diplomacy objects, cream and bronze tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, plastic items, modern objects, harsh flash, cold light, cluttered
+
+---
+
+### IMAGE 09: Journal — Literary Evening
+**Aspect Ratio:** 4:5 (tall)
+**Prompt:** Tall photograph of a literary evening setup in a refined London cafe. An open book of poetry rests on a cream velvet armchair, a reading lamp casting warm light on the pages. A half-empty espresso cup sits on a brass side table nearby. The background shows floor-to-ceiling bookshelves in dark walnut, filled with leather-bound volumes. The light is warm, intimate, focused on the book — a single pool of golden light in the quiet room. The atmosphere is contemplative, intellectual, serene — a place for reading and reflection. The composition invites the viewer to sit down and continue reading. Shot on Sony A7R IV, 35mm f/1.4 GM, f/2.0, eye-level, shallow depth of field. Warm reading lamp light. Editorial interior photography, literary evening, warm cream and bronze tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, modern magazine, plastic lamp, harsh light, cold tones, digital screen
+
+---
+
+### IMAGE 10: Journal — Seasonal Exhibition
+**Aspect Ratio:** 3:2 (wide)
+**Prompt:** Wide photograph of an art exhibition space within a luxury London cafe. Small framed photographs and prints hang on a cream gallery wall — each in a thin bronze frame, evenly spaced, professionally lit by picture lights. The artworks depict cultural scenes — architecture, landscapes, portraits from around the world. Below the frames, a long marble shelf holds small bronze sculptures and ceramic objects. A cream velvet bench sits against the opposite wall for viewing. The light is focused, gallery-quality — each artwork individually lit. The atmosphere is refined, cultural, curated — the cafe as gallery. Shot on Sony A7R IV, 24-70mm f/2.8 GM at 35mm, f/4, eye-level, symmetrical composition. Gallery picture lights as key. Interior photography, exhibition space, cream and bronze gallery, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, crowded gallery, modern art, plastic frames, harsh light, cold space
+
+---
+
+## COFFEE PROGRAM
+
+### IMAGE 11: Coffee Program — The Ambassador Blend
+**Aspect Ratio:** 1:1
+**Prompt:** Close-up of "The Ambassador" coffee blend — a single-origin Ethiopian Yirgacheffe in a handmade cream ceramic cup. The coffee is light, clear, amber — a pour-over revealing its complex flavor profile. The cup sits on a dark marble saucer with a small bronze spoon. A small brass card beside the cup reads "The Ambassador" in elegant serif typography. The background is a blurred cafe interior — warm brass and cream tones. The light is soft, natural, from a nearby window. The coffee represents the highest expression of craft — refined, international, distinguished. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/2.8, slightly overhead. Soft natural window light. Editorial coffee photography, Ambassador blend, cream and bronze tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, dark coffee, plastic cup, harsh flash, clutter, cold light
+
+---
+
+### IMAGE 12: Coffee Program — The Consulate Blend
+**Aspect Ratio:** 1:1
+**Prompt:** Close-up of "The Consulate" coffee blend — a medium-dark Colombian Supremo in a dark charcoal ceramic cup with a thin bronze rim. The coffee is rich, full-bodied, with a thick golden-brown crema. The cup sits on a bronze coaster on a dark wood surface. A small bronze card reads "The Consulate" in refined typography. The background is softly blurred — dark leather and walnut library tones. The light is warm, directional, creating a highlight on the crema surface. The coffee is bold, reliable, distinguished — the workhorse of the diplomatic house. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/2.8, slightly overhead. Warm directional light. Editorial coffee photography, Consulate blend, dark and bronze tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, thin crema, bright cup, plastic, harsh flash, cold light
+
+---
+
+### IMAGE 13: Coffee Program — The Attaché Blend
+**Aspect Ratio:** 1:1
+**Prompt:** Close-up of "The Attaché" coffee blend — a Guatemalan Antigua in a cream ceramic cup with a delicate bronze leaf pattern. The coffee is medium-bodied, balanced, with notes of chocolate and subtle fruit. The cup sits on a cream marble saucer. A small bronze card reads "The Attaché" in elegant typography. A small sprig of dried lavender rests beside the cup as a garnish. The background is a soft-focus conservatory interior — cream, green, and bronze tones. The light is soft, diffused, natural. The coffee is approachable, versatile, refined — the everyday luxury of the diplomatic house. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/2.8, slightly overhead. Soft diffused natural light. Editorial coffee photography, Attaché blend, cream and bronze with lavender accent, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, dark coffee, plastic cup, harsh flash, artificial lavender, cold light
+
+---
+
+## HERO
+
+### IMAGE 14: Hero — Embassy Facade at Twilight
+**Aspect Ratio:** 16:9
+**Prompt:** Panoramic photograph of a luxury diplomatic cafe facade at twilight. A grand Georgian townhouse in cream stone with tall windows, black iron railings, and a bronze nameplate. The ground floor windows glow warm amber, revealing the cafe interior — brass fixtures, cream walls, leather seating. A small garden gate with climbing wisteria opens to the courtyard entrance. The street is quiet, cobblestoned, with a single warm street lamp. The sky transitions from deep blue to warm gold at the horizon. The atmosphere is refined, exclusive, inviting — a diplomatic residence opened as a cafe. The warm interior light spills onto the sidewalk, inviting passersby. Shot on Sony A7R IV, 24-70mm f/2.8 GM at 28mm, f/5.6, eye-level, symmetrical facade. Twilight ambient with warm interior spill light. Architectural photography, embassy facade at twilight, cream and bronze tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, modern building, plastic, crowds, neon, harsh light, cold tones
+
+---
+
+## READING ROOM
+
+### IMAGE 15: Reading Room — Quiet Contemplation
+**Aspect Ratio:** 4:5 (tall)
+**Prompt:** Tall photograph of the reading room in a luxury London cafe. A single deep leather club chair in dark chocolate brown sits beside a floor-to-ceiling bookshelf filled with leather-bound volumes. A reading lamp with a bronze base and cream shade casts a warm pool of light on an open book resting on the chair's arm. A small marble side table holds a steaming espresso cup. The floor is dark herringbone oak. The walls are deep charcoal. The atmosphere is quiet, contemplative, luxurious — a sanctuary for reading and thought. The light is warm, focused, intimate — a single pool in the dark room. Shot on Sony A7R IV, 35mm f/1.4 GM, f/2.0, eye-level. Warm reading lamp light. Editorial interior photography, reading room sanctuary, dark leather and bronze tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, modern chair, plastic lamp, bright overhead light, digital screen, cold light
+
+---
+
+## ARCHITECTURE
+
+### IMAGE 16: Architecture — Brass Staircase Detail
+**Aspect Ratio:** 3:4
+**Prompt:** Detail of a brass and marble staircase in a luxury London diplomatic cafe. The brass handrail curves gracefully upward, its polished surface catching warm light. White marble steps with grey veining ascend alongside dark walnut paneling. The brass balusters are evenly spaced, each with a subtle Art Deco geometric detail at the base. The staircase is viewed from the bottom looking up, creating a sense of aspiration and ascent. Warm pendant light from above creates golden highlights on the brass. The atmosphere is grand, refined, architectural — a transitional space made beautiful. The brass gleams, the marble is cool and smooth, the walnut is warm and rich. Shot on Sony A7R IV, 24-70mm f/2.8 GM at 24mm, f/5.6, low angle looking up. Warm overhead pendant light. Architectural photography, brass staircase, gold and marble tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, chrome railing, carpet, modern design, plastic, harsh light, cold tones

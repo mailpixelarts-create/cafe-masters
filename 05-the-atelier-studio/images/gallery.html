@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE APHELION — Complete HD Image Gallery (28/29)</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap');
+        
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+            background: #F6F5F2;
+            color: #1C1C1C;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        
+        .header {
+            background: #1C1C1C;
+            color: #F6F5F2;
+            padding: 48px 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            margin: 0 0 6px;
+            letter-spacing: -1px;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 45px;
+            margin-top: 28px;
+            flex-wrap: wrap;
+        }
+        
+        .stat {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 600;
+            display: block;
+            color: #9C7545;
+        }
+        
+        .stat-label {
+            font-size: 0.78rem;
+            opacity: 0.7;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .container {
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 45px 40px;
+        }
+        
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.55rem;
+            margin-bottom: 4px;
+            color: #1C1C1C;
+            border-bottom: 1px solid #C7C4BD;
+            padding-bottom: 8px;
+        }
+        
+        .progress {
+            font-size: 0.9rem;
+            color: #555;
+            margin: 8px 0 22px;
+        }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+            gap: 24px;
+            margin-top: 18px;
+        }
+        
+        .image-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 16px rgba(28, 28, 28, 0.07);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        
+        .image-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 28px rgba(28, 28, 28, 0.1);
+        }
+        
+        .image-wrapper {
+            position: relative;
+            overflow: hidden;
+            background: #C7C4BD;
+        }
+        
+        .image-wrapper img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.35s ease;
+        }
+        
+        .image-card:hover .image-wrapper img {
+            transform: scale(1.02);
+        }
+        
+        .aspect-badge {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            background: rgba(28, 28, 28, 0.9);
+            color: white;
+            font-size: 10px;
+            padding: 2px 8px;
+            border-radius: 14px;
+            font-weight: 500;
+            letter-spacing: 0.4px;
+        }
+        
+        .new-badge {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: #9C7545;
+            color: white;
+            font-size: 9px;
+            padding: 1px 6px;
+            border-radius: 10px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+        
+        .card-body {
+            padding: 16px 18px;
+        }
+        
+        .card-title {
+            font-size: 0.97rem;
+            font-weight: 600;
+            margin: 0 0 4px;
+            color: #1C1C1C;
+            line-height: 1.25;
+        }
+        
+        .card-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.76rem;
+            color: #555;
+        }
+        
+        .prompt {
+            font-size: 0.69rem;
+            color: #666;
+            margin-top: 11px;
+            padding-top: 11px;
+            border-top: 1px solid #eee;
+            line-height: 1.4;
+            max-height: 58px;
+            overflow: hidden;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+        }
+        
+        .footer {
+            background: #1C1C1C;
+            color: #C7C4BD;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.8rem;
+        }
+        
+        .missing {
+            background: #fff;
+            padding: 20px;
+            border: 1px dashed #C7C4BD;
+            border-radius: 6px;
+            margin: 30px 0;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>THE APHELION</h1>
+        <p>Architecture / Design Studio Cafe<br><strong>Complete HD Image Gallery</strong></p>
+        
+        <div class="stats">
+            <div class="stat">
+                <span class="stat-number">28</span>
+                <span class="stat-label">Images Generated</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">29</span>
+                <span class="stat-label">Total Prompts</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">97%</span>
+                <span class="stat-label">Complete</span>
+            </div>
+        </div>
+    </div>
+    
+    <div class="container">
+        <h2 class="section-title">Generated Images</h2>
+        <div class="progress">All batches complete • 28 of 29 high-resolution photorealistic images</div>
+        
+        <div class="gallery">
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="material-concrete.jpg" alt="material-concrete.jpg — Raw Concrete Texture">
+                    <div class="aspect-badge">1:1</div>
+                    
+                </div>
+                <div class="card-body">
+                    <div class="card-title">material-concrete.jpg — Raw Concrete Texture</div>
+                    <div class="card-meta">
+                        <div><strong>#01</strong></div>
+                        <div>459.5 KB</div>
+                    </div>
+                    <div class="prompt">Extreme close-up of raw, unfinished concrete texture. The surface shows board-formed impressions — the wood grain of the formwork permanently imprinted in the concrete. A...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="material-oak.jpg" alt="material-oak.jpg — Warm Oak Wood Texture">
+                    <div class="aspect-badge">1:1</div>
+                    
+                </div>
+                <div class="card-body">
+                    <div class="card-title">material-oak.jpg — Warm Oak Wood Texture</div>
+                    <div class="card-meta">
+                        <div><strong>#02</strong></div>
+                        <div>319.1 KB</div>
+                    </div>
+                    <div class="prompt">Extreme close-up of warm, organic oak wood texture. The surface shows rich grain patterns — cathedral arches, straight grain, medullary rays characteristic of European oa...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="material-steel.jpg" alt="material-steel.jpg — Refined Steel Texture">
+                    <div class="aspect-badge">1:1</div>
+                    
+                </div>
+                <div class="card-body">
+                    <div class="card-title">material-steel.jpg — Refined Steel Texture</div>
+                    <div class="card-meta">
+                        <div><strong>#03</strong></div>
+                        <div>387.9 KB</div>
+                    </div>
+                    <div class="prompt">Extreme close-up of refined industrial steel texture. The surface shows a brushed finish — fine parallel lines catching light in a directional pattern. The steel has a co...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="material-paper.jpg" alt="material-paper.jpg — Pure Paper Texture">
+                    <div class="aspect-badge">1:1</div>
+                    
+                </div>
+                <div class="card-body">
+                    <div class="card-title">material-paper.jpg — Pure Paper Texture</div>
+                    <div class="card-meta">
+                        <div><strong>#04</strong></div>
+                        <div>235.7 KB</div>
+                    </div>
+                    <div class="prompt">Extreme close-up of pure, high-quality paper texture. The surface shows a subtle tooth — the tactile quality of fine cotton or linen paper. The color is warm white, not s...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="material-glass.jpg" alt="material-glass.jpg — Transparent Glass Texture">
+                    <div class="aspect-badge">1:1</div>
+                    
+                </div>
+                <div class="card-body">
+                    <div class="card-title">material-glass.jpg — Transparent Glass Texture</div>
+                    <div class="card-meta">
+                        <div><strong>#05</strong></div>
+                        <div>93.4 KB</div>
+                    </div>
+                    <div class="prompt">Close-up of transparent, luminous glass texture. A thick pane of clear architectural glass viewed from a slight angle. The glass edge is visible — a pale green-blue line ...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="material-copper.jpg" alt="material-copper.jpg — Aged Patinated Copper Texture">
+                    <div class="aspect-badge">1:1</div>
+                    
+                </div>
+                <div class="card-body">
+                    <div class="card-title">material-copper.jpg — Aged Patinated Copper Texture</div>
+                    <div class="card-meta">
+                        <div><strong>#06</strong></div>
+                        <div>443.5 KB</div>
+                    </div>
+                    <div class="prompt">Extreme close-up of aged, patinated copper texture. The surface shows a rich patina — areas of warm original copper color transitioning through brown氧化 to verdigris green...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-07.jpg" alt="Hero — Blueprint Grid at Dawn">
+                    <div class="aspect-badge">16:9</div>
+                    
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Hero — Blueprint Grid at Dawn</div>
+                    <div class="card-meta">
+                        <div><strong>#07</strong></div>
+                        <div>230.0 KB</div>
+                    </div>
+                    <div class="prompt">Dramatic overhead photograph of an architect's desk at dawn, covered with blueprints, material samples, and design tools. Large architectural blueprint sheets spread acro...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-08.jpg" alt="Blueprint to Reality — Built Form">
+                    <div class="aspect-badge">3:2 (wide)</div>
+                    
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Blueprint to Reality — Built Form</div>
+                    <div class="card-meta">
+                        <div><strong>#08</strong></div>
+                        <div>221.4 KB</div>
+                    </div>
+                    <div class="prompt">Split-view photograph showing an architectural blueprint on the left and the built form on the right. The blueprint shows a detailed floor plan of a cafe interior — seati...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-09.jpg" alt="Material Palette — Concrete and Oak">
+                    <div class="aspect-badge">1:1</div>
+                    
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Material Palette — Concrete and Oak</div>
+                    <div class="card-meta">
+                        <div><strong>#09</strong></div>
+                        <div>160.2 KB</div>
+                    </div>
+                    <div class="prompt">Overhead flat-lay of an architectural material palette. A concrete sample slab sits at center, surrounded by oak wood samples, brushed steel strips, white paper sheets, c...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-10.jpg" alt="Architectural Sketch — Concept Drawing">
+                    <div class="aspect-badge">4:5 (tall)</div>
+                    
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Architectural Sketch — Concept Drawing</div>
+                    <div class="card-meta">
+                        <div><strong>#10</strong></div>
+                        <div>284.7 KB</div>
+                    </div>
+                    <div class="prompt">Close-up of an architect's concept sketch for a cafe interior, drawn in graphite and ink on trace paper. The sketch shows a perspective view of the space — concrete walls...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-11.jpg" alt="Grid Systems in Latte Art">
+                    <div class="aspect-badge">1:1</div>
+                    
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Grid Systems in Latte Art</div>
+                    <div class="card-meta">
+                        <div><strong>#11</strong></div>
+                        <div>199.6 KB</div>
+                    </div>
+                    <div class="prompt">Close-up overhead photograph of a latte with a precise geometric grid pattern in the microfoam, inspired by Swiss design principles. The latte art shows clean intersectin...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-12.jpg" alt="Process Step 1 — Research & Inspiration">
+                    <div class="aspect-badge">3:4</div>
+                    
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Process Step 1 — Research & Inspiration</div>
+                    <div class="card-meta">
+                        <div><strong>#12</strong></div>
+                        <div>288.8 KB</div>
+                    </div>
+                    <div class="prompt">An architect's research board for a cafe project, pinned to a concrete wall. The board is covered with inspiration images — photographs of Japanese temples, Scandinavian ...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-13.jpg" alt="Process Step 2 — Sketching & Modeling">
+                    <div class="aspect-badge">3:4</div>
+                    
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Process Step 2 — Sketching & Modeling</div>
+                    <div class="card-meta">
+                        <div><strong>#13</strong></div>
+                        <div>229.6 KB</div>
+                    </div>
+                    <div class="prompt">Hands sketching an architectural detail on trace paper, with a physical scale model visible beside. The hands hold a graphite pencil, mid-stroke, adding shadow to a persp...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-14.jpg" alt="Process Step 3 — Material Selection">
+                    <div class="aspect-badge">4:5 (tall)</div>
+                    
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Process Step 3 — Material Selection</div>
+                    <div class="card-meta">
+                        <div><strong>#14</strong></div>
+                        <div>150.9 KB</div>
+                    </div>
+                    <div class="prompt">An architect holding a concrete sample up to a window, examining its texture and color in natural light. The hand holds a small square of board-formed concrete, turning i...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-15.jpg" alt="Process Step 4 — Construction & Build">
+                    <div class="aspect-badge">16:9</div>
+                    
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Process Step 4 — Construction & Build</div>
+                    <div class="card-meta">
+                        <div><strong>#15</strong></div>
+                        <div>329.2 KB</div>
+                    </div>
+                    <div class="prompt">Wide photograph of a cafe interior under construction — the build phase. Raw concrete walls are freshly poured, steel beams are exposed overhead, and copper pipes are bei...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-16.jpg" alt="Elena Vasquez — Head Barista & Design Director">
+                    <div class="aspect-badge">3:4</div>
+                    
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Elena Vasquez — Head Barista & Design Director</div>
+                    <div class="card-meta">
+                        <div><strong>#16</strong></div>
+                        <div>195.7 KB</div>
+                    </div>
+                    <div class="prompt">Portrait of Elena Vasquez, Head Barista & Design Director, in a design studio. A woman in her mid-30s with sharp, creative features, wearing a dark navy turtleneck and gr...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-17.jpg" alt="Marcus Chen — Roast Master">
+                    <div class="aspect-badge">3:4</div>
+                    
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Marcus Chen — Roast Master</div>
+                    <div class="card-meta">
+                        <div><strong>#17</strong></div>
+                        <div>204.4 KB</div>
+                    </div>
+                    <div class="prompt">Portrait of Marcus Chen, Roast Master, in a roastery lab. A man in his late 40s with weathered, experienced features, wearing a dark work apron over a charcoal henley. He...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-18.jpg" alt="Sofia Laurent — Creative Director">
+                    <div class="aspect-badge">3:4</div>
+                    
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Sofia Laurent — Creative Director</div>
+                    <div class="card-meta">
+                        <div><strong>#18</strong></div>
+                        <div>239.3 KB</div>
+                    </div>
+                    <div class="prompt">Portrait of Sofia Laurent, Creative Director, in a materials library. A woman in her early 40s with precise, artistic features, wearing a white linen shirt and dark trous...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-19.jpg" alt="James Okafor — Workshop Lead">
+                    <div class="aspect-badge">3:4</div>
+                    <div class="new-badge">NEW</div>
+                </div>
+                <div class="card-body">
+                    <div class="card-title">James Okafor — Workshop Lead</div>
+                    <div class="card-meta">
+                        <div><strong>#19</strong></div>
+                        <div>209.7 KB</div>
+                    </div>
+                    <div class="prompt">Portrait of James Okafor, Workshop Lead, in a coffee design workshop. A man in his mid-30s with warm, engaging features, wearing a dark apron with copper hardware over a ...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-20.jpg" alt="Workshop — Tools of the Trade">
+                    <div class="aspect-badge">3:4</div>
+                    <div class="new-badge">NEW</div>
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Workshop — Tools of the Trade</div>
+                    <div class="card-meta">
+                        <div><strong>#20</strong></div>
+                        <div>305.4 KB</div>
+                    </div>
+                    <div class="prompt">Overhead photograph of an architect's workshop tools arranged on a concrete work surface. Precision instruments laid out in an organized grid — a brass compass, architect...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-21.jpg" alt="Workshop — Materials Library">
+                    <div class="aspect-badge">16:9</div>
+                    <div class="new-badge">NEW</div>
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Workshop — Materials Library</div>
+                    <div class="card-meta">
+                        <div><strong>#21</strong></div>
+                        <div>306.5 KB</div>
+                    </div>
+                    <div class="prompt">Wide photograph of an architectural materials library — floor-to-ceiling shelves filled with organized material samples. Concrete blocks, oak wood planks, steel sheets, g...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-22.jpg" alt="Workshop — Workbench Detail">
+                    <div class="aspect-badge">1:1</div>
+                    <div class="new-badge">NEW</div>
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Workshop — Workbench Detail</div>
+                    <div class="card-meta">
+                        <div><strong>#22</strong></div>
+                        <div>254.8 KB</div>
+                    </div>
+                    <div class="prompt">Close-up of an architect's workbench surface — a thick oak slab scarred with years of use. Pencil marks, knife cuts, glue stains, and concrete dust tell the story of coun...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-23.jpg" alt="Blueprint Espresso">
+                    <div class="aspect-badge">1:1</div>
+                    <div class="new-badge">NEW</div>
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Blueprint Espresso</div>
+                    <div class="card-meta">
+                        <div><strong>#23</strong></div>
+                        <div>162.6 KB</div>
+                    </div>
+                    <div class="prompt">A double espresso in a concrete ceramic cup with a thin copper rim, sitting on a dark ink surface. The espresso has a thick, hazelnut-brown crema. The cup is minimalist, ...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-24.jpg" alt="Oak Cortado">
+                    <div class="aspect-badge">1:1</div>
+                    <div class="new-badge">NEW</div>
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Oak Cortado</div>
+                    <div class="card-meta">
+                        <div><strong>#24</strong></div>
+                        <div>187.3 KB</div>
+                    </div>
+                    <div class="prompt">A cortado in a handmade ceramic cup with a warm oak glaze, sitting on an oak wood surface. The cortado is balanced — equal parts espresso and steamed milk, the surface sm...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-25.jpg" alt="Copper Pour-Over">
+                    <div class="aspect-badge">3:4</div>
+                    <div class="new-badge">NEW</div>
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Copper Pour-Over</div>
+                    <div class="card-meta">
+                        <div><strong>#25</strong></div>
+                        <div>191.9 KB</div>
+                    </div>
+                    <div class="prompt">A pour-over coffee setup with a copper gooseneck kettle as the hero. The kettle — polished copper with a precise gooseneck spout — pours a thin stream of water into a whi...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-26.jpg" alt="Philosophy — Honest Materials">
+                    <div class="aspect-badge">3:2 (wide)</div>
+                    <div class="new-badge">NEW</div>
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Philosophy — Honest Materials</div>
+                    <div class="card-meta">
+                        <div><strong>#26</strong></div>
+                        <div>170.7 KB</div>
+                    </div>
+                    <div class="prompt">A still life arrangement of raw architectural materials, celebrating their honest beauty. A large concrete block, a thick oak plank, a brushed steel sheet, a clear glass ...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-27.jpg" alt="Philosophy — Architecture Meets Coffee">
+                    <div class="aspect-badge">4:5 (tall)</div>
+                    <div class="new-badge">NEW</div>
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Philosophy — Architecture Meets Coffee</div>
+                    <div class="card-meta">
+                        <div><strong>#27</strong></div>
+                        <div>193.3 KB</div>
+                    </div>
+                    <div class="prompt">A composed still life where architecture and coffee intersect. An architectural scale model of a cafe interior sits on a concrete desk — miniature concrete walls, oak she...</div>
+                </div>
+            </div>
+
+            <div class="image-card">
+                <div class="image-wrapper">
+                    <img src="image-28.jpg" alt="Visit — Studio Entrance">
+                    <div class="aspect-badge">3:4</div>
+                    <div class="new-badge">NEW</div>
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Visit — Studio Entrance</div>
+                    <div class="card-meta">
+                        <div><strong>#28</strong></div>
+                        <div>280.9 KB</div>
+                    </div>
+                    <div class="prompt">The entrance to an architecture-themed cafe design studio. A raw concrete facade with a large glass window reveals the interior — material samples on shelves, a concrete ...</div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="missing">
+            <strong>1 image remaining:</strong> #29 — Visit — Design Gallery<br>
+            <small>Image generation limit reached. Prompt ready for one more generation.</small>
+        </div>
+
+        <div style="margin-top: 40px; font-size: 0.85rem; color: #666;">
+            <p><strong>Batches completed:</strong> Materials (1-6) • Hero &amp; Journal (7-10) • Process &amp; Portraits (11-18) • Workshop, Coffee, Philosophy, Visit (19-28)</p>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <p>Generated on June 27, 2026 at 09:49 • 29 detailed prompts from image-prompts.txt</p>
+        <p>All files saved to <code>/home/user/images/</code></p>
+    </div>
+</body>
+</html>

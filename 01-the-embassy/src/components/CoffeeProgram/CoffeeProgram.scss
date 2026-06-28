@@ -90,24 +90,27 @@
 
     &-visual {
       display: flex;
-      justify-content: center;
+      flex-direction: column;
+      align-items: center;
       margin-bottom: 2rem;
     }
 
-    &-circle {
-      position: relative;
-      width: 120px;
-      height: 120px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
+    &-image {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      margin-bottom: 1rem;
 
-    &-svg {
-      position: absolute;
-      inset: 0;
-      color: $color-bronze;
-      animation: rotate 20s linear infinite;
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform $duration-slow $ease-out-expo;
+      }
+
+      &:hover img {
+        transform: scale(1.05);
+      }
     }
 
     &-price {
@@ -180,9 +183,4 @@
       border-color: $color-dark;
     }
   }
-}
-
-@keyframes rotate {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
 }

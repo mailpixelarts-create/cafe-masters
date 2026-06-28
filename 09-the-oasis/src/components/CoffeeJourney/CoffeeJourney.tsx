@@ -118,6 +118,9 @@ export default function CoffeeJourney() {
               <div className="journey-dot" />
 
               <div className="journey-step-content">
+                <div className="journey-step-image">
+                  <img src={`/the-oasis-images/${String(26 + index).padStart(2, '0')}-${['couple-sharing-latte', 'barista-hands-guest', 'friends-sunset-terrace', 'writer-in-alcove', 'mother-child-oasis'][index]}.jpg`} alt={step.title} loading="lazy" />
+                </div>
                 <div className="journey-step-icon">{step.icon}</div>
                 <span className="journey-step-subtitle">{step.subtitle}</span>
                 <h3 className="journey-step-title">{step.title}</h3>

@@ -7,30 +7,35 @@ const RITUAL_STEPS = [
     title: 'The Ascent',
     description: 'Guests arrive via our mountain trail or private cable car. The thin air sharpens every sense. Your journey to altitude begins.',
     icon: 'mountain',
+    image: '/images/32_snowy_path_approach.png',
   },
   {
     number: '02',
     title: 'The Warmth',
     description: 'Step into the glass pavilion. The fireplace crackles. Floor-to-ceiling windows frame the alpine panorama. You are home.',
     icon: 'fire',
+    image: '/images/03_interior_fireplace.png',
   },
   {
     number: '03',
     title: 'The Selection',
     description: 'Your barista presents today\'s altitude blends — beans harvested at precise elevations where terroir creates magic.',
     icon: 'bean',
+    image: '/images/19_barista_counter.png',
   },
   {
     number: '04',
     title: 'The Pour',
     description: 'Water heated to 93°C. A slow, meditative pour-over. Each cup crafted with the reverence the mountain demands.',
     icon: 'pour',
+    image: '/images/04_coffee_pourover.png',
   },
   {
     number: '05',
     title: 'The Observation',
     description: 'Take your cup to the observatory. Watch clouds drift below. The sun traces its arc. Time dissolves.',
     icon: 'eye',
+    image: '/images/10_observatory_telescope.png',
   },
 ];
 
@@ -59,9 +64,20 @@ export default function CoffeeRitual() {
                 <h3 className="coffee-ritual__step-title">{step.title}</h3>
                 <p className="coffee-ritual__step-desc">{step.description}</p>
               </div>
+              <div className="coffee-ritual__step-image-wrap">
+                <img src={step.image} alt={step.title} className="coffee-ritual__step-image" />
+              </div>
               <div className="coffee-ritual__step-line" />
             </div>
           ))}
+        </div>
+
+        <div className="coffee-ritual__visual reveal-scale">
+          <img
+            className="coffee-ritual__image"
+            src="/images/09_coffee_ritual.png"
+            alt="Alpine pour-over coffee ritual on the terrace"
+          />
         </div>
 
         <div className="coffee-ritual__cta reveal">

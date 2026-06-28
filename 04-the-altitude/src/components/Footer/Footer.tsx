@@ -43,12 +43,8 @@ export default function Footer() {
 
         <div className="footer__bottom">
           <div className="footer__credit">
-            <p>A LOOKBOOK Studio Experience</p>
-            <p>&copy; Norman James, made with love ❤️ by Empathy Studio</p>
-          </div>
-          <div className="footer__legal">
-            <a href="#" className="footer__legal-link" data-hover>Privacy</a>
-            <a href="#" className="footer__legal-link" data-hover>Terms</a>
+            <p>&copy; 2026 Norman James. All rights reserved.</p>
+            <p>Made with <span className="footer__heart">♥</span> by <strong>Empathy Studio</strong> +91 9833274308</p>
           </div>
         </div>
       </div>

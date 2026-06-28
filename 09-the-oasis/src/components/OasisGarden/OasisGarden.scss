@@ -76,6 +76,24 @@
   background: linear-gradient(180deg, #2a3a4a 0%, #1a2a3a 40%, rgba($oasis-green, 0.15) 100%);
 }
 
+.garden-scene-image {
+  position: absolute;
+  inset: 0;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba($charcoal, 0.3) 0%, rgba($charcoal, 0.1) 50%, rgba($oasis-green, 0.2) 100%);
+  }
+}
+
 .garden-sky {
   position: absolute;
   inset: 0;

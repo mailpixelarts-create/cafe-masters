@@ -24,7 +24,13 @@ export default function Reservation() {
 
   return (
     <section className="reservation section" id="reservation" ref={sectionRef}>
-      <div className="reservation__bg" />
+      <div className="reservation__bg">
+        <img
+          className="reservation__bg-image"
+          src="/images/25_interior_dining_guests.png"
+          alt="Warm interior dining atmosphere"
+        />
+      </div>
       <div className="container">
         <div className="reservation__grid">
           <div className="reservation__info">

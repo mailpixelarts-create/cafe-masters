@@ -102,6 +102,9 @@ export default function Reservation() {
 
   return (
     <section ref={sectionRef} className="reservation section" id="reservation">
+      <div className="reservation-bg-image">
+        <img src="/the-oasis-images/32-evening-toast-stars.jpg" alt="Evening toast under stars" loading="lazy" />
+      </div>
       {/* Decorative reflections */}
       <div className="reservation-reflection" />
       <div className="reservation-reflection reservation-reflection-2" />

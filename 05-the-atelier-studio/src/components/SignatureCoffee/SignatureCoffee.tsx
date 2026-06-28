@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { COFFEE_MENU } from '../../utils/constants';
+import { COFFEE_MENU, COFFEE_IMAGES } from '../../utils/constants';
 import './SignatureCoffee.scss';
 
 export default function SignatureCoffee() {
@@ -35,22 +35,12 @@ export default function SignatureCoffee() {
                 </div>
 
                 <div className="coffee-card__visual">
-                  <svg viewBox="0 0 200 160" fill="none">
-                    {/* Cup outline */}
-                    <path
-                      d="M50 40 L50 120 Q50 140 100 140 Q150 140 150 120 L150 40"
-                      stroke="#303030"
-                      strokeWidth="1.5"
-                      fill="none"
-                    />
-                    <ellipse cx="100" cy="40" rx="50" ry="12" stroke="#303030" strokeWidth="1" fill="none" />
-                    {/* Steam lines */}
-                    <path className="coffee-card__steam" d="M80 30 Q85 15 80 5" stroke="#C7C4BD" strokeWidth="0.8" fill="none" />
-                    <path className="coffee-card__steam" d="M100 25 Q105 10 100 0" stroke="#C7C4BD" strokeWidth="0.8" fill="none" />
-                    <path className="coffee-card__steam" d="M120 30 Q125 15 120 5" stroke="#C7C4BD" strokeWidth="0.8" fill="none" />
-                    {/* Latte art hint */}
-                    <ellipse cx="100" cy="50" rx="30" ry="6" stroke="#9C7545" strokeWidth="0.5" fill="none" opacity="0.5" />
-                  </svg>
+                  <img
+                    src={COFFEE_IMAGES[index % COFFEE_IMAGES.length]}
+                    alt={item.name}
+                    className="coffee-card__image"
+                    loading="lazy"
+                  />
                 </div>
 
                 <h3 className="coffee-card__name">{item.name}</h3>

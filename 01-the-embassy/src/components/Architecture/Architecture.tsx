@@ -44,7 +44,7 @@ export default function Architecture() {
           <div className="architecture__image architecture__image--large" ref={image1Ref}>
             <div className="architecture__img image-hover">
               <img
-                src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&q=80"
+                src="/images/20-grand-hall-overhead.jpg"
                 alt="The Grand Hall interior with marble bar and brass fixtures"
                 loading="lazy"
               />
@@ -55,7 +55,7 @@ export default function Architecture() {
           <div className="architecture__image architecture__image--small" ref={image2Ref}>
             <div className="architecture__img image-hover">
               <img
-                src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&q=80"
+                src="/images/15-reading-room.jpg"
                 alt="The Library reading room with floor-to-ceiling shelves"
                 loading="lazy"
               />

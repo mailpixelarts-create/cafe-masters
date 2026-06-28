@@ -1,0 +1,118 @@
+# THE ALTITUDE — Image Generation Prompts
+# Luxury Mountaintop Cafe at 3,200m
+# Aesthetic: Alpine grandeur, glass observatory, serene, elevated
+# Colors: Snow #F9F9F7 | Sky #AFCDEB | Deep Blue #28435E | Wood #7D5F49
+
+---
+
+### IMAGE 01: Dawn — First Light Hitting Glass Pavilion
+**Aspect Ratio:** 16:9
+**Prompt:** Panoramic photograph of a luxury glass cafe pavilion perched at 3,200m altitude. The first golden light of dawn strikes the angular glass structure, creating brilliant reflections and warm highlights across the steel-and-glass facade. The pavilion sits on a rocky alpine ridge, surrounded by snow-dusted peaks. Inside, warm wood tones and soft lighting are visible through the glass. The sky transitions from deep indigo at the top to warm peach at the horizon. The glass reflects the mountain panorama like a mirror. Shot on Sony A7R IV, 16-35mm f/2.8 GM at 20mm, f/8, tripod-mounted, wide angle. First golden hour side light. Architectural landscape photography, alpine grandeur, warm gold and deep blue tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, midday sun, clouds obscuring peaks, modern city elements, plastic, crowds
+
+---
+
+### IMAGE 02: Clouds — Sea of Clouds Below Observatory
+**Aspect Ratio:** 16:9
+**Prompt:** Breathtaking panoramic view from inside a glass observatory cafe looking out over a vast sea of clouds at 3,200m. The clouds fill the valley below like a white ocean, their surface undulating and textured. Distant mountain peaks pierce through the cloud layer like islands. The glass frame of the observatory is visible in the foreground — thin steel mullions dividing the view into panels. A single wooden cafe table and chair sit at the glass edge, a coffee cup steaming on the table. The light is soft, diffused, ethereal — the clouds below glow with reflected light. The sky above is clear pale blue. Shot on Sony A7R IV, 16-35mm f/2.8 GM at 24mm, f/8, tripod-mounted, eye-level looking out. Soft diffused high-altitude light. Landscape photography, ethereal cloud sea, snow white and sky blue tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, no clouds, clear valley below, city visible, plastic furniture, harsh sun
+
+---
+
+### IMAGE 03: Interior — Warm Interior with Fireplace Glow
+**Aspect Ratio:** 16:9
+**Prompt:** Warm, inviting interior of a luxury mountaintop cafe. A large stone fireplace with a roaring fire casts warm amber light across the space. Rich dark wood paneling and exposed timber beams overhead. Floor-to-ceiling glass windows frame a dramatic mountain panorama outside — snow peaks under a twilight sky. Comfortable leather armchairs in warm brown surround the fireplace. A thick wool rug in cream and deep blue covers the stone floor. Wooden tables hold steaming coffee cups. The contrast between the warm interior firelight and the cold blue mountain twilight outside is dramatic and inviting. Shot on Sony A7R IV, 24-70mm f/2.8 GM at 28mm, f/4, eye-level angle. Warm firelight as key light with blue twilight fill from windows. Interior editorial photography, alpine luxury, warm amber and cool blue contrast, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, cold interior, electric fireplace, plastic furniture, modern minimalist, harsh overhead light
+
+---
+
+### IMAGE 04: Coffee — Artisan Pour-Over in Morning Light
+**Aspect Ratio:** 4:5
+**Prompt:** Close-up of an artisan pour-over coffee being prepared in a mountaintop cafe. A bronze gooseneck kettle pours a thin stream of hot water over a bed of freshly ground coffee in a ceramic dripper. Steam rises, backlit by golden morning light streaming through a floor-to-ceiling window. Beyond the window, a vast alpine panorama of snow-covered peaks and deep blue sky. The coffee drips into a clear glass server, its amber liquid glowing in the light. The barista's hand is steady, precise. The foreground is warm, intimate; the background is vast, majestic. Shot on Sony A7R IV, 85mm f/1.4 GM, f/2.8, shallow depth of field, slightly overhead. Backlit by morning window light. Editorial food photography, pour-over detail, warm wood and golden light with blue mountain backdrop, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, plastic kettle, harsh flash, no mountain view, cluttered background, cold light
+
+---
+
+### IMAGE 05: Mountains — Panoramic Alpine Vista
+**Aspect Ratio:** 16:9
+**Prompt:** Sweeping panoramic photograph of an alpine mountain vista from 3,200m. Layered mountain ranges recede into the distance, each range a different shade of blue — deep indigo in the foreground, progressively lighter blue to the horizon. Snow covers the peaks and fills the valleys. The sky is clear, transitioning from deep blue at the zenith to pale blue at the horizon. A few wispy cirrus clouds streak across the upper sky. The light is crisp, clear, high-altitude — every detail of the rock faces and snow fields is visible. No structures, no people — just pure mountain grandeur. Shot on Sony A7R IV, 70-200mm f/2.8 GM at 100mm, f/8, tripod-mounted. Clear high-altitude daylight. Landscape photography, layered mountain panorama, blue gradient tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, hazy, polluted sky, city, buildings, trees at this altitude, harsh contrast
+
+---
+
+### IMAGE 06: Sunset — Golden Hour from the Terrace
+**Aspect Ratio:** 16:9
+**Prompt:** Golden hour photograph from the outdoor terrace of a mountaintop cafe at sunset. A wooden terrace with a glass railing extends toward the mountain panorama. A single wooden table holds two coffee cups, their contents glowing amber in the golden light. The setting sun paints everything in deep gold and warm orange — the snow, the peaks, the glass of the cafe behind. Long shadows stretch across the terrace. The sky is a gradient from deep gold at the horizon to warm purple and blue above. The atmosphere is warm, serene, magical — the last light of day at 3,200m. Shot on Sony A7R IV, 24-70mm f/2.8 GM at 35mm, f/5.6, eye-level. Direct golden hour backlight. Landscape lifestyle photography, golden hour alpine, warm gold and purple tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, midday sun, clouds, rain, cold tones, crowds, plastic furniture
+
+---
+
+## MOUNTAIN STORY
+
+### IMAGE 07: Mountain Story — The Summit Journey
+**Aspect Ratio:** 4:5
+**Prompt:** A person ascending a snow-dusted mountain trail toward a glass observatory cafe at the summit. The trail winds through rocky terrain with patches of snow and hardy alpine plants. The figure is small against the vast mountain landscape, wearing warm outdoor clothing and carrying a backpack. The glass cafe is visible at the summit — a geometric structure catching the morning light. The sky is clear, deep blue. Layered mountain ranges recede into the distance. The light is crisp, morning, creating long shadows on the snow. The atmosphere is aspirational, journey-like — the effort of the ascent rewarded by the destination. Shot on Sony A7R IV, 70-200mm f/2.8 GM at 100mm, f/5.6, telephoto compression. Crisp morning alpine light. Landscape lifestyle photography, summit journey, blue and white alpine tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, no snow, green valley, city visible, plastic gear, harsh midday light
+
+---
+
+## VISIT
+
+### IMAGE 08: Visit — Cable Car Approach
+**Aspect Ratio:** 16:9
+**Prompt:** Wide photograph of a cable car approaching a mountain summit cafe at 3,200m. The cable car — a modern glass cabin — glides along steel cables toward the summit station. Below, a vast alpine valley stretches out — snow fields, rocky outcrops, and distant peaks. The glass cafe is visible at the summit, its angular structure catching the light. The cable car's glass reflects the mountain panorama. The light is golden hour, warm, dramatic — long shadows from the peaks creating contrast. The atmosphere is spectacular, elevated, a journey through the sky. The scale is immense — the cable car tiny against the mountain grandeur. Shot on Sony A7R IV, 70-200mm f/2.8 GM at 135mm, f/5.6, telephoto compression. Golden hour side light. Landscape photography, cable car approach, golden and blue alpine, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, no cables, green valley, city, plastic, crowds, harsh light
+
+---
+
+## COFFEE RITUAL
+
+### IMAGE 09: Coffee Ritual — Alpine Pour-Over
+**Aspect Ratio:** 3:4
+**Prompt:** Pour-over coffee ritual on a mountaintop cafe terrace. A hand pours from a bronze gooseneck kettle, the thin water stream catching golden alpine light. The V60 dripper sits on a wooden stand over a glass server. Behind the setup, a panoramic mountain vista — snow peaks, deep blue sky. The pour is precise, meditative. Steam rises, backlit by the sun. The coffee drips amber into the server. The ritual is slow, deliberate, a contrast to the vast, timeless mountains outside. The light is warm, golden, directional. The atmosphere is contemplative, elevated — craft at altitude. Shot on Sony A7R IV, 85mm f/1.4 GM, f/2.8, shallow depth of field, slightly overhead. Backlit by mountain sunlight. Editorial coffee photography, alpine pour-over, bronze and blue mountain tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, plastic kettle, harsh flash, no mountain view, clutter, cold light
+
+---
+
+## OBSERVATORY
+
+### IMAGE 10: Observatory — Telescope View at Night
+**Aspect Ratio:** 16:9
+**Prompt:** Interior view from a glass observatory cafe at night, looking through a large telescope pointed at the starry sky. The telescope — a modern refractor on an equatorial mount — is silhouetted against the dome's glass panels. Through the glass, the night sky is spectacular — thousands of stars, the Milky Way, and a faint nebula visible. Inside, the cafe is warm — wooden surfaces, soft gold lighting, coffee cups on tables. The glass dome framework creates a geometric grid over the stars. The atmosphere is magical, educational, contemplative — astronomy and coffee combined. The light is low inside, the starlight is the hero. Shot on Sony A7R IV, 16-35mm f/2.8 GM at 20mm, f/2.8, wide angle. Interior warm gold ambient with starlight from dome. Interior photography, observatory telescope, gold and starlight, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, bright interior, plastic telescope, no stars, clouds, cold light
+
+---
+
+## SIGNATURE COFFEE
+
+### IMAGE 11: Altitude Espresso
+**Aspect Ratio:** 1:1
+**Prompt:** Close-up of a single espresso in a white ceramic cup with a thin blue rim, sitting on a wooden table at the mountaintop cafe. The espresso has a thick, golden crema. Through the window behind, a panoramic alpine vista — snow peaks under a clear blue sky. The cup is simple, elegant, the coffee concentrated and powerful — brewed at altitude. The light is crisp, natural, mountain light. The crema catches the light, showing golden-brown hues. The cup's shadow falls on the wooden table. The atmosphere is elevated, pure — coffee at its highest expression. Shot on Sony A7R IV, 90mm f/2.8 Macro G, f/2.8, slightly overhead angle. Crisp natural mountain light. Editorial coffee photography, altitude espresso, white and blue alpine, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, thin crema, plastic cup, harsh flash, no view, cold light
+
+---
+
+## SUSTAINABILITY
+
+### IMAGE 12: Solar Panels on Mountain
+**Aspect Ratio:** 3:4
+**Prompt:** Solar panels mounted on the roof of a mountain observatory cafe, with snow-capped peaks in the background. The panels are angled toward the sun, their dark surfaces contrasting with the white snow. The glass cafe structure is visible below the panels. The mountain panorama stretches behind — layered ranges in blue tones. The sky is clear, deep blue. The light is bright, high-altitude, creating sharp reflections on the panel surfaces. The image represents sustainability at altitude — renewable energy in an extreme environment. The panels are functional, beautiful, a modern addition to the mountain architecture. Shot on Sony A7R IV, 24-70mm f/2.8 GM at 35mm, f/8, eye-level. Bright high-altitude daylight. Architectural photography, solar panels at altitude, dark panels against snow and blue sky, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, no snow, green valley, city, plastic, crowds, cloudy sky
+
+---
+
+## ALPINE MENU
+
+### IMAGE 13: Alpine Tasting Board
+**Aspect Ratio:** 3:4
+**Prompt:** An alpine tasting board on a wooden table at a mountaintop cafe. A slate board holds an arrangement of alpine-inspired bites — smoked mountain cheese, cured meats, honeycomb, dried fruits, and small rye bread rounds. Each item is placed with care, creating a landscape of textures and colors. A glass of dark mountain ale sits beside the board. The background shows a window with a dramatic mountain panorama — snow peaks at twilight. The light is warm, golden, from a pendant lamp above, creating intimate shadows on the board. The atmosphere is hearty, luxurious, alpine — mountain flavors at altitude. Shot on Sony A7R IV, 50mm f/1.2 GM, f/2.8, 45-degree angle. Warm pendant light with twilight mountain fill. Editorial food photography, alpine tasting board, warm cheese and mountain tones, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, plastic food, modern plate, harsh flash, cold light, no mountain view
+
+---
+
+## HERO
+
+### IMAGE 14: Hero — Glass Pavilion at Sunrise
+**Aspect Ratio:** 16:9
+**Prompt:** Dramatic panoramic photograph of a glass mountain cafe pavilion at sunrise. The angular glass and steel structure sits on a rocky summit, its surfaces reflecting the first golden light. Snow covers the surrounding peaks, glowing warm in the sunrise. The sky transitions from deep blue at the zenith through pink and gold at the horizon. Inside the pavilion, warm wood tones and soft lighting are visible through the glass. The pavilion appears to float above the clouds — a sea of white fills the valley below. The atmosphere is transcendent, elevated, magical — the first light at 3,200m. The glass reflects the mountain panorama like a mirror. Shot on Sony A7R IV, 16-35mm f/2.8 GM at 20mm, f/8, tripod-mounted, wide angle. First golden hour light. Architectural landscape photography, glass pavilion at sunrise, golden and blue alpine, film grain, ultra-detailed. 8K UHD, photorealistic, cinematic color grading, film grain, ultra-detailed.
+**Negative Prompt:** blurry, low quality, oversaturated, text, watermark, logo, cartoon, anime, illustration, painting, sketch, distorted, deformed, extra limbs, bad anatomy, midday sun, clouds, rain, city, plastic, crowds
